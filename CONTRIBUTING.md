@@ -54,3 +54,10 @@ Then run:
 python3 scripts/check.py          # validate front matter and links
 python3 scripts/check.py --write  # also regenerate llms.txt
 ```
+
+## Beginner questions
+
+Every beginner question gets its own page in `basics/` (type `basic`), with an `asked_as`
+field holding the original wording, a one-sentence answer first, plain language, inline
+source links, and a "Want more?" list pointing to the detailed pages. Add a row to
+`FAQ.md` in the asker's words.

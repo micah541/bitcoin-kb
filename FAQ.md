@@ -1,0 +1,10 @@
+# FAQ: beginner questions
+
+Plain-language answers, one page each, listed in the words the question was first asked.
+Each page links to the detailed pages. Newest at the bottom.
+
+| Asked as | Plain answer |
+|---|---|
+| "Can you explain to me tripwire" | [What is the tripwire, in plain terms?](basics/what-is-the-tripwire.md) |
+
+Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

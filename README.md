@@ -1,4 +1,6 @@
 ---
+
+**New here?** Start with [FAQ.md](FAQ.md) or `basics/`: plain answers to beginner questions.
 title: 'bitcoin-kb, a model-readable knowledge base on Bitcoin''s signature upgrade debate'
 type: readme
 last_checked: 2026-12-12

@@ -4,7 +4,11 @@
 
 Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
 
-## Questions (start here for a direct answer)
+## Basics (plain-language answers to beginner questions; start here if new)
+
+- [What is the tripwire, in plain terms?](basics/what-is-the-tripwire.md): A coin is locked so that no one should ever be able to spend it. If it moves, elliptic-curve keys are proven broken, and Bitcoin automatically switches off the elliptic-curve way of spending coins in the new address type, leaving only the hash-based way.
+
+## Questions (direct answers with more detail)
 
 - [How do the main proposals compare?](questions/compare-proposals.md): One table comparing the Dec 2026 design, hashcover, sjors's urgent fork, Finney-512, BIP 360 and BIP 361 on scheme, quantum safety, tripwire and status.
 - [Do hashed addresses (P2PKH, P2WPKH) protect my coins?](questions/do-hashed-addresses-protect-coins.md): Only while the public key stays hidden and only if cracking one key takes longer than the time between broadcast and confirmation; Ruffing argues this is not a safe assumption under the reported attack.
@@ -69,6 +73,7 @@ Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 
 ## Meta
 
+- [FAQ](FAQ.md): every beginner question in one list, in the asker's words
 - [README](README.md): what this repo is and how it is organized
 - [Open questions](OPEN-QUESTIONS.md): disputed or unverified items
 - [Watchlist](WATCHLIST.md): where updates come from

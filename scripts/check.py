@@ -8,7 +8,7 @@ No third-party dependencies.
 import os, re, sys, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FOLDERS = ["glossary", "proposals", "questions", "sources"]
+FOLDERS = ["basics", "glossary", "proposals", "questions", "sources"]
 REQUIRED = {"title", "type", "summary", "last_checked", "sources"}
 SITE = "https://micah541.github.io/bitcoin-kb"  # placeholder until the repo exists
 
@@ -78,7 +78,8 @@ def main():
 
 def write_llms(pages):
     heads = {
-        "questions": "Questions (start here for a direct answer)",
+        "basics": "Basics (plain-language answers to beginner questions; start here if new)",
+        "questions": "Questions (direct answers with more detail)",
         "glossary": "Glossary (one term per page)",
         "proposals": "Proposals (what each changes, sizes, status, objections)",
         "sources": "Source digests (dated summaries of key threads)",
@@ -96,13 +97,14 @@ def write_llms(pages):
         f"Last updated: {newest}. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.",
         "",
     ]
-    for folder in ["questions", "glossary", "proposals", "sources"]:
+    for folder in ["basics", "questions", "glossary", "proposals", "sources"]:
         out.append(f"## {heads[folder]}")
         out.append("")
         for rel, title, summary, _ in pages[folder]:
             out.append(f"- [{title}]({rel}): {summary}")
         out.append("")
     out += ["## Meta", "",
+            "- [FAQ](FAQ.md): every beginner question in one list, in the asker's words",
             "- [README](README.md): what this repo is and how it is organized",
             "- [Open questions](OPEN-QUESTIONS.md): disputed or unverified items",
             "- [Watchlist](WATCHLIST.md): where updates come from",
