@@ -40,3 +40,4 @@ evidence about the attack, positions changing (especially secp256k1 and tripwire
 - [shrincs-bip issue #169](https://github.com/SHRINCS/shrincs-bip/issues/169): lean-SHRINCS announcement; watch for a maintainer response and ROM/QROM progress.
 - [Roasbeef/btclean](https://github.com/Roasbeef/btclean/issues/47): btcd Go code proved against a Lean spec.
 - [shrincspl.us challenge](https://www.yukon.org/shrincspl-us) and [Layr-Labs/shrincs.golf](https://github.com/Layr-Labs/shrincs.golf): leaderboard of Lean-certified stateless schemes.
+- [shrincs.review](https://shrincs.review): open agent-assisted review; watch accepted findings and any high or critical claims.

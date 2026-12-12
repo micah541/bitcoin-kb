@@ -11,6 +11,7 @@ sources:
   - https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/
   - https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/
 related:
+  - ../sources/2026-12-shrincs-review.md
   - ../glossary/shrincs.md
   - ../questions/what-needs-proving-for-shrincs.md
   - crypto-upgrade-design-2026-12.md
@@ -60,3 +61,6 @@ favors SHRINCS alone in a maximally flexible way.
 
 **Formal verification:** what is proved in Lean so far and what is open (the security
 reduction) is on [what-needs-proving-for-shrincs](../questions/what-needs-proving-for-shrincs.md).
+
+**Open security review:** [shrincs.review](https://shrincs.review) runs public, agent-assisted
+review of the spec and implementations; see [2026-12-shrincs-review](../sources/2026-12-shrincs-review.md).

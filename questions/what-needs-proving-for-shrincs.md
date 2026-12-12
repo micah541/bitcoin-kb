@@ -15,6 +15,7 @@ sources:
   - https://hackmd.io/@goatresearch/HkOe6kduGl
   - https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/
 related:
+  - ../sources/2026-12-shrincs-review.md
   - ../proposals/shrincs-bip.md
   - ../glossary/shrincs.md
   - ../glossary/stateful-vs-stateless.md
@@ -104,6 +105,10 @@ That is **shrincspl.us**, also called shrincs.golf.
   SLH-DSA's size ([bitcoin-dev, 2026-12-06](https://groups.google.com/g/bitcoindev/c/IE697Bd0zks)).
 
 ## How someone can contribute
+
+0. **Review, not proofs:** [shrincs.review](https://shrincs.review) is a separate, open,
+   agent-assisted review that files findings as public PRs; see
+   [2026-12-shrincs-review](../sources/2026-12-shrincs-review.md).
 
 1. **Close layer 5:** the open ROM phases and the QROM reduction in lean-SHRINCS's
    coverage tracker. This is the mathematically hardest piece.

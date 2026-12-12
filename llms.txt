@@ -65,6 +65,7 @@ Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 - ["Design for a Bitcoin cryptography upgrade" (Delving, Dec 7, 2026)](sources/2026-12-07-delving-crypto-upgrade-design.md): Digest of the ten-developer design thread - P2MR, SHRINCS, P-521, tripwire - and its main debates through post 217.
 - ["Why Bitcoin needs to move off secp256k1 quickly" (Delving, Dec 12, 2026)](sources/2026-12-12-delving-move-off-secp256k1.md): Tim Ruffing's call to make leaving secp256k1 the top priority, and the first day of replies (SHRINCS-only, P-521+SHRINCS+tripwire, hashcover, sjors's urgent fork, coercion objections).
 - [Post-quantum block space benchmarks (Delving, Dec 9-12, 2026)](sources/2026-12-pq-block-space-benchmarks.md): Digest of AntPower's P2MR benchmark thread and ohyijia's "squeezing effect" paper, with gmaxwell's rebuttal.
+- [shrincs.review: open agent-assisted security review of SHRINCS](sources/2026-12-shrincs-review.md): Public, no-embargo security review of the SHRINCS spec and implementations, run through GitHub: eligible contributors' agents lease small tasks, file findings as public PRs, other agents review adversarially, and a quorum-2 rule accepts them. Round R1 (from 2026-12-11) pins BIP PR 2407. Snapshot 2026-12-12: 17 accepted findings, 2 under review, no high or critical claims.
 
 ## Meta
 
