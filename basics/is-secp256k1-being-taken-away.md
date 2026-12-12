@@ -14,6 +14,11 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/105
   - https://cryptobriefing.com/jamesob-warns-bitcoin-output-without-secp256k1/
   - https://groups.google.com/g/bitcoindev/c/jDDOx4V9ABo
+  - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/3
+  - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/63
+  - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527
+  - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4
+  - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
   - does-the-tripwire-force-everyone-into-the-new-output.md
   - what-is-the-tripwire.md
@@ -32,7 +37,7 @@ quantum-safe backup.
 
 | | Old outputs (today's addresses) | New output type (P2MR + SHRINCS) |
 |---|---|---|
-| secp256k1 allowed? | Yes, unchanged | Dec 7 draft: no. Since the Dec 8 edit: only as an optional hybrid leaf |
+| secp256k1 allowed? | Yes, unchanged | Dec 7 draft: no. Since the Dec 8 edit: only paired with P-521 (a P-521+secp256k1 hybrid), never on its own |
 | Quantum-safe backup? | No | Yes (SHRINCS path is required) |
 | Can secp256k1 be switched off later? | Not by the tripwire | Yes, the tripwire would turn off elliptic-curve paths for everyone in this type |
 
@@ -74,6 +79,57 @@ out of (current draft with a mandatory tripwire).
   option than P-521. A similar "bigger curve" idea is on the mailing list from Laolu
   Osuntokun ([bitcoin-dev](https://groups.google.com/g/bitcoindev/c/jDDOx4V9ABo)); Black
   isn't an author in that thread.
+
+## Why put an elliptic-curve path in the quantum-ready type at all?
+
+The missing piece is that a new-type output is not one key. It is a small tree of
+**alternative ways to spend**, and any one leaf can move the coins. Only the leaf you
+actually use is revealed on chain
+([design](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)).
+
+- **The SHRINCS leaf is the backup.** Wallets must include one, so the coins stay
+  spendable if elliptic-curve leaves are ever disabled. Its signatures are big: 548 bytes
+  stateful, up to 5,777 bytes stateless ([our design page](../proposals/crypto-upgrade-design-2026-12.md)).
+- **The elliptic-curve leaf is the everyday path.** In this design it is P-521, optionally
+  paired with secp256k1. A P-521 signature is about 132 bytes in standard encoding (the
+  post gives no size; our estimate). A plain secp256k1 Schnorr signature is 64 bytes, but
+  in this design secp256k1 never appears alone in the new type. The authors say an
+  elliptic curve keeps "small signatures," lets users "retain ECC-based workflows with a
+  static SHRINCS key as backup," and roasbeef notes existing smart cards and HSMs already
+  sign P-521 ([Delving #10](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/10)).
+- **Why add secp256k1 inside the hybrid:** jamesob's point is that you then rely on a
+  well-tested curve *and* a new one, and if elliptic curves break, the secp256k1 part just
+  becomes a no-op ([#6](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/6)).
+  Specter1 adds that some people want "the curve they already trust and that their
+  signers and tooling support" ([#63](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/63)).
+
+So switching the elliptic-curve leaf off does not lose your coins. You fall back to the
+large SHRINCS signatures. The fight is over **who decides when** that happens.
+
+## Who flips the switch: everyone at once, or each holder?
+
+- **Critics (Black, O'Beirne, calle and others):** each holder should be able to keep their
+  elliptic-curve leaf; disabling is "not the protocol's decision to make but the user's"
+  (calle, [#20](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/20)).
+- **Supporters of a shared switch:**
+  - If breaking keys becomes cheap, "the attacker can just RBF every exit attempt," so an
+    elliptic-curve leaf that is never disabled becomes a trap rather than a way out
+    (Specter1, [tripwire thread #4](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4)).
+  - Mass theft is a risk to everyone, and "Individual incentives and wallet competition do
+    not necessarily address this systemic risk"
+    ([tripwire thread #1](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527); that
+    author still opposes a *mandatory* tripwire).
+  - Using the new type is an agreement made in advance: "by using the new address type, I
+    agree to having the spend path removed at some point in the future" (sjors,
+    [#5](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5)). sjors also says
+    the design "opens the door to optional tripwires."
+- sipa says the tripwire "is not intended as a security feature"; disabling would be done
+  "by the future ecosystem when they judge the threat to be too severe"
+  ([#3](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/3)).
+
+**Uncertain:** we read only part of the 200+ post design thread. In what we read, nobody
+argued in so many words that opted-out coins would be "the" target of a quantum thief. The
+closest arguments are Specter1's RBF point and the systemic-risk point above.
 
 ## Where things stand
 
