@@ -40,6 +40,7 @@ newer from him.
 ## Quantum episodes of Citadel Dispatch
 
 - **CD188, "Corallo - Stealing Satoshi's Satoshis" (Jan 14, 2026), guest Matt Corallo**
+  ([our Corallo page](matt-corallo.md))
   ([episode page](https://serve.podhome.fm/episodepage/CitadelDispatch/cd188-corallo--stealing-satoshis-satoshis);
   [Apple](https://podcasts.apple.com/us/podcast/cd188-corallo-stealing-satoshis-satoshis/id1546393840?i=1000745194762)).
   Chapters include "Seed phrases enable quantum-safe proofs via hashes," "Design choices

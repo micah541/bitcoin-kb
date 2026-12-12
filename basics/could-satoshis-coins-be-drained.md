@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://cointelegraph.com/explained/what-happens-to-satoshi-s-1m-bitcoin-if-quantum-computers-go-live
   - https://www.tftc.io/hourglass-v2-p2pk-rate-limit-bitcoin-post-quantum-soft-fork
+  - https://stephanlivera.com/episode/719/
   - https://groups.google.com/g/bitcoindev/c/zmg3U117aNc
   - https://bips.dev/361/
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
@@ -74,7 +75,14 @@ Separate proposals, each controversial:
 The hard part is the same either way: the network cannot tell Satoshi from someone who
 cracked Satoshi's key. Every protection for old coins also restricts their rightful owner.
 
+**Why some expect a freeze anyway:** Matt Corallo argues a future soft fork will "almost
+without question" burn coins left on insecure spend paths: someone will write it, a split
+leaves two coins, and the market will back the one that doesn't let a thief dump
+stolen supply ([SLP719](https://stephanlivera.com/episode/719/);
+[our page](../people/matt-corallo.md)).
+
 ## Want more?
 
 - Why hashed addresses are safer until spent: [do-hashed-addresses-protect-coins](../questions/do-hashed-addresses-protect-coins.md)
 - Short vs long exposure: [exposure-short-vs-long](../glossary/exposure-short-vs-long.md)
+- The case that a freeze is likely: [Matt Corallo](../people/matt-corallo.md)

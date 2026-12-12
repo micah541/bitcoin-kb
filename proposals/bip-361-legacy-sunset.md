@@ -11,6 +11,7 @@ sources:
 related:
   - ../basics/could-satoshis-coins-be-drained.md
   - ../glossary/exposure-short-vs-long.md
+  - ../people/matt-corallo.md
 ---
 
 # BIP 361
@@ -37,3 +38,6 @@ classical-attack reports, which argue for much faster action.
 
 Freezing coins is seen by many as confiscation; rescue-protocol coverage of supply
 is unknown; P2PK coins cannot use a rescue protocol.
+
+**Related view:** Matt Corallo expects the market to back a fork that burns unmigrated
+coins ([our page](../people/matt-corallo.md)).
