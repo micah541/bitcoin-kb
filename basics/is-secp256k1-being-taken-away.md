@@ -20,6 +20,7 @@ sources:
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../sources/2026-12-12-ruffing-move-off-secp256k1.md
   - does-the-tripwire-force-everyone-into-the-new-output.md
   - what-is-the-tripwire.md
   - ../proposals/crypto-upgrade-design-2026-12.md
@@ -138,6 +139,10 @@ closest arguments are Specter1's RBF point and the systemic-risk point above.
   That answers the first half of the complaint.
 - The second half, a mandatory tripwire with no per-key opt-out, is still the open
   dispute. Both of them say they want it optional.
+- **Dec 12:** sjors, who had defended the tripwire, now says "we should forget about
+  tripwires" if Tim Ruffing's analysis holds, and proposes a simple p2mr() type where
+  secp256k1 can be used alone, P-521 alone, or both ([post 20](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/20)). Specter1 says he
+  could accept an optional tripwire ([post 19](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/19)).
 
 **Uncertain:** "reardencode" is the Delving handle we take to be Brandon Black of Rearden
 Code. We read the posts above through Delving's per-author view on 2026-12-12; we did

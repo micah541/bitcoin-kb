@@ -10,12 +10,19 @@ sources:
   - https://hashcover.org
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - ../sources/2026-12-12-ruffing-move-off-secp256k1.md
   - ../basics/does-the-tripwire-force-everyone-into-the-new-output.md
   - ../glossary/tripwire.md
   - ../proposals/tripwire-bip.md
 ---
 
 # The tripwire controversy
+
+**Latest (2026-12-12):** sjors, an earlier defender, now says that if Tim Ruffing's
+analysis holds "we should forget about tripwires," and proposes a plain p2mr() type with
+secp256k1, P-521 or both ([post 20](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/20)). Specter1 says he "could be okay with making
+the tripwire optional" ([post 19](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/19)). Full reply list:
+[thread digest](../sources/2026-12-12-ruffing-move-off-secp256k1.md).
 
 **For ([Wuille](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U), [Specter1](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588), [design authors](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)):**
 
