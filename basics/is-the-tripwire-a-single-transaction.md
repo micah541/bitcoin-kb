@@ -9,6 +9,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - can-miners-trip-the-tripwire.md
   - who-sends-the-tripwire-transaction.md
   - what-is-the-tripwire.md
   - ../proposals/tripwire-bip.md
@@ -52,6 +53,7 @@ the next block" ([June 2026](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3
 
 ## Want more?
 
+- Miners tripping it on purpose: [can-miners-trip-the-tripwire](can-miners-trip-the-tripwire.md)
 - Who sends it: [who-sends-the-tripwire-transaction](who-sends-the-tripwire-transaction.md)
 - The basic idea: [what-is-the-tripwire](what-is-the-tripwire.md)
 - The trigger-only BIP: [tripwire-bip](../proposals/tripwire-bip.md)
