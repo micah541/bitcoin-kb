@@ -12,6 +12,7 @@ sources:
   - https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
   - https://www.johndcook.com/blog/2026/12/05/dlp-attack/
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
+  - https://postquantum.com/security-pqc/subexponential-ecdlp-attacks/
 related:
   - ../glossary/ecdlp-and-security-bits.md
   - is-secp256k1-affected.md
@@ -46,5 +47,10 @@ related:
 (Certicom) that would prove it; NSA/CISA say no "immediate and widespread threat."
 Greg (Tao Effect) [on bitcoin-dev](https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c): "There is no urgency." [RobinLinus](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) asks for a
 zero-knowledge proof. [AdamISZ](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588): we must "accept the discomfort of knowing very little."
+
+**Public preprints:** three 2026 papers claim subexponential ECDLP by index-calculus
+methods, but even their authors put the crossover far above deployed curve sizes, and
+nobody has tied them to the December statement; see
+[what-happened-to-genus-2-and-3-curves](what-happened-to-genus-2-and-3-curves.md#does-any-of-this-bear-on-secp256k1-or-the-2026-attack).
 
 **For Bitcoin:** see [is-secp256k1-affected](is-secp256k1-affected.md).
