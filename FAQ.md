@@ -14,5 +14,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "So if 10% of miners wanted to accept bribes ... Satoshi's coin could drained" | [Could Satoshi's coins be drained?](basics/could-satoshis-coins-be-drained.md) |
 | "The biggest thing I've heard about tripwire is it forces everybody into a certain type of output ... Does every future output have to be [the new] type?" | [Does the tripwire force everyone into one kind of output?](basics/does-the-tripwire-force-everyone-into-the-new-output.md) |
 | "Brandon Black ... and James O'Beirne keep saying that it's taking away the options of secp256k1 but you're telling me that we can still send to that" | [Why do people say secp256k1 is being taken away?](basics/is-secp256k1-being-taken-away.md) |
+| "If 95% of miners decide they want more fees they could do that, but only if most users had moved to the new output type ... people would use [classic outputs] right" | [Could miners trip the tripwire just to earn more fees?](basics/would-miners-trip-it-for-fees.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

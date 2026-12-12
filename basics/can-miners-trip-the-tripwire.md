@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
 related:
+  - would-miners-trip-it-for-fees.md
   - does-the-tripwire-activate-after-20-years.md
   - is-the-tripwire-a-single-transaction.md
   - what-is-the-tripwire.md
@@ -71,6 +72,7 @@ all still open questions. It is as much a political choice as a technical one.
 
 ## Want more?
 
+- Would they do it for fees? [would-miners-trip-it-for-fees](would-miners-trip-it-for-fees.md)
 - The coin-spend trigger: [is-the-tripwire-a-single-transaction](is-the-tripwire-a-single-transaction.md)
 - How soft forks get activated: [soft-fork-activation](../glossary/soft-fork-activation.md)
 - Wuille's full proposal and replies: [p2xx-tripwire-miner-lockdown](../proposals/p2xx-tripwire-miner-lockdown.md)
