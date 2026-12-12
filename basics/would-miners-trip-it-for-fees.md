@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://bips.dev/361/
 related:
+  - does-the-tripwire-create-reorg-risk.md
   - can-miners-trip-the-tripwire.md
   - does-the-tripwire-force-everyone-into-the-new-output.md
   - is-secp256k1-being-taken-away.md
@@ -70,5 +71,6 @@ using them pay normal fees either way.
 
 ## Want more?
 
+- Reorg risk around the trigger: [does-the-tripwire-create-reorg-risk](does-the-tripwire-create-reorg-risk.md)
 - How miners would vote: [can-miners-trip-the-tripwire](can-miners-trip-the-tripwire.md)
 - What happens to old coins: [could-satoshis-coins-be-drained](could-satoshis-coins-be-drained.md)

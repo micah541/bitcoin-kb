@@ -9,6 +9,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - does-the-tripwire-create-reorg-risk.md
   - can-miners-trip-the-tripwire.md
   - who-sends-the-tripwire-transaction.md
   - what-is-the-tripwire.md
@@ -53,6 +54,7 @@ the next block" ([June 2026](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3
 
 ## Want more?
 
+- Reorg risk around the trigger: [does-the-tripwire-create-reorg-risk](does-the-tripwire-create-reorg-risk.md)
 - Miners tripping it on purpose: [can-miners-trip-the-tripwire](can-miners-trip-the-tripwire.md)
 - Who sends it: [who-sends-the-tripwire-transaction](who-sends-the-tripwire-transaction.md)
 - The basic idea: [what-is-the-tripwire](what-is-the-tripwire.md)
