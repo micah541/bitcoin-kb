@@ -10,6 +10,7 @@ sources:
   - https://hashcover.org
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - ../basics/does-the-tripwire-force-everyone-into-the-new-output.md
   - ../glossary/tripwire.md
   - ../proposals/tripwire-bip.md
 ---
