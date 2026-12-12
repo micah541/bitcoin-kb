@@ -15,6 +15,10 @@ Primary sources, checked each refresh:
   - Tripwire thoughts: https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527
 - bitcoin-dev mailing list: https://groups.google.com/g/bitcoindev
 - Mirror of both (static HTML, easier to fetch): https://mirror.b10c.me/
+- Full bitcoin-dev archive as a public-inbox (old Linux Foundation years plus the
+  Google Group), searchable at https://gnusha.org/pi/bitcoindev/ . Bulk copy:
+  `git clone --mirror https://gnusha.org/pi/bitcoindev` (instructions:
+  https://gnusha.org/pi/bitcoindev/_/text/mirror). Good for grepping old threads.
 - BIPs repo pull requests: https://github.com/bitcoin/bips/pulls (watch #2407 SHRINCS,
   #2398 ML-DSA-65 leaf, BIP 360 and 361 changes)
 - SHRINCS spec repo: https://github.com/SHRINCS/shrincs-bip
