@@ -18,7 +18,7 @@ related:
 # Hashcover
 
 "A softfork proposal that minimally protects bitcoin from ECC breaks." Credited to
-"Hashcover contributors".
+"Hashcover contributors" ([hashcover.org](https://hashcover.org), [GitHub org](https://github.com/bitcoin-hashcover)).
 
 ## What it changes
 
@@ -39,7 +39,7 @@ making it expensive to use." Use SHRINCS numbers: 548 / 5,777 bytes.
 
 ## Who backs it
 
-jla (Delving, 2026-12-12) calls the post-quantum path the only way out and favors
+jla ([Delving, 2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)) calls the post-quantum path the only way out and favors
 hashcover as the smallest P0 change; questions waiting until end of January for
 complex proposals. jamesob's "SHRINCS alone, maximally flexible" is close in spirit.
 shinobi prefers additive optionality over removal.

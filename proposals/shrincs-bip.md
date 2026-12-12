@@ -18,7 +18,7 @@ related:
 
 # SHRINCS draft BIP
 
-**Authors:** conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas
+**Authors** (per [Crypto Briefing](https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/)): conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas
 Nick, remix7531. Builds on Kudinov and Nick, "Hash-based Signature Schemes for
 Bitcoin" (eprint 2025/2203).
 
@@ -35,21 +35,21 @@ the [Dec 2026 design](crypto-upgrade-design-2026-12.md)).
 Public key 48 bytes; stateful signature from 548 bytes; stateless 5,777 bytes;
 worst-case verify 2,792 SHA-256 compressions. Example: a 2-in-2-out transaction goes
 from 840 WU (P2TR + Schnorr) to 12,426 WU (P2MR + stateless SHRINCS), about 14.8x
-(conduition, 2026-09-04).
+([conduition, 2026-09-04](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8)).
 
 ## Timeline
 
-Aug 26, 2026 first draft on bitcoin-dev ("Do NOT use in production"); Dec 10, 2026
+[Aug 26, 2026 first draft on bitcoin-dev](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8) ("Do NOT use in production"); Dec 10, 2026
 draft BIP PR #2407. Spec repo marked WIP.
 
 ## Who backs it
 
-Central to the Dec 2026 design and to hashcover. jamesob (Delving, 2026-12-12)
+Central to the Dec 2026 design and to hashcover. jamesob ([Delving, 2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588))
 favors SHRINCS alone in a maximally flexible way.
 
 ## Objections
 
-- No BIP32-style derivation or MuSig; Pieter Wuille reportedly prefers P-521 first
+- No BIP32-style derivation or MuSig; Pieter Wuille [reportedly](https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/) prefers P-521 first
   for that reason.
 - State management risk, multi-device signing (weikengchen suggests one leaf per
   device).

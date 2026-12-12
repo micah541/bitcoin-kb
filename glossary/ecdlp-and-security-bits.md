@@ -24,7 +24,7 @@ baby-step giant-step) cost about 2^(N/2), so secp256k1 and P-256 give about 128 
 
 **The rumored change (Dec 2026):** speculation, attributed to no paper, that a new
 classical algorithm runs in roughly the cube root of the group order, about 2^(N/3)
-(John D. Cook, 2026-12-05; Neil Madden citing Alfred Menezes, 2026-12-04). Under
+([John D. Cook, 2026-12-05](https://www.johndcook.com/blog/2026/12/05/dlp-attack/); [Neil Madden citing Alfred Menezes, 2026-12-04](https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/)). Under
 that model (our arithmetic, N/3):
 
 | Curve | Order bits N | Generic (N/2) | Rumored (N/3) |
@@ -36,13 +36,13 @@ that model (our arithmetic, N/3):
 
 Madden notes Bernstein and Lange described a cube-root-style attack in 2013 that
 needs impractical precomputation and memory; a practical version would be the
-breakthrough. Precomputation figures of 2^170-2^171 appear in the Delving thread.
+breakthrough. Precomputation figures of 2^170-2^171 appear in [the Delving thread](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588).
 
 **Per-key vs one-time cost:** a central open question. If most of the cost is a
 one-time precomputation per curve, then once paid, individual keys are cheap, and
 "my coins are too small to bother with" stops being a defense. Reported costs are
 "hundreds of millions to billions of dollars" with no clarity on which kind
-(Ruffing, Delving, 2026-12-12).
+([Ruffing, Delving, 2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)).
 
 **Uncertain:** the actual exponent, precomputation size, and whether N/3 is even the
 right model. Nothing public confirms it.

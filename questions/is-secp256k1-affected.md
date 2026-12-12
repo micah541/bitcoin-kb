@@ -20,10 +20,10 @@ related:
 
 **Arguments that it is:**
 
-- It is a 256-bit curve over a prime field, the class Filippo and others read the
-  advisory as targeting. Madden lists secp256k1 alongside P-256, Ed25519 and X25519 as
+- It is a 256-bit curve over a prime field, the class [Filippo](https://words.filippo.io/nsa-advisory/) and others read the
+  advisory as targeting. [Madden](https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/) lists secp256k1 alongside P-256, Ed25519 and X25519 as
   affected *if* the attack is real.
-- Ruffing (Delving, 2026-12-12) rebuts "secp256k1 is unaffected because no advisory
+- Ruffing ([Delving, 2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)) rebuts "secp256k1 is unaffected because no advisory
   names it": government advisories cover the curves governments use. He also argues
   secp256k1's special structure (efficient endomorphism) could make a new attack
   easier, not harder.

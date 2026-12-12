@@ -30,8 +30,8 @@ key directly, so they get no such protection.
 
 **The December 2026 twist:** if the reported attack's cost is mostly one-time, small
 coins are not protected by being small, and the mempool window may not be enough
-(Ruffing's rebuttal list; Specter1). If the cost is per key and slow, hashed
-addresses are a reasonable stopgap. shinobi suggested "bunker mode" in existing hashed
+([Ruffing's rebuttal list; Specter1](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)). If the cost is per key and slow, hashed
+addresses are a reasonable stopgap. [shinobi](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) suggested "bunker mode" in existing hashed
 output types as an alternative to a rushed new output type.
 
 Not advice; read the current state of the debate before acting.

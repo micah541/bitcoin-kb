@@ -15,8 +15,8 @@ related:
 # How fast could this ship?
 
 - **Design group:** BIP drafts with code on a "compressed timeline"; late January 2027
-  for drafts is widely repeated ("complex proposals due end of January" in the Delving
-  thread). Activation "around 2028" appears in press, not in an author statement.
+  for drafts is widely repeated ("complex proposals due end of January" in [the Delving
+  thread](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)). Activation "around 2028" appears in [press](https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/), not in an author statement.
 - **Minimal-change camp:** jla questions waiting until end of January and wants the
   smallest change treated as P0; Danblitz wants a soft fork soon; sjors wants spec and
   software started now, with deployment timing decided separately.

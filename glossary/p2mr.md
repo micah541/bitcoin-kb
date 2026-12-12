@@ -15,7 +15,7 @@ related:
 
 # P2MR
 
-Defined in [BIP 360](../proposals/bip-360-p2mr.md). The output is
+Defined in [BIP 360](../proposals/bip-360-p2mr.md) ([spec](https://bips.dev/360/)). The output is
 `OP_2 <32-byte Merkle root>` (SegWit v2, addresses start `bc1z`). The root commits
 to a tree of Tapscript-style leaf scripts, built as in BIP 341. There is no internal
 public key and no key-path spend, so every spend reveals one leaf script plus a
@@ -27,7 +27,8 @@ control block of 1 + 32m bytes (m = depth).
    tweaked public key, so an EC break exposes them immediately. P2MR outputs only
    expose a hash until spent ("long exposure" protection).
 2. **Room for big keys.** SegWit witness programs are capped at 40 bytes, so a
-   Taproot-style output cannot embed a 48-byte SHRINCS key or a 67-byte P-521 key.
+   Taproot-style output cannot embed a 48-byte SHRINCS key or a 67-byte P-521 key
+   ([design post](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)).
    P2MR hides any key inside a leaf.
 3. **Algorithm agility via leaves.** Each leaf can use a different scheme (SHRINCS,
    P-521, secp256k1, hybrids) and a different leaf version with its own rules.
@@ -38,4 +39,4 @@ exposure) can still steal. It needs a companion like
 [SHRINCS](shrincs.md) or [P-521](p-521.md).
 
 **Cost:** a single-sig secp256k1 P2MR spend is about 103 witness bytes vs 66 for a
-Taproot key-path spend (BIP 360).
+Taproot key-path spend ([BIP 360](https://bips.dev/360/)).

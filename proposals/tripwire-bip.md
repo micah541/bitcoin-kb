@@ -15,7 +15,7 @@ related:
 
 # Tripwire BIP draft
 
-**Author:** conduition, bitcoin-dev, 2026-12-05.
+**Author:** conduition, [bitcoin-dev, 2026-12-05](https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c).
 
 ## What it changes
 

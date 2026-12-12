@@ -14,7 +14,7 @@ related:
 
 # BIP 361
 
-**Authors:** Jameson Lopp, Christian Papathanasiou, Ian Smith, Joe Ross, Steve Vaile,
+**Authors** ([BIP text](https://bips.dev/361/)): Jameson Lopp, Christian Papathanasiou, Ian Smith, Joe Ross, Steve Vaile,
 Pierre-Luc Dallaire-Demers.
 
 ## What it changes

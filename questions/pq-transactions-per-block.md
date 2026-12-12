@@ -15,8 +15,8 @@ related:
 
 # Transactions per block with PQ signatures
 
-1-in-2-out spends at depth 1 in P2MR, current 4x witness discount (AntPower, Delving,
-2026-12-09; SHRINCS rows added by AntPower and mansonz; sizes differ by a few bytes
+1-in-2-out spends at depth 1 in P2MR, current 4x witness discount ([AntPower, Delving,
+2026-12-09](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446); SHRINCS rows added by AntPower and mansonz; sizes differ by a few bytes
 between them):
 
 | Scheme | Witness bytes | vbytes | Tx per block | Tx/s (our arithmetic, 600 s blocks) |
@@ -28,9 +28,9 @@ between them):
 | SHRINCS stateless (5,777-byte sig) | 5,853 | 1,601 | 624 | 1.0 |
 | SLH-DSA-SHA2-128s | 7,932 | 2,120 | 471 | 0.8 |
 
-Other data points: conduition's 2-in-2-out example rises from 840 WU to 12,426 WU with
-stateless SHRINCS (~14.8x). Blockstream's May 2026 post gives Schnorr 6.5 TPS vs
-SLH-DSA 0.36 TPS under its own assumptions. The "squeezing effect" paper (ohyijia,
+Other data points: [conduition's](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8) 2-in-2-out example rises from 840 WU to 12,426 WU with
+stateless SHRINCS (~14.8x). [Blockstream's May 2026 post](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/) gives Schnorr 6.5 TPS vs
+SLH-DSA 0.36 TPS under its own assumptions. The ["squeezing effect" paper](https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574) (ohyijia,
 2026-12-12) omitted SHRINCS and drew a sharp reply from gmaxwell.
 
 Real capacity depends on transaction mix, how often wallets hit the stateless path,

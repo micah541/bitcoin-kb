@@ -26,13 +26,21 @@ related:
 Body conventions:
 
 1. First paragraph answers the question or defines the term in plain words.
-2. Numbers carry their source inline, for example "5,777 bytes (SHRINCS draft, Aug 2026)".
+2. Every claim, number and "who proposes this" carries an inline link to its source,
+   for example "5,777 bytes ([SHRINCS draft, Aug 2026](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8))".
+   A reader asking "how do we know?" should be one click from the answer.
+   Name people as they appear in the source (forum handle or real name).
 3. Disagreements get a "Disputed" or "Uncertain" line, never a silent pick.
 4. Link to other pages with relative links. Link outward only to primary sources
    (BIPs, mailing list, Delving Bitcoin, papers, official statements) where possible.
 5. Mark your own arithmetic as "(our arithmetic)".
 
 # Adding things
+
+Questions are added as they come up: research, write a `questions/` page that answers
+in the first paragraph, link every claim, and add or update glossary and proposal pages
+it touches. If the question rests on a mistaken premise, say so plainly at the top.
+
 
 - New term: add `glossary/<term>.md`.
 - New proposal: add `proposals/<name>.md` with sections What it changes, Sizes,

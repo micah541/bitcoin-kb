@@ -16,7 +16,7 @@ related:
 
 # The tripwire controversy
 
-**For (Wuille, Specter1, design authors):**
+**For ([Wuille](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U), [Specter1](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588), [design authors](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)):**
 
 - Users of the new output type know up front that EC leaves can be disabled, so a
   later disabling is not confiscation; it caps how long EC stays enabled.
@@ -26,17 +26,17 @@ related:
 
 **Against:**
 
-- **Coercion:** shinobi calls the binary choice "soft coercion" that "is
-  definitionally coercion" and prefers additive options; calle: planned disabling is
+- **Coercion:** [shinobi](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) calls the binary choice "soft coercion" that "is
+  definitionally coercion" and prefers additive options; [calle](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338): planned disabling is
   "too close to confiscation."
-- **Novel and abusable:** hashcover calls it "a complex, novel design with unclear
+- **Novel and abusable:** [hashcover](https://hashcover.org) calls it "a complex, novel design with unclear
   motivations" that "could be abused to disable secp256k1 wholly for P2MR coins."
 - **Not a security feature:** only a benign breaker would trip it; a malicious one
   steals quietly (stated by the design itself).
-- **Wrong tool for a sudden break:** sjors (2026-12-12): tripwires suit slow
+- **Wrong tool for a sudden break:** [sjors (2026-12-12)](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5): tripwires suit slow
   migrations; "If Tim's analysis is correct, I think we should forget about
   tripwires."
-- **Miner games:** Riard: a flag transaction can be reorged out by miners colluding
+- **Miner games:** [Riard](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U): a flag transaction can be reorged out by miners colluding
   with an attacker.
-- **Small outputs:** xstoicunicornx: small outputs may become effectively unspendable
+- **Small outputs:** [xstoicunicornx](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588): small outputs may become effectively unspendable
   under a tripwire (SHRINCS fallback fees exceed their value).

@@ -22,12 +22,12 @@ related:
   until you spend. Then it is in the mempool for minutes before confirming. An
   attacker who can break a key in that window can race you with a conflicting spend.
 
-P2MR (BIP 360) addresses long exposure for new outputs. Only a new signature scheme
+P2MR ([BIP 360](https://bips.dev/360/)) addresses long exposure for new outputs. Only a new signature scheme
 addresses short exposure.
 
 **Why this matters in Dec 2026:** if the reported classical attack costs millions to
 billions per key and takes much longer than 10 minutes, short exposure is safe for
 now and the danger is long-exposed coins. If it is mainly a one-time precomputation
 followed by fast per-key solving, short exposure fails too, and hashed addresses stop
-being protection. Ruffing's post explicitly rebuts "hashed public keys protect
+being protection. [Ruffing's post](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) explicitly rebuts "hashed public keys protect
 coins". See [do-hashed-addresses-protect-coins](../questions/do-hashed-addresses-protect-coins.md).

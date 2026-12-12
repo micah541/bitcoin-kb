@@ -24,7 +24,7 @@ speed up point multiplication.
 lets Pollard rho work on equivalence classes, cutting generic attack cost by a
 factor of about √6. That is a known, small, already-priced-in effect.
 
-**The December 2026 worry:** Ruffing argues the extra structure "may give a new
+**The December 2026 worry:** [Ruffing argues](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) the extra structure "may give a new
 attack more to work with", so secp256k1 should not be assumed safer than P-256 just
 because no advisory names it. This is an argument from caution, not a demonstrated
 weakness.

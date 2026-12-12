@@ -18,11 +18,11 @@ A hybrid spend requires valid signatures under several schemes at once, for exam
 the maximum of the parts. Cost is the sum of their sizes.
 
 Contrast with **alternatives** (an OR, separate leaves): you can spend with any one
-of them, so security is the minimum of the parts. sjors warns that
+of them, so security is the minimum of the parts. [sjors warns](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5) that
 `p2mr({pk(A), shrinc(B)})` with an EC leaf as a plain alternative "will get stolen"
 once EC breaks, unless a tripwire removes the EC leaf first.
 
-**In the Dec 2026 design:** post-quantum leaves may be SHRINCS, SHRINCS+P-521, or
+**In the [Dec 2026 design](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338):** post-quantum leaves may be SHRINCS, SHRINCS+P-521, or
 SHRINCS+P-521+secp256k1; ECC leaves may be P-521 or P-521+secp256k1 (secp256k1
 hybrids added in a 2026-12-08 edit). Arguments for: libsecp256k1 is heavily audited,
 so hybridizing with it guards against bugs in new code (Specter1, rijndael). Against:

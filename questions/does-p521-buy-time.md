@@ -17,21 +17,21 @@ related:
 
 # Does P-521 buy time?
 
-**This is the question sjors asked on Delving (2026-12-12), and it is open.**
+**This is the question sjors [asked on Delving (2026-12-12)](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588), and it is open.**
 
 **If the attack is the rumored ~N/3:** P-521 drops from ~260 to ~174 bits; P-384 to
 128 bits. Both would be safe for a long time against classical attackers (our
-arithmetic from the N/3 model; Madden says the same for P-384 and Ed448).
+arithmetic from the N/3 model; [Madden](https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/) says the same for P-384 and Ed448).
 
 **If the attack is a structural break of EC discrete log that gets worse with size
 more slowly than N/3**, bigger curves could fall soon after. Nobody outside the labs
-can rule this out. sjors: if a bigger curve only lasts about a year, "it isn't worth
+can rule this out. [sjors](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/217): if a bigger curve only lasts about a year, "it isn't worth
 the engineering effort" and Bitcoin should go straight to SHRINCS.
 
-**Signals people read:** the NSA recommends P-384 for interim PKI; pinheadmz: "The
+**Signals people read:** the [NSA](https://words.filippo.io/nsa-advisory/) recommends P-384 for interim PKI; [pinheadmz](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588): "The
 only entity that knows precisely how extensive the break is, recommends P521" (his
 reading). Neil Madden recommends P-384 or Ed448 over P-521 for speed.
 
 **Always true:** P-521 is not post-quantum. Proposals that use it pair it with a
-SHRINCS path or plan a later post-quantum fork. shinobi: an output type without a
+SHRINCS path or plan a later post-quantum fork. [shinobi](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588): an output type without a
 real PQ scheme adds little beyond a higher attack cost.

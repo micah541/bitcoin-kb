@@ -32,14 +32,14 @@ component keys, pk = H(pk1, pk2):
 
 | Item | Bytes | Source |
 |---|---|---|
-| Public key | 48 | conduition, bitcoin-dev, 2026-08-26 |
+| Public key | 48 | [conduition, bitcoin-dev, 2026-08-26](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8) |
 | Stateful signature, minimum | 548 | same |
 | Stateless signature | 5,777 | same |
 | Worst-case verify | 2,792 SHA-256 compressions | same |
 
-Earlier numbers you may see: 324 bytes (Dec 2025 blog, q = 1 with a 16-byte pk2
+Earlier numbers you may see: 324 bytes ([Dec 2025 blog](https://blog.blockstream.com/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/), q = 1 with a 16-byte pk2
 appended, different parameters), 580 bytes compact and about 3,896-4,336 bytes
-fallback (May 2026 OP_CHECKSHRINCS post). Treat 548 / 5,777 as current.
+fallback ([May 2026 OP_CHECKSHRINCS post](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/)). Treat 548 / 5,777 as current.
 
 **Security target:** NIST category 1 (about 128-bit classical, 64-bit quantum
 collision-style). Verification claimed 4x-16x faster than BIP-340 Schnorr per byte.
@@ -48,6 +48,6 @@ collision-style). Verification claimed 4x-16x faster than BIP-340 Schnorr per by
 generation and signing; no rerandomization, so no BIP32-style public derivation and
 no MuSig; no security proof or test vectors yet as of the first draft.
 
-**Status:** draft BIP PR #2407 opened 2026-12-10 by conduition, Ethan Heilman,
+**Status:** [draft BIP PR #2407](https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/) opened 2026-12-10 by conduition, Ethan Heilman,
 Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick and remix7531. See
 [proposals/shrincs-bip](../proposals/shrincs-bip.md).

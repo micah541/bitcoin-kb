@@ -33,6 +33,6 @@ a signed transaction that never confirms can all rewind or fork the counter.
 **SHRINCS's answer ("semi-stateful"):** one public key, two signing paths. Use the
 small stateful path while the state is trustworthy; if in doubt (restore, second
 device), fall back to the stateless path, which is always safe but large
-(5,777 bytes in the Aug 2026 draft). See [SHRINCS](shrincs.md).
+(5,777 bytes in the [Aug 2026 draft](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8)). See [SHRINCS](shrincs.md).
 
 Plain-language version: [what-does-stateless-mean](../questions/what-does-stateless-mean.md).

@@ -22,9 +22,9 @@ is deterministic and transparent, nobody plausibly knows k with H = kG.
 - BIP 341 (Taproot) defines a standard NUMS point so a Taproot output can provably
   have no usable key path.
 - Tripwire proposals lock a coin to a NUMS point. Spending it requires solving ECDLP
-  for that point, so a spend is public proof of a break. conduition's draft uses the
+  for that point, so a spend is public proof of a break. [conduition's draft](https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c) uses the
   BIP-341 NUMS point on secp256k1; the Dec 2026 design proposes a P-521 NUMS point.
 
-**Caveat raised:** Antoine Riard questioned how trustworthy NUMS points are in
+**Caveat raised:** [Antoine Riard](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U) questioned how trustworthy NUMS points are in
 practice; conduition's draft ships a small program (`nums.rs`) so anyone can
 re-derive the point.

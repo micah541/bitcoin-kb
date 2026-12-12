@@ -23,7 +23,7 @@ related:
 debate changes the witness discount or adds block space for post-quantum signatures.
 The mainstream approach is to make the signature smaller rather than the block
 bigger: SHRINCS is 548 bytes when its state is intact and 5,777 bytes stateless,
-versus 7,856 for SLH-DSA-SHA2-128s.
+versus 7,856 for SLH-DSA-SHA2-128s ([SHRINCS draft](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8), [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)).
 
 **What exists:**
 
@@ -33,15 +33,15 @@ versus 7,856 for SLH-DSA-SHA2-128s.
   arithmetic). Not in current BIP 360, not in the Dec 2026 design; status of any
   revival unknown. [Details](../proposals/p2qrh-quitness-discount.md).
 - **Discount ratios as a research knob:** AntPower's benchmark asks which ratios
-  (1/4, 1/8, 1/16) to model (Delving, 2026-12-09). No proposal attached.
-- **Discounting signature fields:** Antoine Riard floated it (bitcoin-dev, 2026-08-31)
+  (1/4, 1/8, 1/16) to model ([Delving, 2026-12-09](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)). No proposal attached.
+- **Discounting signature fields:** Antoine Riard floated it ([bitcoin-dev, 2026-08-31](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8))
   as a trade-off against DoS surface; conduition replied that cost accounting belongs
   in a separate consensus BIP, not the SHRINCS spec.
-- **Shared certificate for many inputs under one key** (Faycal, Delving, Dec 2026):
+- **Shared certificate for many inputs under one key** ([Faycal, Delving, Dec 2026](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)):
   saves bytes rather than discounting them.
 
 **What "reasonable" looks like in numbers** (1-in-2-out P2MR spends, today's 4x
-discount, AntPower's weight model):
+discount, [AntPower's weight model](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)):
 
 | Signature | Witness bytes | Tx per block |
 |---|---|---|

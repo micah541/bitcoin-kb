@@ -20,9 +20,9 @@ related:
 
 # The Dec 2026 cryptography upgrade design
 
-**Who:** posted by AntoineP (Antoine Poinsot) on Delving Bitcoin, 2026-12-07, for a
+**Who:** posted by AntoineP (Antoine Poinsot) [on Delving Bitcoin, 2026-12-07](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338), for a
 group named as Andrew, Cory, Greg, Jonas, Matt, Michael, Murch, Pieter, Tim and the
-author. Press coverage names Pieter Wuille among them.
+author. [Press coverage](https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography) names Pieter Wuille among them.
 
 ## What it changes
 
@@ -51,9 +51,9 @@ comparison. P-521 sizes not stated in the post (standard encodings: 67-byte key,
 
 ## Status and timeline
 
-BIP drafts with code "in progress" on a "compressed timeline". Press: drafts by late
-January 2027, activation around 2028 (not confirmed by the authors). sjors
-(2026-12-12, post 217): leaning toward possibly doing the bigger curve first and
+BIP drafts with code "in progress" on a "compressed timeline". [Press](https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/): drafts by late
+January 2027, activation around 2028 (not confirmed by the authors). [sjors
+(2026-12-12, post 217)](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/217): leaning toward possibly doing the bigger curve first and
 postponing post-quantum work, but only if a bigger curve would last more than about
 a year; otherwise go straight to SHRINCS.
 

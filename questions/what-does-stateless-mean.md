@@ -30,9 +30,9 @@ never confirm. Each of those can make a stateful signer reuse a one-time key.
 kilobytes (SLH-DSA-SHA2-128s: 7,856 bytes). Stateful ones can be a few hundred bytes.
 
 **SHRINCS splits the difference:** one public key, two ways to sign. Normally sign
-statefully (548 bytes in the current draft, growing 16 bytes per reuse). After a
+statefully (548 bytes in the [current draft](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8), growing 16 bytes per reuse). After a
 restore from seed, or when unsure, sign statelessly (5,777 bytes). A restored wallet
-marks its state as LOST and only uses the stateless path.
+marks its state as LOST ([Blockstream](https://blog.blockstream.com/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/)) and only uses the stateless path.
 
 One-liner for a model: "stateless = safe to sign from a restored backup without
 tracking anything; the cost is a much larger signature."

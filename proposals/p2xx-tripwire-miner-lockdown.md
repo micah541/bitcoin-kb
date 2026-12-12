@@ -15,7 +15,7 @@ related:
 
 # P2XX-T / -ML
 
-**Author:** Pieter Wuille, bitcoin-dev, 2026-06-25. Discussion ran into August 2026.
+**Author:** Pieter Wuille, [bitcoin-dev, 2026-06-25](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U). Discussion ran into August 2026.
 
 ## What it proposes
 

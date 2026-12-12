@@ -28,6 +28,6 @@ Bitcoin Core, release, activation, then wallets, exchanges and hardware add supp
 Users then have to move coins into the new outputs, which takes block space.
 
 **Dec 2026 timeline talk:** BIP drafts and code expected by late January 2027, with
-activation "anticipated around 2028" in press reports (Crypto Briefing, 2026-12-10;
-not a commitment by the authors). jla and sjors on Delving argue for starting the
+activation "anticipated around 2028" in press reports ([Crypto Briefing, 2026-12-10](https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/);
+not a commitment by the authors). jla and sjors [on Delving](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) argue for starting the
 spec and software now and treating deployment timing separately.

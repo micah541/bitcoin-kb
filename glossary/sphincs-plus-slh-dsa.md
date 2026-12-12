@@ -22,7 +22,7 @@ SPHINCS+ was a NIST post-quantum competition winner; NIST standardized it as
 conservative post-quantum signature, because it assumes only hash security.
 ("Sphinx" in conversation usually means this.)
 
-**Sizes (FIPS 205, SHA2 variants, public key 32 bytes at level 1):**
+**Sizes ([FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), SHA2 variants, public key 32 bytes at level 1):**
 
 | Parameter set | Signature bytes | Notes |
 |---|---|---|
@@ -31,12 +31,12 @@ conservative post-quantum signature, because it assumes only hash security.
 | SLH-DSA-SHA2-192s | 16,224 | |
 | SLH-DSA-SHA2-256s | 29,792 | |
 
-(Blockstream's OP_CHECKSHRINCS post quotes 7,872 bytes for its SLH-DSA baseline,
+([Blockstream's OP_CHECKSHRINCS post](https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/) quotes 7,872 bytes for its SLH-DSA baseline,
 likely including encoding overhead.)
 
 **On-chain cost:** a 1-in-2-out P2MR spend with SLH-DSA-SHA2-128s is about 7,932
-witness bytes, 2,120 vbytes, about 471 such transactions per block (AntPower, Delving,
-2026-12-09, from a weight model, not measurements).
+witness bytes, 2,120 vbytes, about 471 such transactions per block ([AntPower, Delving,
+2026-12-09](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446), from a weight model, not measurements).
 
 **In Bitcoin proposals:** used as the comparison point and as the template for
 SHRINCS's stateless fallback, which uses Bitcoin-specific parameters (fewer

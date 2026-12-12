@@ -28,6 +28,6 @@ December 2026 debate is about that number dropping.
 
 **Why it is in the news (Dec 2026):** reports of a classical attack on 256-bit
 prime-field curves, see [what-was-the-reported-ec-attack](../questions/what-was-the-reported-ec-attack.md).
-No public statement names secp256k1 specifically. Tim Ruffing (real-or-random)
+No public statement names secp256k1 specifically. [Tim Ruffing (real-or-random)](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
 argues it is likely affected and that its special Koblitz structure gives an attacker
 more to work with, see [is-secp256k1-affected](../questions/is-secp256k1-affected.md).

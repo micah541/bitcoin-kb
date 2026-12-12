@@ -26,14 +26,14 @@ If a block held only such signatures, about 509 would fit (our arithmetic).
 
 **"Witness expansion" proposals** mean one of:
 
-- a bigger discount for some witness data (for example Hunter Beast's 2024
-  "quitness": an extra 4x discount only for valid post-quantum signatures, see
+- a bigger discount for some witness data (for example [Hunter Beast's 2024
+  "quitness"](https://groups.google.com/g/bitcoindev/c/Aee8xKuIC2s): an extra 4x discount only for valid post-quantum signatures, see
   [p2qrh-quitness-discount](../proposals/p2qrh-quitness-discount.md));
 - a separate weight budget for post-quantum signatures, so they do not crowd out
   ordinary transactions;
 - raising the block weight limit (a hard fork if done directly);
 - reducing bytes instead: signature aggregation or a shared-certificate format for
-  several inputs under one key (Faycal, Delving, Dec 2026).
+  several inputs under one key ([Faycal, Delving, Dec 2026](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)).
 
 Status Dec 2026: none of these is part of the main upgrade design. See
 [witness-expansion-for-sphincs](../questions/witness-expansion-for-sphincs.md).

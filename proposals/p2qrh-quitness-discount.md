@@ -16,7 +16,7 @@ related:
 
 # P2QRH and the quitness discount
 
-**Author:** Hunter Beast, bitcoin-dev, 2024-06-09 with updates Aug-Sep 2024.
+**Author:** Hunter Beast, [bitcoin-dev, 2024-06-09](https://groups.google.com/g/bitcoindev/c/Aee8xKuIC2s) with updates Aug-Sep 2024.
 
 ## What it proposed
 

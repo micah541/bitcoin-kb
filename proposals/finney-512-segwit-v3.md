@@ -15,7 +15,7 @@ related:
 
 # Finney-512 SegWit v3
 
-**Author:** shocknet_justin, Delving Bitcoin, 2026-12-11 ("The Big Beautiful Curve").
+**Author:** shocknet_justin, [Delving Bitcoin, 2026-12-11](https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557) ("The Big Beautiful Curve").
 
 ## What it changes
 
