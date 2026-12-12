@@ -17,6 +17,7 @@ related:
   - ../glossary/ecdlp-and-security-bits.md
   - is-secp256k1-affected.md
   - ../sources/2026-12-05-ai-lab-statement-and-nsa-advisory.md
+  - ../sources/2026-12-09-dooms-crypto-primer.md
 ---
 
 # What was the reported EC attack?
@@ -39,7 +40,10 @@ related:
 - [Filippo Valsorda (2026-12-02)](https://words.filippo.io/nsa-advisory/): advisory points at a classical attack on P-256,
   Ed25519 and X25519; P-384 and RSA look acceptable as interim options.
 - Speculation (Menezes via [Madden](https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/); [John D. Cook](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)) that the attack runs in about the
-  cube root of the group order, making 256-bit curves ~85-bit. Unconfirmed.
+  cube root of the group order, making 256-bit curves ~85-bit. Unconfirmed. Ann Dooms's
+  [Dec 9 primer](../sources/2026-12-09-dooms-crypto-primer.md#4-the-rumoured-cube-root-attack-on-p-256)
+  sets out the same rumour for P-256 with a table (P-384 128, P-521 173.7 bits) and notes it
+  is unclear whether the figure includes a large precomputation.
 - NYT reporting (cited by [Ruffing](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)) says it runs on classical computers. Cost reported
   as hundreds of millions to billions of dollars, per key or one-time unknown.
 

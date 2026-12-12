@@ -17,6 +17,7 @@ related:
   - ../proposals/crypto-upgrade-design-2026-12.md
   - neha-narula.md
   - matt-odell.md
+  - ../sources/2026-12-09-dooms-crypto-primer.md
 ---
 
 # Nic Carter
@@ -50,7 +51,9 @@ related:
 ## Toy model of an assumed break (Dec 9, 2026)
 
 - He labels it "A HIGHLY SIMPLIFIED TOY MODEL" and assumes, unconfirmed, a cube-root
-  attack bringing secp256k1 to about 85 bits of security.
+  attack bringing secp256k1 to about 85 bits of security. That matches the 85.3-bit
+  figure for P-256 in [Ann Dooms's Dec 9 primer](../sources/2026-12-09-dooms-crypto-primer.md),
+  since both curves have 256-bit groups.
 - With security falling 2.5, 5 or 10 bits a year: about 4 years until the ~1M BTC
   early-P2PK hoard is worth attacking at 2.5 bits a year; about 3 years for a 31k BTC
   wallet at 5 bits a year; about 2.5 years for single 50 BTC coinbase outputs at 10 bits a
