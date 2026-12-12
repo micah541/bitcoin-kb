@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - could-a-fast-quantum-attacker-bribe-a-reorg.md
   - is-the-tripwire-a-single-transaction.md
   - can-miners-trip-the-tripwire.md
   - would-miners-trip-it-for-fees.md
@@ -76,5 +77,6 @@ possible. **Uncertain:** that design is high level, and the details aren't writt
 
 ## Want more?
 
+- Bribed reorgs to steal recent spends: [could-a-fast-quantum-attacker-bribe-a-reorg](could-a-fast-quantum-attacker-bribe-a-reorg.md)
 - What the trigger transaction is: [is-the-tripwire-a-single-transaction](is-the-tripwire-a-single-transaction.md)
 - Miner incentives: [would-miners-trip-it-for-fees](would-miners-trip-it-for-fees.md)

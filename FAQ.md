@@ -16,5 +16,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "Brandon Black ... and James O'Beirne keep saying that it's taking away the options of secp256k1 but you're telling me that we can still send to that" | [Why do people say secp256k1 is being taken away?](basics/is-secp256k1-being-taken-away.md) |
 | "If 95% of miners decide they want more fees they could do that, but only if most users had moved to the new output type ... people would use [classic outputs] right" | [Could miners trip the tripwire just to earn more fees?](basics/would-miners-trip-it-for-fees.md) |
 | "The biggest concern for me is on-spend attacks create massive reorg risk" | [Does tripping the tripwire create reorg risk?](basics/does-the-tripwire-create-reorg-risk.md) |
+| "If someone can crack keys in 20 to 30 minutes ... pay a miner 100x the block reward to double spend by going back two blocks" | [Could a fast quantum attacker bribe miners to reorg recent spends?](basics/could-a-fast-quantum-attacker-bribe-a-reorg.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
