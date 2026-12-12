@@ -9,6 +9,7 @@ sources:
   - https://bips.dev/361/
   - https://groups.google.com/g/bitcoindev/c/uEaf4bj07rE
 related:
+  - ../basics/could-satoshis-coins-be-drained.md
   - ../glossary/exposure-short-vs-long.md
 ---
 
