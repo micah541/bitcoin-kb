@@ -85,9 +85,11 @@ From [issue #169](https://github.com/SHRINCS/shrincs-bip/issues/169), the author
 This is the practical payoff of formalization: mismatches between documents surface
 before any code ships.
 
-## The "contribute your model" challenge
+## The shrincspl.us challenge
 
-That is **shrincspl.us**, also called shrincs.golf.
+Also called shrincs.golf. Not to be confused with
+[shrincs.review](../sources/2026-12-shrincs-review.md), the open review that asks people to
+bring their agents to review SHRINCS itself.
 
 - It is hosted on the Yukon platform (copyright Eigen Labs), with Blockstream listed as a
   collaborator ([challenge page](https://www.yukon.org/shrincspl-us)).
