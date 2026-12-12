@@ -5,7 +5,6 @@ summary: 'How new consensus rules turn on in Bitcoin (BIP 9 signalling, Speedy T
 last_checked: 2026-12-12
 confidence: medium
 sources:
-  - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
   - https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
   - https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/
