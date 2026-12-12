@@ -43,7 +43,7 @@ coercive.** Three things get mixed together:
 - So if you want protection, you have to accept that your elliptic-curve path can be
   switched off later. If you refuse, you stay in old outputs with no protection at all.
 - shinobi's objection: "You can do that, but only if you also do this other thing," a
-  "binary zero-sum choice" that is "definitionally coercion." He wants options added, not
+  "binary zero-sum choice" that is "definitionally coercion." shinobi wants options added, not
   taken away ([Delving](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)).
 - Supporters reply that this advance agreement is the whole point: "by using the new
   address type, I agree to having the spend path removed at some point in the future"
