@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
 related:
+  - does-the-tripwire-activate-after-20-years.md
   - is-the-tripwire-a-single-transaction.md
   - what-is-the-tripwire.md
   - ../proposals/tripwire-bip.md
@@ -34,6 +35,8 @@ the elliptic-curve paths switch off. This route needs no curve break and no alar
   between lock-in and activation. Plain [BIP 9](https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki)
   uses 95% of blocks in a 2,016-block period (1,916 blocks) by default, but the draft
   doesn't commit to that.
+- **The 20 years is a voting window, not a countdown:** if the vote never passes, this
+  route expires ([details](does-the-tripwire-activate-after-20-years.md)).
 - Why 20 years: "to allow Tripwire plenty of time to activate in-advance of a
   cryptanalytic breakthrough," for example if attacks on smaller curves show a break is
   coming.

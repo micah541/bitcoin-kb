@@ -6,6 +6,8 @@ last_checked: 2026-12-12
 confidence: medium
 sources:
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
+  - https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki
+  - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
   - https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 related:
@@ -22,6 +24,14 @@ old nodes see them as anyone-can-spend.
 period, later 90%), Speedy Trial (short signalling window, used for Taproot in 2021),
 and flag days (activate at a fixed height regardless of signalling). Taproot took
 about 4 years from proposal to activation.
+
+**BIP 9 periods vs. the deployment window:** miners' votes are counted in periods of 2,016
+blocks (about two weeks). Lock-in happens if one period reaches the threshold. The
+*window* runs from `starttime` to `timeout` and can contain many periods. If no period
+reaches the threshold before `timeout`, the deployment moves to FAILED and never
+activates ([BIP 9](https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki)).
+Forced activation at the end of the window is a different mechanism: BIP 8 with
+`lockinontimeout = true` ([BIP 8](https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki)).
 
 **Pipeline:** idea, BIP draft, review, reference code, test vectors, merge into
 Bitcoin Core, release, activation, then wallets, exchanges and hardware add support.

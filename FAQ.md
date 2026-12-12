@@ -10,5 +10,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "OK, who sends this transaction? Where does it come from?" | [Who sends the tripwire transaction?](basics/who-sends-the-tripwire-transaction.md) |
 | "OK, so there's a known address are there already funds locked at this address?" | [Is there already money at the tripwire address?](basics/is-the-tripwire-address-funded.md) |
 | "So it can be tripped manually by miners? What's the condition?" | [Can miners trip the tripwire on purpose?](basics/can-miners-trip-the-tripwire.md) |
+| "OK now I'm more confused.  Does it automatically go into effect after 20 years?" | [Does the tripwire go into effect after 20 years?](basics/does-the-tripwire-activate-after-20-years.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
