@@ -42,7 +42,7 @@ no miner bribes are needed.**
 ## 2. No bribes needed
 
 - A thief with the private key makes a perfectly valid transaction under today's rules.
-  To every node and miner it looks like Satoshi moving his own coins. Any miner will
+  To every node and miner it looks like Satoshi moving their own coins. Any miner will
   include it for the normal fee.
 - Your 10% of miners doesn't change anything: honest miners would mine the theft too,
   because nothing marks it as theft.
