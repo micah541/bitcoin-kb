@@ -1,0 +1,70 @@
+# bitcoin-kb
+
+> Short, dated, sourced markdown pages on Bitcoin's 2026 debate about moving off secp256k1: P-521, SHRINCS, SLH-DSA/SPHINCS+, P2MR (BIP 360), tripwires, witness space. Read this index, then open only the pages you need. Every page has `last_checked` and `sources` in its front matter; treat claims older than a few weeks as possibly stale and prefer the linked primary sources.
+
+Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
+
+## Questions (start here for a direct answer)
+
+- [How do the main proposals compare?](questions/compare-proposals.md): One table comparing the Dec 2026 design, hashcover, sjors's urgent fork, Finney-512, BIP 360 and BIP 361 on scheme, quantum safety, tripwire and status.
+- [Do hashed addresses (P2PKH, P2WPKH) protect my coins?](questions/do-hashed-addresses-protect-coins.md): Only while the public key stays hidden and only if cracking one key takes longer than the time between broadcast and confirmation; Ruffing argues this is not a safe assumption under the reported attack.
+- [Does moving to P-521 buy a decade, or only months?](questions/does-p521-buy-time.md): Depends entirely on the unpublished attack; under the rumored N/3 model P-521 keeps ~174 bits (comfortable), but if the attack scales worse than that, nobody can say, and it is never quantum safe.
+- [How fast could any of this ship?](questions/how-fast-could-this-ship.md): Drafts are targeted for late January 2027 and press reports guess activation around 2028; advocates of minimal changes argue for months, and Taproot took about four years.
+- [Is secp256k1 affected by the reported attack?](questions/is-secp256k1-affected.md): Unknown; no statement names it, but it is a 256-bit prime-field curve like the ones implicated, and Ruffing argues its Koblitz structure is no protection.
+- [How many transactions per block with post-quantum signatures?](questions/pq-transactions-per-block.md): Roughly 6,500 simple Taproot spends fit per block today vs about 3,400 with stateful SHRINCS, 620 with stateless SHRINCS and 470 with SLH-DSA (weight models, not measurements).
+- [Why is the tripwire controversial?](questions/tripwire-controversy.md): Supporters see it as a pre-agreed, non-confiscatory way to retire EC paths; critics call it coercive, novel, abusable, and useless against a malicious attacker.
+- [What does "stateless" mean?](questions/what-does-stateless-mean.md): A stateless signature scheme needs no memory of past signatures, so restoring a wallet from its seed is safe; stateful ones must never reuse a one-time key.
+- [What was the reported elliptic-curve attack in December 2026?](questions/what-was-the-reported-ec-attack.md): Anthropic and OpenAI said (Dec 5) they found weaknesses in deployed cryptography; the NSA advised immediate PQC transition; the method is unpublished and widely read as a classical attack on ~256-bit curves.
+- [Which proposals keep secp256k1, and how?](questions/which-proposals-keep-secp256k1.md): Hashcover keeps all existing outputs and adds SHRINCS; the Dec 2026 design allows secp256k1 only as a hybrid component inside new leaves (since a Dec 8 edit); sjors's urgent fork allows secp256k1 leaves; BIP 361 sunsets it.
+- [Why do the proposals use P2MR instead of upgrading Taproot?](questions/why-p2mr-not-taproot.md): Taproot puts a public key in the output (exposed to an EC break) and SegWit's 40-byte witness program cap rules out embedding larger keys; P2MR hides everything behind a Merkle root.
+- [Would any proposal expand witness space enough to make SPHINCS+-size signatures reasonable?](questions/witness-expansion-for-sphincs.md): No current proposal does; the Dec 2026 designs shrink the signature (SHRINCS) instead, and the one real witness-discount proposal (P2QRH "quitness", 2024) is dormant.
+
+## Glossary (one term per page)
+
+- [ECDLP and "bits of security"](glossary/ecdlp-and-security-bits.md): How the cost of breaking an elliptic curve key is measured, and what an N/2 to N/3 drop would mean.
+- [Short vs long exposure attacks](glossary/exposure-short-vs-long.md): Long exposure means a public key sits visible on chain for a long time; short exposure means it is only visible between broadcast and confirmation.
+- [Hash-based signatures (WOTS, XMSS, SPHINCS+)](glossary/hash-based-signatures.md): Signature schemes whose security rests only on a hash function; the family SHRINCS and SLH-DSA belong to.
+- [Hybrid signatures](glossary/hybrid-signatures.md): Requiring two or more signatures from different schemes on one spend, so the coin stays safe if any one scheme survives.
+- [Koblitz curve and the GLV endomorphism](glossary/koblitz-curve-endomorphism.md): secp256k1 is a Koblitz-style curve with an efficiently computable endomorphism, which speeds up signing and verification and may help some attacks.
+- [Lattice signatures (ML-DSA, Falcon)](glossary/lattice-signatures.md): NIST's lattice-based post-quantum signatures; smaller than hash-based ones but with newer assumptions, and mostly set aside in the Dec 2026 Bitcoin design.
+- [Leaf versions and the 520-byte stack limit](glossary/leaf-version-and-520-byte-limit.md): Tapscript caps each stack item at 520 bytes, which post-quantum keys and signatures exceed; new leaf versions are how proposals get different rules.
+- [NUMS point](glossary/nums-point.md): A "nothing up my sleeve" curve point derived transparently from a hash, so nobody knows its discrete log; used for tripwires and unspendable keys.
+- [P-521 (secp521r1)](glossary/p-521.md): The largest NIST/SECG standardized prime-field elliptic curve, proposed as a bigger-curve option in Bitcoin's upgrade design.
+- [P2MR (Pay-to-Merkle-Root)](glossary/p2mr.md): A proposed SegWit v2 output type that commits only to a Merkle root of scripts, like Taproot without the key path; the container most upgrade designs build on.
+- [secp256k1](glossary/secp256k1.md): The 256-bit Koblitz elliptic curve behind every Bitcoin signature today (ECDSA and BIP-340 Schnorr).
+- [SHRINCS](glossary/shrincs.md): A SHA-256-only, "semi-stateful" hash-based signature scheme for Bitcoin, with a small stateful path and a large stateless fallback under one public key.
+- [Soft fork activation](glossary/soft-fork-activation.md): How new consensus rules turn on in Bitcoin (BIP 9 signalling, Speedy Trial, flag days) and why timelines are measured in months to years.
+- [SPHINCS+ / SLH-DSA](glossary/sphincs-plus-slh-dsa.md): NIST's standardized stateless hash-based signature (FIPS 205), the large but conservative post-quantum baseline.
+- [Stateful vs stateless signatures](glossary/stateful-vs-stateless.md): A stateful scheme needs the signer to remember which one-time keys it already used; a stateless scheme does not, but is much larger.
+- [Tripwire](glossary/tripwire.md): A consensus trigger, usually "someone spent a coin locked to a NUMS point", that marks elliptic-curve spending paths for disabling once EC is shown broken.
+- [Witness discount and block weight](glossary/witness-discount-and-weight.md): Since SegWit, witness bytes count 1 weight unit and other bytes 4, inside a 4,000,000 WU block limit; this is what makes big post-quantum signatures cheaper but still costly.
+
+## Proposals (what each changes, sizes, status, objections)
+
+- [BIP 360, Pay-to-Merkle-Root (P2MR)](proposals/bip-360-p2mr.md): Draft soft fork adding SegWit v2 outputs that commit to a script tree with no key path; protects against long-exposure attacks but adds no new signature scheme.
+- [BIP 361, post-quantum migration and legacy signature sunset (Lopp et al.)](proposals/bip-361-legacy-sunset.md): A phased plan that first bans sending to quantum-vulnerable outputs, then after a flag day restricts ECDSA/Schnorr spends to a rescue protocol.
+- ["Design for a Bitcoin cryptography upgrade" (P2MR + SHRINCS + P-521 + tripwire)](proposals/crypto-upgrade-design-2026-12.md): The Dec 7, 2026 design from ten Core-adjacent developers - a P2MR output with SHRINCS leaves, optional P-521 (and secp256k1) hybrids, and a P-521 tripwire.
+- [SegWit v3 512-bit curve, "Finney-512" (shocknet_justin)](proposals/finney-512-segwit-v3.md): A draft BIP for a SegWit v3 output using a 512-bit secp512k1-style curve with 64-byte keys and 128-byte Schnorr signatures; the curve itself is unreviewed.
+- [Hashcover (P2MR + SHRINCS only)](proposals/hashcover.md): A minimal soft fork - P2MR plus a SHRINCS verification opcode, opt-in, with no P-521 and no tripwire - pitched as the smallest change that protects against an EC break.
+- [P2QRH and the "quitness" extra witness discount (Hunter Beast, 2024)](proposals/p2qrh-quitness-discount.md): The 2024 predecessor of BIP 360, which proposed a separate witness area giving valid post-quantum signatures an additional 4x discount; the clearest past witness-expansion proposal.
+- [P2XX-T / -ML, "giving teeth to expected EC disabling" (Wuille)](proposals/p2xx-tripwire-miner-lockdown.md): Pieter Wuille's June 2026 framework - a new output type whose EC paths are disabled by a NUMS tripwire (-T) and/or miner signalling (-ML) - the origin of the tripwire idea.
+- [SHRINCS draft BIP (PR #2407)](proposals/shrincs-bip.md): The cryptographic spec for SHRINCS signatures, submitted as a draft BIP on Dec 10, 2026; defines the scheme, not the consensus rules that would use it.
+- [Urgent minimal fork with P2MR EC leaves (sjors, Dec 12)](proposals/sjors-urgent-p2mr-ec-leaves.md): Sjors Provoost's Dec 12 suggestion - drop tripwires, ship a simple urgent soft fork with p2mr() leaves using secp256k1, P-521 or both, and add SHRINCS later.
+- [Tripwire BIP draft (conduition)](proposals/tripwire-bip.md): A draft BIP that defines only a one-way trigger - a spend of a NUMS-locked output, or long BIP-9 signalling - that other BIPs can make rules depend on.
+
+## Source digests (dated summaries of key threads)
+
+- ["Giving teeth to expected EC disabling" (bitcoin-dev, Jun-Aug 2026)](sources/2026-06-wuille-p2xx-tripwire-thread.md): Digest of Pieter Wuille's mailing-list thread that introduced the tripwire and miner-lockdown ideas.
+- ["SHRINCS: an efficient hash-based signature scheme for Bitcoin (first draft)" (bitcoin-dev, Aug-Sep 2026)](sources/2026-08-shrincs-first-draft-thread.md): Digest of conduition's first SHRINCS draft announcement and the replies on cost accounting and BIP process.
+- [AI-lab joint statement and NSA advisory (Dec 1-5, 2026)](sources/2026-12-05-ai-lab-statement-and-nsa-advisory.md): What the Anthropic/OpenAI statement and the NSA advisory actually say, versus how commentators (Valsorda, Madden, Cook) interpret them.
+- ["Design for a Bitcoin cryptography upgrade" (Delving, Dec 7, 2026)](sources/2026-12-07-delving-crypto-upgrade-design.md): Digest of the ten-developer design thread - P2MR, SHRINCS, P-521, tripwire - and its main debates through post 217.
+- ["Why Bitcoin needs to move off secp256k1 quickly" (Delving, Dec 12, 2026)](sources/2026-12-12-delving-move-off-secp256k1.md): Tim Ruffing's call to make leaving secp256k1 the top priority, and the first day of replies (SHRINCS-only, P-521+SHRINCS+tripwire, hashcover, sjors's urgent fork, coercion objections).
+- [Post-quantum block space benchmarks (Delving, Dec 9-12, 2026)](sources/2026-12-pq-block-space-benchmarks.md): Digest of AntPower's P2MR benchmark thread and ohyijia's "squeezing effect" paper, with gmaxwell's rebuttal.
+
+## Meta
+
+- [README](README.md): what this repo is and how it is organized
+- [Open questions](OPEN-QUESTIONS.md): disputed or unverified items
+- [Watchlist](WATCHLIST.md): where updates come from
+- [Related work](RELATED-WORK.md): other Bitcoin knowledge bases for models
+- [Contributing](CONTRIBUTING.md): page format

@@ -1,0 +1,34 @@
+---
+title: 'Lattice signatures (ML-DSA, Falcon)'
+type: glossary
+summary: 'NIST''s lattice-based post-quantum signatures; smaller than hash-based ones but with newer assumptions, and mostly set aside in the Dec 2026 Bitcoin design.'
+last_checked: 2026-12-12
+confidence: medium
+sources:
+  - https://csrc.nist.gov/pubs/fips/204/final
+  - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+  - https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446
+related:
+  - hash-based-signatures.md
+---
+
+# Lattice signatures
+
+- **ML-DSA** (Dilithium, FIPS 204). ML-DSA-44: public key 1,312 bytes, signature
+  2,420 bytes. ML-DSA-65: 1,952 / 3,309.
+- **FN-DSA / Falcon-512:** public key 897 bytes, signature about 666 bytes (variable).
+  Smallest NIST option, but signing needs careful floating-point arithmetic.
+
+On-chain (AntPower, Delving, 2026-12-09, weight model): 1-in-2-out P2MR spend with
+ML-DSA-44 is about 3,776 witness bytes, ~925 tx per block; Falcon-512 about 1,607
+witness bytes, ~1,855 tx per block.
+
+**Why the Dec 2026 design passed on them:** it considered and rejected ML-DSA partly
+over the longevity of lattice parameters, preferring SHRINCS because it adds no
+assumption beyond SHA-256. The AI-lab statement (2026-12-05) says the new findings
+"do not affect NIST's post-quantum standards", and Filippo Valsorda reads an
+earlier lattice result as theoretical. Neil Madden still warns against rushing to
+pure post-quantum schemes because some have seen recent attacks.
+
+Lattice schemes remain live in other proposals (ML-DSA-65 P2MR leaf draft, bips
+PR #2398; Hunter Beast's earlier P2QRH included Falcon).

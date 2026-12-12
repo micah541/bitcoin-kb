@@ -1,0 +1,50 @@
+---
+title: 'What was the reported elliptic-curve attack in December 2026?'
+type: question
+summary: 'Anthropic and OpenAI said (Dec 5) they found weaknesses in deployed cryptography; the NSA advised immediate PQC transition; the method is unpublished and widely read as a classical attack on ~256-bit curves.'
+last_checked: 2026-12-12
+confidence: low
+sources:
+  - https://www.anthropic.com/news/joint-statement-cryptography
+  - https://openai.com/index/joint-statement-post-quantum-cryptography/
+  - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+  - https://words.filippo.io/nsa-advisory/
+  - https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
+  - https://www.johndcook.com/blog/2026/12/05/dlp-attack/
+  - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
+related:
+  - ../glossary/ecdlp-and-security-bits.md
+  - is-secp256k1-affected.md
+  - ../sources/2026-12-05-ai-lab-statement-and-nsa-advisory.md
+---
+
+# What was the reported EC attack?
+
+**What is on the record:**
+
+- **NSA advisory (dated Dec 1-2, 2026):** urges immediate acceleration to
+  post-quantum cryptography; for interim PKI recommends RSA-3072 or P-384.
+- **Anthropic / OpenAI joint statement (2026-12-05):** "found weaknesses in some of the
+  cryptography that protects the internet", weaknesses "in the underlying
+  mathematics"; findings "do not affect NIST's post-quantum standards" and "aren't an
+  immediate threat to the public." No algorithm, curve, or cost named. Methods
+  withheld. Both companies say they will finish their own migrations in the first
+  half of 2027.
+- **Browser and CDN moves:** Chrome plans to stop trusting ECDSA P-256 CA keys from
+  2027-03-15; Cloudflare pulled a PQ timeline from 2029 to 2027 (per Ruffing's post).
+
+**What is inference:**
+
+- Filippo Valsorda (2026-12-02): advisory points at a classical attack on P-256,
+  Ed25519 and X25519; P-384 and RSA look acceptable as interim options.
+- Speculation (Menezes via Madden; John D. Cook) that the attack runs in about the
+  cube root of the group order, making 256-bit curves ~85-bit. Unconfirmed.
+- NYT reporting (cited by Ruffing) says it runs on classical computers. Cost reported
+  as hundreds of millions to billions of dollars, per key or one-time unknown.
+
+**Skeptics:** Neil Madden notes the AI labs have not solved public challenges
+(Certicom) that would prove it; NSA/CISA say no "immediate and widespread threat."
+Greg (Tao Effect) on bitcoin-dev: "There is no urgency." RobinLinus asks for a
+zero-knowledge proof. AdamISZ: we must "accept the discomfort of knowing very little."
+
+**For Bitcoin:** see [is-secp256k1-affected](is-secp256k1-affected.md).

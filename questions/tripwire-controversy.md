@@ -1,0 +1,42 @@
+---
+title: 'Why is the tripwire controversial?'
+type: question
+summary: 'Supporters see it as a pre-agreed, non-confiscatory way to retire EC paths; critics call it coercive, novel, abusable, and useless against a malicious attacker.'
+last_checked: 2026-12-12
+confidence: medium
+sources:
+  - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
+  - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+  - https://hashcover.org
+  - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
+related:
+  - ../glossary/tripwire.md
+  - ../proposals/tripwire-bip.md
+---
+
+# The tripwire controversy
+
+**For (Wuille, Specter1, design authors):**
+
+- Users of the new output type know up front that EC leaves can be disabled, so a
+  later disabling is not confiscation; it caps how long EC stays enabled.
+- Coins stay spendable through the mandatory SHRINCS leaf.
+- Specter1: "a tripwire is like any other protocol rule"; a signature proves
+  ownership only while EC is secure. Could accept an optional tripwire, on by default.
+
+**Against:**
+
+- **Coercion:** shinobi calls the binary choice "soft coercion" that "is
+  definitionally coercion" and prefers additive options; calle: planned disabling is
+  "too close to confiscation."
+- **Novel and abusable:** hashcover calls it "a complex, novel design with unclear
+  motivations" that "could be abused to disable secp256k1 wholly for P2MR coins."
+- **Not a security feature:** only a benign breaker would trip it; a malicious one
+  steals quietly (stated by the design itself).
+- **Wrong tool for a sudden break:** sjors (2026-12-12): tripwires suit slow
+  migrations; "If Tim's analysis is correct, I think we should forget about
+  tripwires."
+- **Miner games:** Riard: a flag transaction can be reorged out by miners colluding
+  with an attacker.
+- **Small outputs:** xstoicunicornx: small outputs may become effectively unspendable
+  under a tripwire (SHRINCS fallback fees exceed their value).
