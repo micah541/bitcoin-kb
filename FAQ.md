@@ -13,5 +13,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "OK now I'm more confused.  Does it automatically go into effect after 20 years?" | [Does the tripwire go into effect after 20 years?](basics/does-the-tripwire-activate-after-20-years.md) |
 | "So if 10% of miners wanted to accept bribes ... Satoshi's coin could drained" | [Could Satoshi's coins be drained?](basics/could-satoshis-coins-be-drained.md) |
 | "The biggest thing I've heard about tripwire is it forces everybody into a certain type of output ... Does every future output have to be [the new] type?" | [Does the tripwire force everyone into one kind of output?](basics/does-the-tripwire-force-everyone-into-the-new-output.md) |
+| "Brandon Black ... and James O'Beirne keep saying that it's taking away the options of secp256k1 but you're telling me that we can still send to that" | [Why do people say secp256k1 is being taken away?](basics/is-secp256k1-being-taken-away.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

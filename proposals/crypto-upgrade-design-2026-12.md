@@ -16,6 +16,7 @@ related:
   - ../glossary/p-521.md
   - ../glossary/tripwire.md
   - hashcover.md
+  - ../basics/is-secp256k1-being-taken-away.md
 ---
 
 # The Dec 2026 cryptography upgrade design

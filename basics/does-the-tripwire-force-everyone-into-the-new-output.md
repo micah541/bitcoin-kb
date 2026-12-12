@@ -12,6 +12,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://bips.dev/361/
 related:
+  - is-secp256k1-being-taken-away.md
   - what-is-the-tripwire.md
   - could-satoshis-coins-be-drained.md
   - ../questions/tripwire-controversy.md
@@ -68,5 +69,6 @@ the "forces everybody" line you heard.
 
 ## Want more?
 
+- Why Brandon Black and James O'Beirne say secp256k1 is being taken away: [is-secp256k1-being-taken-away](is-secp256k1-being-taken-away.md)
 - Full list of objections: [tripwire-controversy](../questions/tripwire-controversy.md)
 - What happens to old coins: [could-satoshis-coins-be-drained](could-satoshis-coins-be-drained.md)
