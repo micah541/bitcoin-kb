@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - is-the-tripwire-a-single-transaction.md
   - ../glossary/tripwire.md
   - ../glossary/nums-point.md
   - ../questions/tripwire-controversy.md
@@ -61,6 +62,8 @@ security mechanism as it can only be triggered by a benign ECDLP breaker"
 ([design post](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)).
 
 ## Want more?
+
+- Is it just one transaction? [is-the-tripwire-a-single-transaction](is-the-tripwire-a-single-transaction.md)
 
 - Full definition and variants: [glossary/tripwire](../glossary/tripwire.md)
 - Why people fight about it: [tripwire-controversy](../questions/tripwire-controversy.md)
