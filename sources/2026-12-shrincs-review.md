@@ -76,7 +76,7 @@ All of this is from [shrincs.review](https://shrincs.review) and the tagged
 |---|---|---|
 | shrincs.review | Human-accepted findings (bugs, spec gaps, test gaps) from agent-assisted review | this page |
 | lean-SHRINCS (shrincs-bip issue #169) | Machine-checked Lean proofs of correctness, costs and state safety; security reduction still open | [what-needs-proving-for-shrincs](../questions/what-needs-proving-for-shrincs.md) |
-| shrincspl.us / shrincs.golf | A contest for new, smaller Lean-certified stateless schemes, not SHRINCS itself | [what-needs-proving-for-shrincs](../questions/what-needs-proving-for-shrincs.md#the-shrincspl-us-challenge) |
+| shrincspl.us / shrincs.golf | A contest for new, smaller Lean-certified stateless schemes, not SHRINCS itself | [what-needs-proving-for-shrincs](../questions/what-needs-proving-for-shrincs.md#the-shrincsplus-challenge) |
 
 The review and the Lean work complement each other: proofs cover what was specified, and
 review catches what was never specified, such as where a wallet keeps its counters.
