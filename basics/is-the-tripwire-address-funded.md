@@ -50,7 +50,7 @@ outputs totalling **1,866 sats** (a few dollars), and none has been spent
   so these look like markers or tests, not a prize. That is our reading; the funders are
   unknown.
 - The first three predate the draft's Dec 5 posting. That is unsurprising, because the
-  BIP-341 NUMS point has been public since 2021 and anyone could compute the address.
+  BIP-341 NUMS point has been public for years and anyone could compute the address.
 
 ## What a spend would mean today
 
