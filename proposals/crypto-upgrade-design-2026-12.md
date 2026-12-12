@@ -11,6 +11,7 @@ sources:
   - https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography
   - https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/
 related:
+  - ../people/antoine-poinsot.md
   - ../glossary/p2mr.md
   - ../glossary/shrincs.md
   - ../glossary/p-521.md

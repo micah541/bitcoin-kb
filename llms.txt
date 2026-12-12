@@ -73,6 +73,7 @@ Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 
 ## People (who argues what, with links to their own writing)
 
+- [Antoine Poinsot (darosior, AntoineP; Chaincode Labs)](people/antoine-poinsot.md): Bitcoin Core developer at Chaincode Labs who blogs at antoinep.com. In June 2026 he argued for a Taproot clone with post-quantum leaves (P2TRv2) and against P2MR and freezing. In December 2026 he co-signed the joint statement making post-quantum signatures a top priority, then posted the Dec 7 design (P2MR, SHRINCS, P-521, tripwire), adding secp256k1 hybrids after pushback.
 - [Neha Narula (MIT Digital Currency Initiative)](people/neha-narula.md): Director of the MIT Digital Currency Initiative. In two April 2026 blog posts she argues the quantum risk is worth acting on now, favours P2MR (BIP 360) plus a hash-based signature such as SHRINCS, would delay any decision on freezing coins until a quantum computer looks close, and says miner incentives to reorg over exposed coins are the one thing that might justify switching elliptic curves off. In December 2026 she criticised how the reported attack was disclosed. We found no posts by her on Delving or the bitcoin-dev list.
 
 ## Source digests (dated summaries of key threads)
