@@ -9,6 +9,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - who-sends-the-tripwire-transaction.md
   - what-is-the-tripwire.md
   - ../proposals/tripwire-bip.md
   - ../proposals/p2xx-tripwire-miner-lockdown.md
@@ -51,6 +52,7 @@ the next block" ([June 2026](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3
 
 ## Want more?
 
+- Who sends it: [who-sends-the-tripwire-transaction](who-sends-the-tripwire-transaction.md)
 - The basic idea: [what-is-the-tripwire](what-is-the-tripwire.md)
 - The trigger-only BIP: [tripwire-bip](../proposals/tripwire-bip.md)
 - The variants: [p2xx-tripwire-miner-lockdown](../proposals/p2xx-tripwire-miner-lockdown.md)

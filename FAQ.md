@@ -7,5 +7,6 @@ Each page links to the detailed pages. Newest at the bottom.
 |---|---|
 | "Can you explain to me tripwire" | [What is the tripwire, in plain terms?](basics/what-is-the-tripwire.md) |
 | "OK, so this is a transaction a single a single transaction" | [Is the tripwire a single transaction?](basics/is-the-tripwire-a-single-transaction.md) |
+| "OK, who sends this transaction? Where does it come from?" | [Who sends the tripwire transaction?](basics/who-sends-the-tripwire-transaction.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
