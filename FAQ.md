@@ -3,6 +3,8 @@
 Plain-language answers, one page each, listed in the words the question was first asked.
 Each page links to the detailed pages. Newest at the bottom.
 
+**Start here:** [Where does the debate stand? (as of 2026-12-12)](basics/where-does-the-debate-stand.md)
+
 | Asked as | Plain answer |
 |---|---|
 | "Can you explain to me tripwire" | [What is the tripwire, in plain terms?](basics/what-is-the-tripwire.md) |
@@ -17,5 +19,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "If 95% of miners decide they want more fees they could do that, but only if most users had moved to the new output type ... people would use [classic outputs] right" | [Could miners trip the tripwire just to earn more fees?](basics/would-miners-trip-it-for-fees.md) |
 | "The biggest concern for me is on-spend attacks create massive reorg risk" | [Does tripping the tripwire create reorg risk?](basics/does-the-tripwire-create-reorg-risk.md) |
 | "If someone can crack keys in 20 to 30 minutes ... pay a miner 100x the block reward to double spend by going back two blocks" | [Could a fast quantum attacker bribe miners to reorg recent spends?](basics/could-a-fast-quantum-attacker-bribe-a-reorg.md) |
+| "Is there some kind of summary of the debate as it stands right now around the cryptography upgrade/transition proposed that you could recommend to me?" | [Where does the debate stand?](basics/where-does-the-debate-stand.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

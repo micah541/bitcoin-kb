@@ -6,7 +6,9 @@ last_checked: 2026-12-12
 
 # bitcoin-kb
 
-**New here?** Start with [FAQ.md](FAQ.md) or `basics/`: plain answers to beginner questions.
+**New here?** Read [where the debate stands](basics/where-does-the-debate-stand.md)
+(a one-page map, updated 2026-12-12), then [FAQ.md](FAQ.md) or `basics/` for plain answers
+to beginner questions.
 
 Short, sourced markdown pages on the live debate about moving Bitcoin off
 secp256k1 and onto new signature schemes (P-521, SHRINCS, SLH-DSA and others),
