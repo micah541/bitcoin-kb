@@ -31,10 +31,11 @@ Building blocks, bottom up:
   path. Small, but you must never reuse a leaf, so the signer keeps a counter
   ("state").
 - **Few-time signatures (FORS, HORS):** tolerate a few uses per key.
-- **Hypertree of these (SPHINCS+ / SLH-DSA):** pick the leaf pseudorandomly from the
+- **Hypertree of these (SPHINCS+ / SLH-DSA, [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)):** pick the leaf pseudorandomly from the
   message, with trees so large that collisions are negligible. No counter needed
   ("stateless"), at the cost of signatures of several kilobytes.
 
+Bitcoin-tuned analysis: [Kudinov and Nick, eprint 2025/2203](https://eprint.iacr.org/2025/2203).
 Bitcoin-relevant schemes: [SHRINCS](shrincs.md) (stateful compact path with a
 stateless fallback), [SLH-DSA](sphincs-plus-slh-dsa.md) (NIST FIPS 205). See
 [stateful-vs-stateless](stateful-vs-stateless.md).
