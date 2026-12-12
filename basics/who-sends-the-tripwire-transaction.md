@@ -11,6 +11,7 @@ sources:
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
   - https://gnusha.org/pi/bitcoindev/20130913060758.GC4242@savin/T
 related:
+  - is-the-tripwire-address-funded.md
   - what-is-the-tripwire.md
   - is-the-tripwire-a-single-transaction.md
   - ../proposals/tripwire-bip.md
@@ -57,6 +58,7 @@ choose to announce it.
 
 ## Want more?
 
+- Is the address funded now? [is-the-tripwire-address-funded](is-the-tripwire-address-funded.md)
 - What the tripwire is: [what-is-the-tripwire](what-is-the-tripwire.md)
 - One transaction or more: [is-the-tripwire-a-single-transaction](is-the-tripwire-a-single-transaction.md)
 - Why people object: [tripwire-controversy](../questions/tripwire-controversy.md)

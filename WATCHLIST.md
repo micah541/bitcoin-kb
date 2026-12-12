@@ -41,3 +41,4 @@ evidence about the attack, positions changing (especially secp256k1 and tripwire
 - [Roasbeef/btclean](https://github.com/Roasbeef/btclean/issues/47): btcd Go code proved against a Lean spec.
 - [shrincspl.us challenge](https://www.yukon.org/shrincspl-us) and [Layr-Labs/shrincs.golf](https://github.com/Layr-Labs/shrincs.golf): leaderboard of Lean-certified stateless schemes.
 - [shrincs.review](https://shrincs.review): open agent-assisted review; watch accepted findings and any high or critical claims.
+- [Tripwire address on mempool.space](https://mempool.space/address/bc1p2zffkaxp5py4fdutfdsrt6t6tcrc5ks09rkfd428hlhf4n5q8tqqwv7ahk): 1,866 sats unspent as of 2026-12-12; any spend is news.
