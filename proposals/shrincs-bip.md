@@ -12,6 +12,7 @@ sources:
   - https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/
 related:
   - ../glossary/shrincs.md
+  - ../questions/what-needs-proving-for-shrincs.md
   - crypto-upgrade-design-2026-12.md
   - hashcover.md
 ---
@@ -56,3 +57,6 @@ favors SHRINCS alone in a maximally flexible way.
 - Size and fee cost for Lightning and other off-chain protocols (Antoine Riard,
   2026-08-31, estimated ~90x signature bytes; conduition: ~14.8x in weight).
 - Limited independent cryptanalysis so far (rijndael).
+
+**Formal verification:** what is proved in Lean so far and what is open (the security
+reduction) is on [what-needs-proving-for-shrincs](../questions/what-needs-proving-for-shrincs.md).
