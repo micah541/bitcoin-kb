@@ -17,6 +17,7 @@ related:
   - ../glossary/shrincs.md
   - ../questions/what-happened-to-hawk.md
   - ../people/nic-carter.md
+  - 2026-12-08-khattar-et-al-on-spend-attacks.md
 ---
 
 # Ann Dooms's crypto primer (Dec 9, 2026)
@@ -75,9 +76,10 @@ reasoning, we say so.
   attack on cryptocurrencies. The paper is real:
   [Khattar, Zalcman, Ekerå, Babbush and Gidney, arXiv 2612.13694](https://arxiv.org/abs/2612.13694)
   (Dec 8, 2026), "Quantum attacks on elliptic curve cryptography within the block times
-  of most cryptocurrencies"; it estimates about 21 seconds per secp256k1 key. **The arXiv
-  page lists no affiliations, so we have not confirmed her description of who wrote
-  it.**
+  of most cryptocurrencies"; it estimates about 21 seconds per secp256k1 key. Her
+  attribution checks out against the PDF's author block: four authors are at Google
+  Quantum AI, and Martin Ekerå is listed at KTH and the Swedish NCSA (Swedish Armed
+  Forces). See [our summary of the paper](2026-12-08-khattar-et-al-on-spend-attacks.md).
 - The second is a new **classical** attack on elliptic curves. She says New York Times
   reporting points that way; **we could not open the NYT article.**
 
@@ -159,7 +161,7 @@ reasoning, we say so.
 | Anthropic formal-math repository, lattices | not verified |
 | CISA joint statement | not verified |
 | Anthropic joint statement on PQ transition | verified |
-| arXiv 2612.13694 | verified (affiliations not shown on the page) |
+| arXiv 2612.13694 | verified (affiliations confirmed in the PDF) |
 | NYT, Dec 9, 2026 | not verified (could not open) |
 | De Tijd column | not verified (could not open) |
 | ePrint 2026/2913 | verified (no mention of AI on the page) |

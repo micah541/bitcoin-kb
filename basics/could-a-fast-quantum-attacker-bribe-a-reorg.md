@@ -12,6 +12,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4
   - https://bips.dev/361/
+  - https://arxiv.org/abs/2612.13694
 related:
   - ../people/neha-narula.md
   - does-the-tripwire-create-reorg-risk.md
@@ -19,6 +20,7 @@ related:
   - could-satoshis-coins-be-drained.md
   - ../proposals/bip-360-p2mr.md
   - ../proposals/bip-361-legacy-sunset.md
+  - ../sources/2026-12-08-khattar-et-al-on-spend-attacks.md
 ---
 
 # Could a fast quantum attacker bribe miners to reorg recent spends?
@@ -51,6 +53,14 @@ of the real spends. This stretches BIP 360's "short exposure" from the mempool t
 block shallow enough to bribe a reorg of. (BIP 360 even renamed "long range" to "long
 exposure" so the term wouldn't be confused with reorgs; the overlap you spotted is real.)
 
+**How fast is fast?** A Dec 8, 2026 Google Quantum AI paper estimates that a fleet of
+13 quantum-networked (or 37 classically linked) machines could recover a secp256k1 key in
+about **21 seconds** after it appears, giving a ~96% chance of cracking it before the
+next block ([arXiv 2612.13694](https://arxiv.org/abs/2612.13694);
+[our summary](../sources/2026-12-08-khattar-et-al-on-spend-attacks.md)). At that speed the
+mempool race alone usually wins, so a reorg bribe would mainly matter for spends that
+already confirmed.
+
 ## What the proposals say
 
 - Neha Narula (MIT DCI) names "miner incentives for reorgs to battle for the coins" as
@@ -58,6 +68,9 @@ exposure" so the term wouldn't be confused with reorgs; the overlap you spotted 
   ([roadmap, April 2026](https://nehanarula.org/2026/04/20/bitcoin-and-quantum-a-roadmap.html);
   [our page](../people/neha-narula.md)).
 - We found no Delving or mailing-list post analysing a reorg plus short-exposure attack in detail.
+  The closest published mention is that paper's Ethereum section, which lists "malicious
+  validators" inducing "a shallow blockchain reorganization" to delay a target
+  transaction; it says nothing about reorgs on Bitcoin.
 - Closest: Sjors noted the 100-block coinbase maturity makes some outputs "more vulnerable
   to short-range attacks," and Wuille said "if thefts are happening, I think it's all too
   late anyway" ([thread, June to July 2026](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U)).
@@ -82,3 +95,4 @@ exposure" so the term wouldn't be confused with reorgs; the overlap you spotted 
 
 - Reorgs around the trigger itself: [does-the-tripwire-create-reorg-risk](does-the-tripwire-create-reorg-risk.md)
 - Old coins: [could-satoshis-coins-be-drained](could-satoshis-coins-be-drained.md)
+- The 21-second on-spend paper: [summary](../sources/2026-12-08-khattar-et-al-on-spend-attacks.md)
