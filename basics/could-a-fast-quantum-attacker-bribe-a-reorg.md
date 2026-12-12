@@ -13,6 +13,7 @@ sources:
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4
   - https://bips.dev/361/
 related:
+  - ../people/neha-narula.md
   - does-the-tripwire-create-reorg-risk.md
   - is-secp256k1-being-taken-away.md
   - could-satoshis-coins-be-drained.md
@@ -52,7 +53,11 @@ exposure" so the term wouldn't be confused with reorgs; the overlap you spotted 
 
 ## What the proposals say
 
-- We found no Delving or mailing-list post analysing a reorg plus short-exposure attack.
+- Neha Narula (MIT DCI) names "miner incentives for reorgs to battle for the coins" as
+  the thing that might force elliptic curves to be switched off, with years of warning
+  ([roadmap, April 2026](https://nehanarula.org/2026/04/20/bitcoin-and-quantum-a-roadmap.html);
+  [our page](../people/neha-narula.md)).
+- We found no Delving or mailing-list post analysing a reorg plus short-exposure attack in detail.
 - Closest: Sjors noted the 100-block coinbase maturity makes some outputs "more vulnerable
   to short-range attacks," and Wuille said "if thefts are happening, I think it's all too
   late anyway" ([thread, June to July 2026](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U)).

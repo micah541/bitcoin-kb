@@ -8,7 +8,7 @@ No third-party dependencies.
 import os, re, sys, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FOLDERS = ["basics", "glossary", "proposals", "questions", "sources"]
+FOLDERS = ["basics", "glossary", "people", "proposals", "questions", "sources"]
 REQUIRED = {"title", "type", "summary", "last_checked", "sources"}
 SITE = "https://micah541.github.io/bitcoin-kb"  # placeholder until the repo exists
 
@@ -82,6 +82,7 @@ def write_llms(pages):
         "questions": "Questions (direct answers with more detail)",
         "glossary": "Glossary (one term per page)",
         "proposals": "Proposals (what each changes, sizes, status, objections)",
+        "people": "People (who argues what, with links to their own writing)",
         "sources": "Source digests (dated summaries of key threads)",
     }
     newest = max(p[3] for v in pages.values() for p in v)
@@ -97,7 +98,7 @@ def write_llms(pages):
         f"Last updated: {newest}. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.",
         "",
     ]
-    for folder in ["basics", "questions", "glossary", "proposals", "sources"]:
+    for folder in ["basics", "questions", "glossary", "proposals", "people", "sources"]:
         out.append(f"## {heads[folder]}")
         out.append("")
         for rel, title, summary, _ in pages[folder]:

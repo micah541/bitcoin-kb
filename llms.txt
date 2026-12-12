@@ -71,6 +71,10 @@ Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 - [Urgent minimal fork with P2MR EC leaves (sjors, Dec 12)](proposals/sjors-urgent-p2mr-ec-leaves.md): Sjors Provoost's Dec 12 suggestion - drop tripwires, ship a simple urgent soft fork with p2mr() leaves using secp256k1, P-521 or both, and add SHRINCS later.
 - [Tripwire BIP draft (conduition)](proposals/tripwire-bip.md): A draft BIP that defines only a one-way trigger - a spend of a NUMS-locked output, or long BIP-9 signalling - that other BIPs can make rules depend on.
 
+## People (who argues what, with links to their own writing)
+
+- [Neha Narula (MIT Digital Currency Initiative)](people/neha-narula.md): Director of the MIT Digital Currency Initiative. In two April 2026 blog posts she argues the quantum risk is worth acting on now, favours P2MR (BIP 360) plus a hash-based signature such as SHRINCS, would delay any decision on freezing coins until a quantum computer looks close, and says miner incentives to reorg over exposed coins are the one thing that might justify switching elliptic curves off. In December 2026 she criticised how the reported attack was disclosed. We found no posts by her on Delving or the bitcoin-dev list.
+
 ## Source digests (dated summaries of key threads)
 
 - ["Giving teeth to expected EC disabling" (bitcoin-dev, Jun-Aug 2026)](sources/2026-06-wuille-p2xx-tripwire-thread.md): Digest of Pieter Wuille's mailing-list thread that introduced the tripwire and miner-lockdown ideas.
