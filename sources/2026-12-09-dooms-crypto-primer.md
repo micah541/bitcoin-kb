@@ -18,6 +18,7 @@ related:
   - ../questions/what-happened-to-hawk.md
   - ../people/nic-carter.md
   - 2026-12-08-khattar-et-al-on-spend-attacks.md
+  - 2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
 ---
 
 # Ann Dooms's crypto primer (Dec 9, 2026)
@@ -92,8 +93,9 @@ reasoning, we say so.
   a large one-off computation on a specific curve can make later attacks on that curve
   cheaper, and millions of users share the same curves. She also cites Neal Koblitz and
   Alfred Menezes, "A Riddle Wrapped in an Enigma" (2015), which speculated that the NSA
-  might hold such an advantage. (Both papers are named in the primer; we have not linked
-  them here.)
+  might hold such an advantage ([ePrint 2015/1018](https://eprint.iacr.org/2015/1018);
+  [our summary](2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md)). (The Bernstein and
+  Lange paper is named in the primer; we have not linked it.)
 - **The rumour:** a classical attack on the standard curve P-256 running in about
   N^{1/3}. She says **it is unclear whether that is total cost or cost after a large
   precomputation**; a true total cost of N^{1/3} would be a fundamental breakthrough.

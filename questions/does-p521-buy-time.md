@@ -10,6 +10,7 @@ sources:
   - https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
   - https://www.johndcook.com/blog/2026/12/05/dlp-attack/
 related:
+  - ../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
   - ../glossary/p-521.md
   - ../glossary/ecdlp-and-security-bits.md
   - ../proposals/sjors-urgent-p2mr-ec-leaves.md
@@ -35,3 +36,6 @@ reading). Neil Madden recommends P-384 or Ed448 over P-521 for speed.
 **Always true:** P-521 is not post-quantum. Proposals that use it pair it with a
 SHRINCS path or plan a later post-quantum fork. [shinobi](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588): an output type without a
 real PQ scheme adds little beyond a higher attack cost.
+
+**Background:** the same n^(1/3) logic is why the NSA's 2015 move from P-256 to P-384
+looked suspicious to Koblitz and Menezes ([our summary](../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md)).

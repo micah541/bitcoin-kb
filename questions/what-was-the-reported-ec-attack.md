@@ -18,6 +18,7 @@ related:
   - is-secp256k1-affected.md
   - ../sources/2026-12-05-ai-lab-statement-and-nsa-advisory.md
   - ../sources/2026-12-09-dooms-crypto-primer.md
+  - ../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
 ---
 
 # What was the reported EC attack?
@@ -43,7 +44,9 @@ related:
   cube root of the group order, making 256-bit curves ~85-bit. Unconfirmed. Ann Dooms's
   [Dec 9 primer](../sources/2026-12-09-dooms-crypto-primer.md#4-the-rumoured-cube-root-attack-on-p-256)
   sets out the same rumour for P-256 with a table (P-384 128, P-521 173.7 bits) and notes it
-  is unclear whether the figure includes a large precomputation.
+  is unclear whether the figure includes a large precomputation. Koblitz and Menezes asked
+  in 2015 whether the NSA had such an algorithm, after it dropped P-256 for P-384
+  ([our summary](../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md#the-n13-question-32-the-part-that-matters-in-2026)).
 - NYT reporting (cited by [Ruffing](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)) says it runs on classical computers. Cost reported
   as hundreds of millions to billions of dollars, per key or one-time unknown.
 

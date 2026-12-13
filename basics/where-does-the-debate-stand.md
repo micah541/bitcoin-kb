@@ -22,6 +22,7 @@ related:
   - ../proposals/crypto-upgrade-design-2026-12.md
   - ../sources/2026-12-12-ruffing-move-off-secp256k1.md
   - ../sources/2026-12-09-dooms-crypto-primer.md
+  - ../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
 ---
 
 # Where does the debate stand? (as of 2026-12-12)
@@ -38,7 +39,8 @@ for everyone (the "tripwire"), and what happens to old coins. This changes daily
   ([statement](https://www.anthropic.com/news/joint-statement-cryptography);
   [our page](../questions/what-was-the-reported-ec-attack.md)). The method is
   unpublished; the leading rumour is a classical attack that cuts 256-bit curves to about
-  85 bits (unconfirmed).
+  85 bits (unconfirmed). Koblitz and Menezes raised the same possibility about the NSA
+  in 2015 ([our summary](../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md)).
 - On Dec 12, Tim Ruffing wrote that "a very bad attack is well within the realm of
   possibility" and that moving off secp256k1 "has to be Bitcoin's top priority"
   ([Delving 3588](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588);

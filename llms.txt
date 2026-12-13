@@ -2,7 +2,7 @@
 
 > Short, dated, sourced markdown pages on Bitcoin's 2026 debate about moving off secp256k1: P-521, SHRINCS, SLH-DSA/SPHINCS+, P2MR (BIP 360), tripwires, witness space. Read this index, then open only the pages you need. Every page has `last_checked` and `sources` in its front matter; treat claims older than a few weeks as possibly stale and prefer the linked primary sources.
 
-Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
+Last updated: 2026-12-13. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
 
 ## Basics (plain-language answers to beginner questions; start here if new)
 
@@ -82,6 +82,7 @@ Last updated: 2026-12-12. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 
 ## Source digests (dated summaries of key threads)
 
+- [Koblitz and Menezes, "A Riddle Wrapped in an Enigma" (2015, revised 2018)](sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md): Neal Koblitz and Alfred Menezes weigh theories about the NSA's August 2015 statement telling vendors not to spend money moving to elliptic-curve Suite B and to prepare for post-quantum crypto instead, while quietly dropping P-256 and keeping P-384. They doubt the NSA can break ECC or rigged the NIST curves. They take seriously that the NSA might know an n^(1/3) classical ECDLP algorithm without Bernstein and Lange's impractical precomputation, which would explain dropping P-256 for P-384. Their favoured explanation is political: after the Dual EC scandal the NSA wanted a clean break from promoting ECC. The 2026 rumour of a cube-root attack on 256-bit curves revives exactly their section 3.2.
 - ["Giving teeth to expected EC disabling" (bitcoin-dev, Jun-Aug 2026)](sources/2026-06-wuille-p2xx-tripwire-thread.md): Digest of Pieter Wuille's mailing-list thread that introduced the tripwire and miner-lockdown ideas.
 - [HAWK attack and withdrawal (Jul 28-30, 2026)](sources/2026-07-hawk-withdrawal.md): Digest of Anthropic's HAWK key-recovery paper, the HAWK team's withdrawal from NIST, and the pqc-forum replies including the SQIsign isogeny question.
 - ["SHRINCS: an efficient hash-based signature scheme for Bitcoin (first draft)" (bitcoin-dev, Aug-Sep 2026)](sources/2026-08-shrincs-first-draft-thread.md): Digest of conduition's first SHRINCS draft announcement and the replies on cost accounting and BIP process.
