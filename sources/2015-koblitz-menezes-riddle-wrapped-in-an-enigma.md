@@ -8,6 +8,7 @@ confidence: high
 sources:
   - https://eprint.iacr.org/2015/1018
 related:
+  - ../basics/could-the-curves-be-rigged.md
   - ../questions/what-was-the-reported-ec-attack.md
   - ../questions/does-p521-buy-time.md
   - ../glossary/ecdlp-and-security-bits.md

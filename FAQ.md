@@ -22,5 +22,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "Is there some kind of summary of the debate as it stands right now around the cryptography upgrade/transition proposed that you could recommend to me?" | [Where does the debate stand?](basics/where-does-the-debate-stand.md) |
 | "I seem to remember Matt Corallo explaining ... why the freeze Satoshi coins was most likely outcome for game theory reasons" | [Matt Corallo: why a freeze (burn) is likely](people/matt-corallo.md) |
 | "If there is an attack on elliptic curves ... does a 521 elliptical curve seed phrase need to be 24 or can it still be 12 words?" | [Does a curve attack weaken my seed phrase? Do 12 words still do for P-521?](basics/does-a-curve-attack-weaken-seed-phrases.md) |
+| "If someone was you know the NSA or whoever was trying to rig this ahead of time is there any idea what they would be looking for about the prime number" | [Could the curves have been rigged?](basics/could-the-curves-be-rigged.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
