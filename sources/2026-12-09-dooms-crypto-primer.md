@@ -11,6 +11,7 @@ sources:
   - https://eprint.iacr.org/2026/2913
   - https://www.anthropic.com/legal/aup
 related:
+  - 2026-11-30-anthropic-lattice-papers.md
   - ../questions/what-was-the-reported-ec-attack.md
   - ../glossary/ecdlp-and-security-bits.md
   - ../glossary/lattice-signatures.md
@@ -60,8 +61,8 @@ reasoning, we say so.
   level; and **the theorem's conditions do not hold for the current ML-KEM and ML-DSA
   parameters.** The lesson she draws is that lattice security can't be judged by total
   dimension alone; the algebraic structure matters too.
-- Her footnote links Anthropic's formal-math repository (lattices folder). **We have not
-  verified that link.** For the July 2026 Anthropic attack that ended HAWK, a different
+- Her footnote links Anthropic's formal-math repository (lattices folder). Verified
+  2026-12-14; see [our summary of the four papers](2026-11-30-anthropic-lattice-papers.md). For the July 2026 Anthropic attack that ended HAWK, a different
   result, see [what-happened-to-hawk](../questions/what-happened-to-hawk.md).
 
 ## 3. Why the rush? The December statements
@@ -160,7 +161,7 @@ reasoning, we say so.
 
 | Her footnote | Status |
 |---|---|
-| Anthropic formal-math repository, lattices | not verified |
+| Anthropic formal-math repository, lattices | verified (README) |
 | CISA joint statement | not verified |
 | Anthropic joint statement on PQ transition | verified |
 | arXiv 2612.13694 | verified (affiliations confirmed in the PDF) |

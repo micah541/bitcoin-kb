@@ -17,6 +17,7 @@ sources:
   - https://arxiv.org/abs/2612.13694
   - https://shrincs.review
 related:
+  - ../sources/2026-11-30-anthropic-lattice-papers.md
   - ../questions/tripwire-controversy.md
   - ../questions/compare-proposals.md
   - ../proposals/crypto-upgrade-design-2026-12.md
@@ -45,6 +46,11 @@ for everyone (the "tripwire"), and what happens to old coins. This changes daily
   possibility" and that moving off secp256k1 "has to be Bitcoin's top priority"
   ([Delving 3588](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588);
   [our digest](../sources/2026-12-12-ruffing-move-off-secp256k1.md)).
+- Before that, on Nov 30, Anthropic published four lattice papers: a "galactic" quantum
+  algorithm against structured lattices (the family of ML-DSA and Falcon) that is not
+  practical at real sizes, and three results that strengthen unstructured lattices.
+  Neither half touches hash-based SHRINCS
+  ([our summary](../sources/2026-11-30-anthropic-lattice-papers.md)).
 - Separately, a Dec 8 Google Quantum AI paper estimates a future quantum fleet could
   crack a key in about 21 seconds, inside one block
   ([arXiv 2612.13694](https://arxiv.org/abs/2612.13694);

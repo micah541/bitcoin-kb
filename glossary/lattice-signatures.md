@@ -2,13 +2,14 @@
 title: 'Lattice signatures (ML-DSA, Falcon)'
 type: glossary
 summary: 'NIST''s lattice-based post-quantum signatures; smaller than hash-based ones but with newer assumptions, and mostly set aside in the Dec 2026 Bitcoin design.'
-last_checked: 2026-12-12
+last_checked: 2026-12-14
 confidence: medium
 sources:
   - https://csrc.nist.gov/pubs/fips/204/final
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446
 related:
+  - ../sources/2026-11-30-anthropic-lattice-papers.md
   - hash-based-signatures.md
 ---
 
@@ -29,6 +30,12 @@ assumption beyond SHA-256. The [AI-lab statement (2026-12-05)](https://www.anthr
 "do not affect NIST's post-quantum standards", and [Filippo Valsorda](https://words.filippo.io/nsa-advisory/) reads an
 earlier lattice result as theoretical. [Neil Madden](https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/) still warns against rushing to
 pure post-quantum schemes because some have seen recent attacks.
+
+**Anthropic's Nov 30 lattice papers:** a "galactic" quantum algorithm for structured
+lattices that Anthropic says is "not practical for the parameter sets of ML-KEM and
+ML-DSA," plus three results that strengthen unstructured lattices. ML-DSA and Falcon are
+both structured, so the good news doesn't carry over to them
+([our page](../sources/2026-11-30-anthropic-lattice-papers.md)).
 
 **HAWK** (lattice isomorphism based, smaller than Falcon) was withdrawn from NIST's
 additional round on 2026-07-29 after an Anthropic AI-assisted attack halved its
