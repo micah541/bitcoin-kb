@@ -1,0 +1,126 @@
+---
+title: 'Faycal, "What survives an elliptic curve break: ownership, recovery and migration of existing coins" (Delving 3637, Dec 13, 2026)'
+type: source
+summary: 'A three-part Delving post. Part 1 sorts holders by what private evidence would survive if anyone could compute a private key from a public key, and proposes proofs of knowledge for those with surviving secrets plus a per-coin rate limit for coins with no evidence, under one rule: time alone must never transfer ownership. Part 2 surveys about 72 forum topics, compares mechanisms by holder group, and tests an offline "signed pairs" method. Part 3 is a chain census at block 978,959: 35.7% of unspent value (7,189,753 BTC) has its key or script public, and 86.9% of reuse-exposed value arrived after the key or script was already public. Group D (exposed key, nothing else) stays open. Replies from jonathanbulkeley, shridlock and JamesT (QSAVE).'
+last_checked: 2026-12-14
+status: 'active thread; read through Faycal''s two replies of Dec 14 (7 posts)'
+confidence: medium
+sources:
+  - https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637
+related:
+  - ../basics/could-satoshis-coins-be-drained.md
+  - ../proposals/bip-361-legacy-sunset.md
+  - ../questions/do-hashed-addresses-protect-coins.md
+  - ../basics/where-does-the-debate-stand.md
+  - 2026-12-09-faycal-smaller-stateless-shrincs.md
+---
+
+# What survives an elliptic-curve break (Faycal, Delving 3637)
+
+Posted Dec 13, 2026 in three parts
+([thread](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637)).
+The only assumption is that someone can compute a private key from a public key, so it
+covers a classical curve break and a quantum one alike. All numbers below are from the
+posts; we have not rerun the census.
+
+## Part 1: who can still prove ownership
+
+- **The one rule:** "the passage of time must never, by itself, transfer ownership."
+  So a coin nobody touches should not drift to whoever claims it later.
+- **Proof of knowledge (§1.2):** a holder whose address hides the public key (for
+  P2WPKH the chain shows only a hash of it) can prove they know the original key or the
+  seed behind it, without revealing the key, and bind that proof to a post-quantum
+  destination. The proof must rest on maths that doesn't depend on elliptic curves. The
+  catch, in the post's words: "a proof of knowledge needs something to be known that the
+  chain does not already show."
+- **Historical evidence (§1.5):** for the rest, look for evidence created when the coin
+  was made. The post's best candidate is an independently timestamped backup made
+  before the break.
+- **Bounded loss (§1.4):** for coins with no such evidence, limit how much can leave per
+  period and leave the rest under its original key. The worked example: periods of
+  8,064 blocks (about eight weeks) and 32 periods, so a 50 BTC output releases 1.5625 BTC
+  a period. Across all measured P2PK that is about 53,215 BTC per period. The post
+  calls these "illustrative parameters, not recommended consensus settings."
+- **Compared with:** Hourglass V2 (one P2PK spend per block, at most 1 BTC), MartinS84's
+  Transition Budget, shridlock's queue (6.5 BTC per block shared cap), Bram Cohen's
+  rate-limited vault covenant, Jonathan Bulkeley's evidence-graded settlement, James
+  Tagg's QSAVE, Tadge Dryja's recovery framework and BIP 361
+  ([our page](../proposals/bip-361-legacy-sunset.md)).
+
+## Part 2: holder groups and a survey of proposals
+
+Faycal read the 48 topics under Delving's post-quantum tag as of Dec 12 plus 24 related
+ones, about 816 posts, and stresses the counts are "not a poll."
+
+| Group | What they still have | Route | Status (per the post) |
+|---|---|---|---|
+| A1 prepared, online | keys and time | migrate directly | solved |
+| A2 prepared, then offline | a signed authorization | signed pairs or presigned spend | solved in simulation |
+| A3 prepared by commitment | an off-chain opening | commit then reveal | partly solved |
+| B never prepared, kept backup | seed and path, minikey, passphrase | prove the last derivation step | partly solved |
+| C never prepared, accidental secret | hidden key, script, Taproot internal key, unpublished xpub | prove knowledge or commit first | partly solved |
+| D never prepared, exposed key only | "The same key an attacker can derive" | freeze or rate-limited queue | **open** |
+| E custodians, threshold wallets | a signing process | migrate while the quorum can sign | partly solved |
+| F spending after the tripwire | a SHRINCS key | per-input signature, shared certificate, or sweep | solved for cost |
+
+**Signed pairs** (for owners who can sign ahead but may be offline later): each owner
+signs one input paired with one output paying the full amount to a post-quantum address,
+using SIGHASH_SINGLE|ANYONECANPAY. A helper can bundle pairs, drop spent ones and add a
+fee input, but cannot redirect or shrink a payment. Each authorization is enrolled on
+chain; after a cutoff, every P2WPKH spend needs a matching enrollment, and helpers
+deliver the payments. In a 1,000-owner simulation all 989 enrolled coins were eventually
+moved without their owners; with only one archive and that archive lost, 886 stay
+protected and none are delivered. Faycal says real failure rates are unknown.
+
+## Part 3: census at block 978,959
+
+Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satoshi.
+
+| Category | BTC | Share of unspent value |
+|---|---|---|
+| Key visible in the output (P2PK, P2TR, bare multisig) | 1,904,364 | 9.5% |
+| Hashed, key or script already published | 5,285,389 | 26.3% |
+| Hashed, no publication found | 12,929,139 | 64.3% |
+| **Exposed total** | **7,189,753** | **35.7%** |
+
+- **Reuse:** of exposed hashed value, 86.9% "was received after its key or script was
+  already public" (8.5% before, 4.6% in the same block). So most exposure comes from
+  sending to an address that had already revealed its key.
+- **Concentration:** half of exposed hashed value sits on 125 scripts; 62 scripts hold at
+  least 10,000 BTC each (2,247,281 BTC in total). The largest exposed address
+  (248,598 BTC) was emptied just after the snapshot, per shridlock.
+- **P2PK:** 1,702,868.79 BTC unspent; 1,690,600.40 BTC (99.28%) created 2009 to 2011;
+  99.31% came from block rewards; 33,398 keys hold exactly 50 BTC each.
+- **Older than BIP 32:** 1,806,048 BTC of exposed value is on coins from 2009 to 2011,
+  94% of it P2PK.
+- **Cross-checks:** within 0.1 percentage point of duncan0k's total (35.6%) and within
+  1.5% of shridlock's spent-from count; some per-class gaps are unreconciled.
+- **Limits:** the scan doesn't expand compressed keys or follow Taproot internal keys,
+  and misses keys disclosed off chain or on other chains.
+
+## Replies (through Dec 14)
+
+- **jonathanbulkeley:** maps his evidence-graded settlement onto the groups: it covers
+  A1, A2, A3, C, D and E, with D handled by an escrow that "settles after a challenge
+  window." "There is no class yet for B."
+- **shridlock:** the three censuses agree within 1.5%; the 53,215 BTC per period is
+  about 6.6 BTC per block against shridlock's 6.5. Because the limit is per coin, someone
+  who can sign for every key could take the whole 53,215 BTC early in each period. Asks
+  how a rule could tell that a commitment was made before the break.
+- **JamesT (QSAVE):** after activation every spend needs a second proof: an SLH-DSA
+  signature for owners who registered, or a zero-knowledge proof of the wallet seed for
+  those who didn't. A computed key can only move a coin into a recovery output the owner
+  can reclaim, with no deadline. The seed proof covers 64-byte BIP 39 seeds on standard
+  paths, not Bitcoin Core's 32-byte seeds or minikeys.
+- **Faycal (two replies, Dec 14):** nothing on the chain can date when someone became
+  able to forge, so a rule can only fix a cutoff height. Early coins (1,806,048 BTC
+  pre-BIP 32) were made without a second secret, so little evidence beyond the key
+  itself is likely to survive; that is why the post looks for a rule that needs no
+  evidence.
+
+## Why it matters for the debate
+
+This is the most detailed public map so far of the "old coins" problem: who can be
+saved by proofs, who can only be protected by delay, and how much value sits in each
+bucket. It frames group D, mostly early P2PK coins, as the part nobody has solved
+([our page](../basics/could-satoshis-coins-be-drained.md)).

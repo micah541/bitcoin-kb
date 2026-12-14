@@ -15,6 +15,7 @@ sources:
   - https://bips.dev/361/
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
 related:
+  - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - what-is-the-tripwire.md
   - can-miners-trip-the-tripwire.md
   - who-sends-the-tripwire-transaction.md
@@ -38,6 +39,9 @@ no miner bribes are needed.**
   ([Cointelegraph explainer](https://cointelegraph.com/explained/what-happens-to-satoshi-s-1m-bitcoin-if-quantum-computers-go-live)).
   One count puts all P2PK outputs at about 1.70 million BTC as of 2026-12-06
   ([TFTC, 2026-12-07](https://www.tftc.io/hourglass-v2-p2pk-rate-limit-bitcoin-post-quantum-soft-fork)).
+  Faycal's census at block 978,959 gets 1,702,869 BTC in P2PK, 99.28% of it created
+  2009 to 2011, and counts 35.7% of all unspent value as having its key or script
+  public ([our summary](../sources/2026-12-13-faycal-what-survives-an-ec-break.md)).
 - So even if the tripwire went off, those coins would follow the same rules as today.
 
 ## 2. No bribes needed

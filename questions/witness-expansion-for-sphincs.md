@@ -37,8 +37,10 @@ versus 7,856 for SLH-DSA-SHA2-128s ([SHRINCS draft](https://groups.google.com/g/
 - **Discounting signature fields:** Antoine Riard floated it ([bitcoin-dev, 2026-08-31](https://groups.google.com/g/bitcoindev/c/HbVboXIFiG8))
   as a trade-off against DoS surface; conduition replied that cost accounting belongs
   in a separate consensus BIP, not the SHRINCS spec.
-- **Shared certificate for many inputs under one key** ([Faycal, Delving, Dec 2026](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)):
-  saves bytes rather than discounting them.
+- **Shared certificate for many inputs under one key** ([Faycal, Delving 3454, Dec 9](https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454);
+  [our summary](../sources/2026-12-09-faycal-smaller-stateless-shrincs.md)): saves about 700
+  bytes per extra input rather than discounting them. The same thread's "mixed layers"
+  cuts a stateless signature from 5,777 to 5,131 bytes.
 
 **What "reasonable" looks like in numbers** (1-in-2-out P2MR spends, today's 4x
 discount, [AntPower's weight model](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)):

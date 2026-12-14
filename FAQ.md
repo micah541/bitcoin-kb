@@ -24,5 +24,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "If there is an attack on elliptic curves ... does a 521 elliptical curve seed phrase need to be 24 or can it still be 12 words?" | [Does a curve attack weaken my seed phrase? Do 12 words still do for P-521?](basics/does-a-curve-attack-weaken-seed-phrases.md) |
 | "If someone was you know the NSA or whoever was trying to rig this ahead of time is there any idea what they would be looking for about the prime number" | [Could the curves have been rigged?](basics/could-the-curves-be-rigged.md) |
 | "There were four papers dropped by Anthropic regarding cryptography around November 30 ... the other three ... very supportive of the idea that lattice based cryptography is promising" | [Anthropic's four lattice papers](sources/2026-11-30-anthropic-lattice-papers.md) |
+| "thread by Faycal?" | [What survives an EC break (Delving 3637)](sources/2026-12-13-faycal-what-survives-an-ec-break.md); [Smaller stateless SHRINCS (Delving 3454)](sources/2026-12-09-faycal-smaller-stateless-shrincs.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

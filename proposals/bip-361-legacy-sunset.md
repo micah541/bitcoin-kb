@@ -9,6 +9,7 @@ sources:
   - https://bips.dev/361/
   - https://groups.google.com/g/bitcoindev/c/uEaf4bj07rE
 related:
+  - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - ../basics/could-satoshis-coins-be-drained.md
   - ../glossary/exposure-short-vs-long.md
   - ../people/matt-corallo.md

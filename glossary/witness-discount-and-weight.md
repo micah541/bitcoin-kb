@@ -33,7 +33,7 @@ If a block held only such signatures, about 509 would fit (our arithmetic).
   ordinary transactions;
 - raising the block weight limit (a hard fork if done directly);
 - reducing bytes instead: signature aggregation or a shared-certificate format for
-  several inputs under one key ([Faycal, Delving, Dec 2026](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)).
+  several inputs under one key ([Faycal, Delving 3454, Dec 9](../sources/2026-12-09-faycal-smaller-stateless-shrincs.md); also raised in [3446](https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446)).
 
 Status Dec 2026: none of these is part of the main upgrade design. See
 [witness-expansion-for-sphincs](../questions/witness-expansion-for-sphincs.md).

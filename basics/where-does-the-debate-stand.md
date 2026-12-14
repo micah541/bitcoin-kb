@@ -17,6 +17,7 @@ sources:
   - https://arxiv.org/abs/2612.13694
   - https://shrincs.review
 related:
+  - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - ../sources/2026-11-30-anthropic-lattice-papers.md
   - ../questions/tripwire-controversy.md
   - ../questions/compare-proposals.md
@@ -98,6 +99,9 @@ for everyone (the "tripwire"), and what happens to old coins. This changes daily
 3. **Old coins and Satoshi's.** No tripwire touches old outputs, so about 1.1 million BTC
    in early pay-to-public-key outputs stay exposed unless a freeze (BIP 361) or rate limit
    (Hourglass) is adopted ([our page](../basics/could-satoshis-coins-be-drained.md)).
+   Faycal's Dec 13 survey maps which holders could still prove ownership and finds
+   that coins whose only credential is an exposed key remain unsolved
+   ([our summary](../sources/2026-12-13-faycal-what-survives-an-ec-break.md)).
    Nic Carter frames this as a trilemma: protect against forgery, keep old rules fixed,
    or require no action from holders, and pick two
    ([Murmurations II](https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma)).

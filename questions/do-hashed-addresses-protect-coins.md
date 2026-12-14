@@ -8,6 +8,7 @@ sources:
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
   - https://bips.dev/360/
 related:
+  - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - ../glossary/exposure-short-vs-long.md
   - is-secp256k1-affected.md
 ---
@@ -35,3 +36,8 @@ addresses are a reasonable stopgap. [shinobi](https://delvingbitcoin.org/t/why-b
 output types as an alternative to a rushed new output type.
 
 Not advice; read the current state of the debate before acting.
+
+**How much is already exposed:** Faycal's census at block 978,959 finds 26.3% of unspent
+value sits in hashed outputs whose key or script was already published (mostly by address
+reuse), and 86.9% of that value arrived after the key was public
+([our summary](../sources/2026-12-13-faycal-what-survives-an-ec-break.md)).
