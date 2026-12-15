@@ -28,5 +28,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "including P 521 in the new proposal does the fact that that's inside of a root script ... also kill all of the multi Sigue and other things which ECDSA offers" | [Does a P-521 leaf lose ECC features?](basics/does-a-p521-leaf-lose-ecc-features.md) |
 | "Very basic question if I have a single private key for an elliptical curve, can I also use that for all these types of signatures, including the hash based and snore" | [Can one key sign every scheme?](basics/can-one-key-sign-every-scheme.md) |
 | "Does stateless imply, you are reusing the same key" | [Stateful vs stateless](glossary/stateful-vs-stateless.md#stateful-vs-stateless) (see "Does stateless mean reusing the same key?") |
+| "I mean, what if you just assumed that every key was one time use and you would just spend the change back to a entirely new one" | [Stateful vs stateless](glossary/stateful-vs-stateless.md#stateful-vs-stateless) (see "Why not make every key one-time and send change to a fresh key?") |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
