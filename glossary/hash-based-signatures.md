@@ -9,6 +9,7 @@ sources:
   - https://blog.blockstream.com/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/
   - https://eprint.iacr.org/2025/2203
 related:
+  - ../basics/can-one-key-sign-every-scheme.md
   - ../basics/does-a-p521-leaf-lose-ecc-features.md
   - stateful-vs-stateless.md
   - sphincs-plus-slh-dsa.md

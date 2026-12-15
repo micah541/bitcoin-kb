@@ -14,6 +14,7 @@ sources:
   - https://www.projecteleven.com/blog/generating-post-quantum-keypairs-from-a-single-24word-seed-phrase
   - https://stephanlivera.com/episode/719/
 related:
+  - can-one-key-sign-every-scheme.md
   - ../glossary/ecdlp-and-security-bits.md
   - ../glossary/p-521.md
   - ../glossary/shrincs.md
