@@ -2,8 +2,8 @@
 title: 'Faycal, "What survives an elliptic curve break: ownership, recovery and migration of existing coins" (Delving 3637, Dec 13, 2026)'
 type: source
 summary: 'A three-part Delving post. Part 1 sorts holders by what private evidence would survive if anyone could compute a private key from a public key, and proposes proofs of knowledge for those with surviving secrets plus a per-coin rate limit for coins with no evidence, under one rule: time alone must never transfer ownership. Part 2 surveys about 72 forum topics, compares mechanisms by holder group, and tests an offline "signed pairs" method. Part 3 is a chain census at block 978,959: 35.7% of unspent value (7,189,753 BTC) has its key or script public, and 86.9% of reuse-exposed value arrived after the key or script was already public. Group D (exposed key, nothing else) stays open. Replies from jonathanbulkeley, shridlock and JamesT (QSAVE).'
-last_checked: 2026-12-14
-status: 'active thread; read through Faycal''s two replies of Dec 14 (7 posts)'
+last_checked: 2026-12-15
+status: 'active thread; read through post 9 (Faycal, Dec 14); last checked 2026-12-15'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637
@@ -98,11 +98,14 @@ Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satos
 - **Limits:** the scan doesn't expand compressed keys or follow Taproot internal keys,
   and misses keys disclosed off chain or on other chains.
 
-## Replies (through Dec 14)
+## Replies (through post 9, Dec 14)
 
 - **jonathanbulkeley:** maps his evidence-graded settlement onto the groups: it covers
   A1, A2, A3, C, D and E, with D handled by an escrow that "settles after a challenge
-  window." "There is no class yet for B."
+  window." "There is no class yet for B." He also suggests putting all evidence in a
+  separate post-quantum "carrier" input so legacy inputs stay unchanged, binding a
+  batched rescue commitment per input-output pair so one owner's early spend doesn't
+  void the whole batch, and offers to try the remainder rule "in the prototype."
 - **shridlock:** the three censuses agree within 1.5%; the 53,215 BTC per period is
   about 6.6 BTC per block against shridlock's 6.5. Because the limit is per coin, someone
   who can sign for every key could take the whole 53,215 BTC early in each period. Asks
@@ -116,7 +119,17 @@ Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satos
   able to forge, so a rule can only fix a cutoff height. Early coins (1,806,048 BTC
   pre-BIP 32) were made without a second secret, so little evidence beyond the key
   itself is likely to survive; that is why the post looks for a rule that needs no
-  evidence.
+  evidence. On QSAVE, Faycal calls the exposed-key case "a freeze with a human exit":
+  it keeps the coin from a thief but rests on an evidence standard few early coins
+  would meet.
+- **Faycal, post 9 (Dec 14, to jonathanbulkeley):** agrees the commitment should be per
+  pair. Reports a candidate remainder rule that survived two small exhaustive models
+  (with fees, splits, a sponsor input and reorgs): the coin keeps its original cap
+  ceil(V/N); each protected input has at most one successor at the same position and
+  script; whatever it doesn't return, fee included, is charged against the cap. Variants
+  that failed include recomputing the cap from the remainder or a per-script cap.
+  Accepts the prototype offer as "the independent implementation the rule still lacks."
+  Open: an aggregate cap across coins has not been modelled.
 
 ## Why it matters for the debate
 
