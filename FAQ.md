@@ -25,5 +25,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "If someone was you know the NSA or whoever was trying to rig this ahead of time is there any idea what they would be looking for about the prime number" | [Could the curves have been rigged?](basics/could-the-curves-be-rigged.md) |
 | "There were four papers dropped by Anthropic regarding cryptography around November 30 ... the other three ... very supportive of the idea that lattice based cryptography is promising" | [Anthropic's four lattice papers](sources/2026-11-30-anthropic-lattice-papers.md) |
 | "thread by Faycal?" | [What survives an EC break (Delving 3637)](sources/2026-12-13-faycal-what-survives-an-ec-break.md); [Smaller stateless SHRINCS (Delving 3454)](sources/2026-12-09-faycal-smaller-stateless-shrincs.md) |
+| "including P 521 in the new proposal does the fact that that's inside of a root script ... also kill all of the multi Sigue and other things which ECDSA offers" | [Does a P-521 leaf lose ECC features?](basics/does-a-p521-leaf-lose-ecc-features.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

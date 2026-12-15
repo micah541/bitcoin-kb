@@ -11,6 +11,7 @@ sources:
   - https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography
   - https://cryptobriefing.com/pieter-wuille-p521-before-shrincs-bitcoin/
 related:
+  - ../basics/does-a-p521-leaf-lose-ecc-features.md
   - ../people/antoine-poinsot.md
   - ../glossary/p2mr.md
   - ../glossary/shrincs.md
@@ -68,3 +69,6 @@ a year; otherwise go straight to SHRINCS.
 - SHRINCS maturity, no shipping HSM support for its parameters (rijndael).
 - No verifiable evidence of the break (RobinLinus).
 - Concentrating risk on SHA-256 (Polyomino).
+- Mandatory SHRINCS leaf breaks HD multisig and xpub address derivation; SomberNight
+  proposes "k/n ECC + 1/n PQ" leaves, which the separate leaf versions don't allow
+  (post 81); see [does a P-521 leaf lose ECC features?](../basics/does-a-p521-leaf-lose-ecc-features.md).

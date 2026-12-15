@@ -8,6 +8,7 @@ sources:
   - https://bips.dev/360/
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../basics/does-a-p521-leaf-lose-ecc-features.md
   - ../proposals/bip-360-p2mr.md
   - ../questions/why-p2mr-not-taproot.md
   - leaf-version-and-520-byte-limit.md
