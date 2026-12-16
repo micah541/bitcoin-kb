@@ -2,8 +2,8 @@
 title: 'Faycal, "What survives an elliptic curve break: ownership, recovery and migration of existing coins" (Delving 3637, Dec 13, 2026)'
 type: source
 summary: 'A three-part Delving post. Part 1 sorts holders by what private evidence would survive if anyone could compute a private key from a public key, and proposes proofs of knowledge for those with surviving secrets plus a per-coin rate limit for coins with no evidence, under one rule: time alone must never transfer ownership. Part 2 surveys about 72 forum topics, compares mechanisms by holder group, and tests an offline "signed pairs" method. Part 3 is a chain census at block 978,959: 35.7% of unspent value (7,189,753 BTC) has its key or script public, and 86.9% of reuse-exposed value arrived after the key or script was already public. Group D (exposed key, nothing else) stays open. Replies from jonathanbulkeley, shridlock and JamesT (QSAVE).'
-last_checked: 2026-12-15
-status: 'active thread; read through post 9 (Faycal, Dec 14); last checked 2026-12-15'
+last_checked: 2026-12-16
+status: 'active thread; read through post 16 (Faycal, Dec 15); last checked 2026-12-16'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637
@@ -130,6 +130,30 @@ Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satos
   that failed include recomputing the cap from the remainder or a per-script cap.
   Accepts the prototype offer as "the independent implementation the rule still lacks."
   Open: an aggregate cap across coins has not been modelled.
+
+## Replies, posts 10 to 16 (Dec 15)
+
+- **jonathanbulkeley, post 10:** reports "results rather than plans": a draft per-pair
+  extension to section 19 of his spec, where "Each owner signs
+  SIGHASH_SINGLE|ANYONECANPAY", run as 18 transactions that unmodified Bitcoin Core
+  accepted and mined on regtest. He also implemented the remainder rule, found it
+  conflicts with his settlement rule, and asks which of two fixes people prefer.
+- **bruce-104, posts 11, 13, 15** (works on post-quantum wallet recovery): asks
+  whether the owner's original approval can still cover what is left after a partial
+  release, since "having to sign again would defeat the point of approving recovery in
+  advance." Favours the challengeable escrow, then posts a worked example (100 units,
+  two escrows and a successor, with and without a reorg) concluding that "a rebuilt
+  challenge could use the same owner authorisation" if validators can check the new
+  inputs are live and not double-counted.
+- **jonathanbulkeley, posts 12, 14:** the pair challenge reuses the owner's pre-signed
+  signature, so the owner "does not sign again"; following a coin after a release is
+  open: "Preventing a second claim is the part neither has worked out yet." Least sure
+  about the reorg case.
+- **Faycal, post 16:** calls the prototype the independent implementation the rule
+  lacked, but notes the six clauses in the repository "model amounts only" and so
+  establish no recovery path; the post asks that the rule keep "any independently
+  established recovery authority available for the remainder." Then turns to the
+  conflict with the settlement rule (not yet read in full here).
 
 ## Why it matters for the debate
 

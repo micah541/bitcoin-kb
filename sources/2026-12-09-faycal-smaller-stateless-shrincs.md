@@ -2,8 +2,8 @@
 title: 'Faycal, "Reducing the stateless SHRINCS signature size: constructions, trade-offs and open research" (Delving 3454, Dec 9, 2026)'
 type: source
 summary: 'Proposes three changes to stateless SHRINCS: "mixed layers" (5,777 to 5,131 bytes, 646 bytes smaller and cheaper on every measured cost), a shared top certificate that saves about 700 bytes per extra input when several inputs under one key are signed together, and an upgrade hook in the output format so later schemes need no new output type. Classical security accounting only. In replies, moonsettler argues for a smaller 2^20 signature budget (about 3.4 to 3.6 KB decoupled) and conduition explains that smaller few-time schemes were set aside for lack of a robust quantum security proof.'
-last_checked: 2026-12-14
-status: 'active thread; read through Faycal''s reply of Dec 14 (9 posts)'
+last_checked: 2026-12-16
+status: 'active thread; read through post 14 (conduition, Dec 15)'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454
@@ -66,6 +66,15 @@ attacker.
 - **Faycal, Dec 14:** the shared certificate does not depend on that proof; its open
   part is the reuse accounting. Asks what the output type needs so SHRINCS+ can be
   added later without a second migration, and wants to organize work on the proof.
+- **moonsettler, Dec 15 (posts 10, 13):** says the group "worked on this proposal way
+  too much", worries most about "absolutely bonkers parameter selections", and wants
+  parameters decided in "a wider more public discussion"; worries that many
+  implementations are already "canonizing" the scheme. Says it is not personal.
+- **conduition, Dec 15 (posts 11, 12, 14):** to Faycal, nobody conduition knows is
+  working on the security proof; suggests graduate students and asking MikKud. To
+  moonsettler, the parameters give "sufficient security for all known bitcoin
+  use-cases", better justified alternatives are welcome, the draft has been public
+  since August, and others' code is "a compliment".
 
 ## Why it matters
 

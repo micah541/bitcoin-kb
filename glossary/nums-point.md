@@ -8,6 +8,7 @@ sources:
   - https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
 related:
+  - ../basics/taproot-keys-p-P-t-Q.md
   - tripwire.md
 ---
 

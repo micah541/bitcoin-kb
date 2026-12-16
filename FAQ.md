@@ -29,5 +29,14 @@ Each page links to the detailed pages. Newest at the bottom.
 | "Very basic question if I have a single private key for an elliptical curve, can I also use that for all these types of signatures, including the hash based and snore" | [Can one key sign every scheme?](basics/can-one-key-sign-every-scheme.md) |
 | "Does stateless imply, you are reusing the same key" | [Stateful vs stateless](glossary/stateful-vs-stateless.md#stateful-vs-stateless) (see "Does stateless mean reusing the same key?") |
 | "I mean, what if you just assumed that every key was one time use and you would just spend the change back to a entirely new one" | [Stateful vs stateless](glossary/stateful-vs-stateless.md#stateful-vs-stateless) (see "Why not make every key one-time and send change to a fresh key?") |
+| "OK Moore kind of basic question. This new transaction type is not tap. It's entirely new." | [Is P2MR a new output type?](basics/is-p2mr-a-new-output-type.md) |
+| "OK, so it can still have arbitrary mini leaves" | [Is P2MR a new output type?](basics/is-p2mr-a-new-output-type.md) (see "Can it still have arbitrary leaves?") |
+| "I'm sort of confused as to the reasoning why you couldn't bury a sex P2 56K one leaf down there somewhere because it's the whole point of these things I thought was privacy" | [Is P2MR a new output type?](basics/is-p2mr-a-new-output-type.md) (see "Why not just bury a secp256k1 leaf?") |
+| "I need to be educated on the mechanics of actually satisfying of a tap route or a Merkel route script ... How does that get up to the route?" | [How a script-path spend reaches the root](basics/how-does-a-script-path-spend-reach-the-root.md) |
+| "Ok when they say key oath in taproot how does anybody even know there is a key path" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) (see "How does anyone know there is a key path?") |
+| "If I understand correctly, every single tap transaction is as vulnerable to Q day as a 2009 pay to public key transaction" | [Is every Taproot output exposed?](basics/is-every-taproot-output-exposed.md) |
+| "Ok so obviously tap root is DOA as far as workable solution" | [Is every Taproot output exposed?](basics/is-every-taproot-output-exposed.md) (see "So is Taproot dead?") |
+| "the output is Q. Then you can sign with what P? ... doesn't that make you have to know pee anyway anyways?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) (see "Doesn't the script path need p anyway?") |
+| "Where do you? What do you generate first Q or P or little P which one?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

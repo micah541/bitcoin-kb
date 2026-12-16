@@ -9,6 +9,8 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../basics/is-every-taproot-output-exposed.md
+  - ../basics/taproot-keys-p-P-t-Q.md
   - ../glossary/p2mr.md
   - ../proposals/bip-360-p2mr.md
 ---
