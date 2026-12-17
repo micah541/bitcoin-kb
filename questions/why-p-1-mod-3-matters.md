@@ -2,9 +2,10 @@
 title: 'Why does it matter that secp256k1''s prime is 1 mod 3?'
 type: question
 summary: 'Because p ≡ 1 (mod 3), F_p has a cube root of unity β, so (x,y) ↦ (βx,y) is a cheap endomorphism (scalar λ); GLV uses it to make signature verification about 20-25% faster, and it gives attackers only a known √6 (~1-1.3 bit) Pollard rho speedup.'
-last_checked: 2026-12-12
+last_checked: 2026-12-17
 confidence: high
 sources:
+  - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588?page=4
   - https://www.secg.org/sec2-v2.pdf
   - https://doi.org/10.1007/3-540-44647-8_11
   - https://bitcointalk.org/index.php?topic=3238.0
@@ -74,6 +75,17 @@ kP = k₁P + k₂φ(P) with a shared double-and-add, roughly halving the doublin
   reported classical attack
   ([Delving, 2026-12-12](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)).
   **Unverified:** no public result shows the endomorphism helping that attack.
+- **Forum claim, Dec 16, 2026:** cora posted a preprint and a script claiming that
+  against Zhang's L-half-time ECDLP algorithm the GLV endomorphism cuts the constant
+  in the exponent from √12 to √6 for secp256k1 and other Koblitz curves, while "None of
+  the NIST P-curves ... are vulnerable to this GLV speedup", and urged P-521
+  ([posts 61, 64, 66](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588?page=3)). The script's "45.9 bits weaker" figure rests on
+  assumed overhead constants. Replies: the cost stays "galactic" (bruce-104, post 70);
+  AdamISZ says the √12 to √6 step "was seen almost immediately" and disputes that the
+  huge cost can be avoided (post 77). Specter1 reports that Eike Kiltz, and
+  independently David Burkett, improved the constant from 3.464 (√12) to 2 (post 76).
+  **Unverified here:** none of this is peer reviewed, and nothing ties Zhang's algorithm
+  to the December statement.
 - A suggestive precedent, not evidence: the 2026 HAWK break exploited a previously unused
   automorphism of HAWK's lattice ([what-happened-to-hawk](what-happened-to-hawk.md)).
   Different math, same lesson that extra symmetry is worth scrutinizing.

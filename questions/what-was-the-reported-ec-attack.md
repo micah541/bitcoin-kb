@@ -2,7 +2,7 @@
 title: 'What was the reported elliptic-curve attack in December 2026?'
 type: question
 summary: 'Anthropic and OpenAI said (Dec 5) they found weaknesses in deployed cryptography; the NSA advised immediate PQC transition; the method is unpublished and widely read as a classical attack on ~256-bit curves.'
-last_checked: 2026-12-12
+last_checked: 2026-12-17
 confidence: low
 sources:
   - https://www.anthropic.com/news/joint-statement-cryptography
@@ -59,5 +59,13 @@ zero-knowledge proof. [AdamISZ](https://delvingbitcoin.org/t/why-bitcoin-needs-t
 methods, but even their authors put the crossover far above deployed curve sizes, and
 nobody has tied them to the December statement; see
 [what-happened-to-genus-2-and-3-curves](what-happened-to-genus-2-and-3-curves.md#does-any-of-this-bear-on-secp256k1-or-the-2026-attack).
+
+**Dec 16 forum claims:** on Delving, cora posted a preprint on an L-half-time ECDLP
+algorithm (attributed to Zhang) and argued the GLV endomorphism makes it work better on
+secp256k1 than on P-256; replies agree the cost is still impractically large, and
+Specter1 reports Kiltz and Burkett improved its constant to 2
+([thread digest](../sources/2026-12-12-delving-move-off-secp256k1.md);
+[details](why-p-1-mod-3-matters.md#attack-side-what-the-structure-gives-an-attacker)).
+Unverified, and not shown to be the attack behind the December statement.
 
 **For Bitcoin:** see [is-secp256k1-affected](is-secp256k1-affected.md).

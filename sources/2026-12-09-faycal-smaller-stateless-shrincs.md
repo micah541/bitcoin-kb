@@ -2,8 +2,8 @@
 title: 'Faycal, "Reducing the stateless SHRINCS signature size: constructions, trade-offs and open research" (Delving 3454, Dec 9, 2026)'
 type: source
 summary: 'Proposes three changes to stateless SHRINCS: "mixed layers" (5,777 to 5,131 bytes, 646 bytes smaller and cheaper on every measured cost), a shared top certificate that saves about 700 bytes per extra input when several inputs under one key are signed together, and an upgrade hook in the output format so later schemes need no new output type. Classical security accounting only. In replies, moonsettler argues for a smaller 2^20 signature budget (about 3.4 to 3.6 KB decoupled) and conduition explains that smaller few-time schemes were set aside for lack of a robust quantum security proof.'
-last_checked: 2026-12-16
-status: 'active thread; read through post 14 (conduition, Dec 15)'
+last_checked: 2026-12-17
+status: 'active thread; read through post 16 (Faycal, Dec 16)'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454
@@ -75,6 +75,12 @@ attacker.
   moonsettler, the parameters give "sufficient security for all known bitcoin
   use-cases", better justified alternatives are welcome, the draft has been public
   since August, and others' code is "a compliment".
+- **MikKud, Dec 16 (post 15):** not sure anyone is working on the stateless part now,
+  since the state of the art has "moved several times"; QROM proofs are still needed,
+  and the obstacle is that "the work needs to be done", not a specific barrier.
+- **Faycal, Dec 16 (post 16):** changing only the address-selection distribution barely
+  moved the FORS reuse term; asks what a FORS replacement would need for the reduction
+  to stay tight, and plans a formal, academically led, funded effort on it.
 
 ## Why it matters
 

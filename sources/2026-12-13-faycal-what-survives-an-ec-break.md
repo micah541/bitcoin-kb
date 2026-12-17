@@ -2,8 +2,8 @@
 title: 'Faycal, "What survives an elliptic curve break: ownership, recovery and migration of existing coins" (Delving 3637, Dec 13, 2026)'
 type: source
 summary: 'A three-part Delving post. Part 1 sorts holders by what private evidence would survive if anyone could compute a private key from a public key, and proposes proofs of knowledge for those with surviving secrets plus a per-coin rate limit for coins with no evidence, under one rule: time alone must never transfer ownership. Part 2 surveys about 72 forum topics, compares mechanisms by holder group, and tests an offline "signed pairs" method. Part 3 is a chain census at block 978,959: 35.7% of unspent value (7,189,753 BTC) has its key or script public, and 86.9% of reuse-exposed value arrived after the key or script was already public. Group D (exposed key, nothing else) stays open. Replies from jonathanbulkeley, shridlock and JamesT (QSAVE).'
-last_checked: 2026-12-16
-status: 'active thread; read through post 16 (Faycal, Dec 15); last checked 2026-12-16'
+last_checked: 2026-12-17
+status: 'active thread; read through post 28 (jonathanbulkeley, Dec 16); last checked 2026-12-17'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637
@@ -154,6 +154,39 @@ Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satos
   establish no recovery path; the post asks that the rule keep "any independently
   established recovery authority available for the remainder." Then turns to the
   conflict with the settlement rule (not yet read in full here).
+
+## Replies, posts 17 to 28 (Dec 15 to 16)
+
+- **Partial approvals (17 to 20):** jonathanbulkeley notes that if the owner signed for
+  less than the whole coin, per-piece rules would pay the destination more than signed,
+  and proposes capping at the signed amount with the rest as fee. bruce-104 agrees
+  ("at most 75 in total, not 75 per piece") and simulates 10 + 80 pieces against a 75
+  signature: "the recovery destination received 75 in either order", reorg included.
+  jonathanbulkeley argues the leftover piece should be claimed, since an unclaimed
+  escrow tends to go to whoever started the release, often the thief, and "The owner
+  has already authorised the fee."
+- **Fee rule and reorg tests (21 to 23):** bruce-104 models the fee rule (anything
+  above the signed amount goes to fees) and a reorg that rolls back a claim; both
+  orders still pay 75 and a duplicate claim is rejected. jonathanbulkeley proposes
+  reorgs that move the trigger or swap a challenge and a settlement.
+- **Fixed slices (24 to 26):** Faycal argues a cap based on what earlier claims left
+  makes claims depend on each other, and prefers each escrow fixing its own slice at
+  creation. bruce-104's table shows fixed slices didn't change what the destination got;
+  jonathanbulkeley adopts them, adds a check that slices share an origin and don't
+  overlap, and says wallets should wait until the trigger is buried before a bundled
+  spend.
+- **Flaw in §19 of v2.4 (27, 28):** reviewing the text without running it, Faycal found
+  that a SIGHASH_SINGLE|ANYONECANPAY (0x83) signature used as whole-transaction evidence
+  fixes only one output, and carrier inputs are checked for form but not signature, so
+  someone holding the owner's signed pair before the trigger could add a second output
+  paying themselves. Smaller points: nLockTime and sequence aren't evaluated in
+  challenges, the fallback verifier rejects high-S signatures that consensus accepts,
+  and tests are needed for shared outputs and the per-block limit. Proposed fix:
+  SIGHASH_ALL for two evidence kinds, keeping 0x83 for the other two. jonathanbulkeley
+  reproduced it ("a committed transaction's carriers are declared but never
+  verified") and plans to verify each carrier's signature and require SIGHASH_ALL,
+  noting relabelling the destination as change still works with SIGHASH_ALL, so the fix
+  is planned, not confirmed.
 
 ## Why it matters for the debate
 

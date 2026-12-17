@@ -2,10 +2,11 @@
 title: '"Why Bitcoin needs to move off secp256k1 quickly" (Delving, Dec 12, 2026)'
 type: source
 summary: 'Tim Ruffing''s call to make leaving secp256k1 the top priority, and replies through Dec 15 (SHRINCS-only, P-521+SHRINCS+tripwire, hashcover, sjors''s urgent fork, coercion objections, sipa on structure, timeline and hashing disputes).'
-last_checked: 2026-12-16
-status: 'active thread; read through post 58 (veilgets, Dec 15); last checked 2026-12-16'
+last_checked: 2026-12-17
+status: 'active thread; read through post 77 (AdamISZ, Dec 16); last checked 2026-12-17'
 confidence: high
 sources:
+  - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588?page=4
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 related:
   - ../questions/what-was-the-reported-ec-attack.md
@@ -71,6 +72,34 @@ specific design. States it was written with Claude Opus 5.5.
 - **Workaround before a fork:** veilgets says PQSB is the only good pre-fork route to
   quantum-safe spends because "it doesn't rely on secp256k1 hardness for anything"
   (58). PQSB is not yet covered in this knowledge base.
+
+**Dec 16 (posts 59 to 77):**
+
+- **GLV claim:** cora posted a [preprint](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
+  on an L-half-time ECDLP algorithm (Zhang's), still "galactic", plus a script arguing
+  "secp256k1 is more vulnerable and worse to this class of attack than P-256" because
+  GLV cuts the exponent constant from √12 to √6; urges P-521 (61, 64, 66). bruce-104
+  asks for a like-for-like, checkable comparison (62) and says "This doesn't show a
+  practical break" (70). AdamISZ: the √12 to √6 step "was seen almost immediately" and
+  the huge cost looks unavoidable in this approach (77). Specter1 reports Eike Kiltz,
+  and independently David Burkett, improved the constant from 3.464 to 2: "nothing to
+  worry about yet" (76). [Details](../questions/why-p-1-mod-3-matters.md#attack-side-what-the-structure-gives-an-attacker).
+- **moonsettler:** first argues Bitcoin should move off secp256k1 "**only**, without
+  fallback" and stay optimistic about ECC (60); after cora's posts, "might be that we
+  indeed need to let secp256k1 go" (67), would back a new curve if secp256k1 proves much
+  weaker, calls the practical impact "a nothing burger" so far (69), and wants
+  incentives to move users to the new output type (65, 72).
+- **Specter1:** a standalone secp256k1 path carries over reuse risk, prefers P-521 or
+  a P-521 + secp256k1 hybrid (63, 68), and "it's much easier to add secp256k1 later
+  than to remove it" (71).
+- **Migration speed:** bruce-104 simulated about 91.9 million synthetic inputs and got
+  a 65 to 68 day window (73); Specter1 compares Presidio's estimate of about 3.35 days
+  for 90% of value using 25% of block space (74); bruce-104 then revised: outputs over
+  1 BTC (about 211,500, 95% of value) take about one day of block space, value moved
+  and outputs moved must be reported separately, and if big holders aren't ready
+  before day 14 only 3.5 to 4.0% of value moves by day 7 (75).
+- **Recovery testing:** bruce-104 asks how to test that a wallet restored from backup
+  can actually make a SHRINCS fallback spend, not just find its coins (59).
 
 Unverified claims in the thread are not repeated here as fact (for example, a claim
 that AI has solved major open math problems).
