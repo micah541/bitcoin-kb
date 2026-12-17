@@ -15,6 +15,7 @@ sources:
   - https://bips.dev/361/
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
 related:
+  - how-does-the-tripwire-relate-to-satoshis-coins.md
   - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - what-is-the-tripwire.md
   - can-miners-trip-the-tripwire.md

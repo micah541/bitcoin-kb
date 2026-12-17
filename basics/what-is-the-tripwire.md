@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - how-does-the-tripwire-relate-to-satoshis-coins.md
   - who-sends-the-tripwire-transaction.md
   - is-the-tripwire-a-single-transaction.md
   - ../glossary/tripwire.md

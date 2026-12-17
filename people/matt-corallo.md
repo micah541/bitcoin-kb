@@ -2,15 +2,18 @@
 title: 'Matt Corallo (Spiral)'
 type: person
 summary: 'Long-time Bitcoin developer, now at Spiral (Block). In three early-2026 podcasts he argued that a future soft fork will "almost without question" disable the insecure elliptic-curve spend paths, burning coins that never migrated, Satoshi-era coins included. His reason is market game theory: anyone can write that soft fork, a split leaves two coins, and the market will back the one that doesn''t let a quantum thief dump stolen supply. Seed-phrase wallets could still prove ownership with a hash-based proof, so he expects mostly lost coins to burn. He says the decision belongs to the future community, not today''s developers.'
-last_checked: 2026-12-12
+last_checked: 2026-12-17
 confidence: medium
 sources:
+  - https://www.tftc.io/rabbit-hole-recap-432-bitcoin-tripwire-signature-debate
+  - https://podcasts.apple.com/it/podcast/the-race-to-upgrade-bitcoin-before-its-too-late-matt-corallo/id1482455669?i=1000807491013
   - https://stephanlivera.com/episode/719/
   - https://unchainedcrypto.com/is-nic-carter-exaggerating-bitcoins-quantum-risk-yes-says-one-core-dev/
   - https://podwise.ai/episodes/7271495
   - https://podbay.fm/p/citadel-dispatch/e/1768422902
   - https://antoinep.com/posts/pq_joint_statement/
 related:
+  - ../basics/how-does-the-tripwire-relate-to-satoshis-coins.md
   - ../basics/could-satoshis-coins-be-drained.md
   - ../proposals/bip-361-legacy-sunset.md
   - matt-odell.md
@@ -93,3 +96,14 @@ regarding Bitcoin's PQ migration" ([post](https://antoinep.com/posts/pq_joint_st
 only. His burn applies to all old outputs, which no tripwire does; that is closer to
 [BIP 361](../proposals/bip-361-legacy-sunset.md). We found no Delving post from him on
 the December design.
+
+## December 2026 podcasts
+
+On Rabbit Hole Recap 432 (Dec 11) and What Bitcoin Did (Dec 14) he defended the
+tripwire as a way to change the circumstances of a future dispute over Satoshi's coins:
+if most active coins already have a SHRINCS backup, an EC break forces fewer holders to
+choose between theft and a confiscatory fork
+([TFTC write-up](https://www.tftc.io/rabbit-hole-recap-432-bitcoin-tripwire-signature-debate);
+[WBD show notes](https://podcasts.apple.com/it/podcast/the-race-to-upgrade-bitcoin-before-its-too-late-matt-corallo/id1482455669?i=1000807491013)).
+Explained in [how does the tripwire relate to Satoshi's coins?](../basics/how-does-the-tripwire-relate-to-satoshis-coins.md).
+The WBD transcript was not readable here, so these are paraphrases.

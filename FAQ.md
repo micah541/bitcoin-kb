@@ -38,5 +38,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "Ok so obviously tap root is DOA as far as workable solution" | [Is every Taproot output exposed?](basics/is-every-taproot-output-exposed.md) (see "So is Taproot dead?") |
 | "the output is Q. Then you can sign with what P? ... doesn't that make you have to know pee anyway anyways?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) (see "Doesn't the script path need p anyway?") |
 | "Where do you? What do you generate first Q or P or little P which one?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) |
+| "how the trip wire somehow if everybody uses trip wire like the 19 million coins if those all go in the trip wire somehow that obviates the decision about Satoshi coins ... How are those things at all related?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
