@@ -10,6 +10,7 @@ sources:
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
   - https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki
 related:
+  - ../proposals/waystone.md
   - can-miners-trip-the-tripwire.md
   - is-the-tripwire-a-single-transaction.md
   - ../glossary/soft-fork-activation.md
@@ -17,6 +18,8 @@ related:
 ---
 
 # Does the tripwire go into effect after 20 years?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **No.** The 20 years is the voting window, not a countdown.
 

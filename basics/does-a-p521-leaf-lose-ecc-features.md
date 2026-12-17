@@ -10,6 +10,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338?page=5
   - https://bips.dev/360/
 related:
+  - ../proposals/waystone.md
   - ../proposals/crypto-upgrade-design-2026-12.md
   - ../glossary/p-521.md
   - ../glossary/p2mr.md
@@ -20,6 +21,8 @@ related:
 ---
 
 # Does a P-521 leaf lose the flexibility of elliptic curves?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), settles two points below: P-521 signatures are Schnorr (not ECDSA), and SHRINCS backup leaves are recommended rather than required, so the xpub and HD-multisig loss applies only to wallets that add one. It also drops the tripwire and merges the ECC and PQC leaf versions into one leaf type.
 
 **Short answer:** mostly no, as long as the P-521 leaf exists. Being inside a script
 tree doesn't stop a curve signature from doing what it does today. What you lose comes

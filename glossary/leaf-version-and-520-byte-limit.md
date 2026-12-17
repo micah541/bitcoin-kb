@@ -9,10 +9,13 @@ sources:
   - https://cryptoslate.com/could-a-520-byte-limit-stop-bitcoin-from-checking-a-quantum-resistant-signature/
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../proposals/waystone.md
   - p2mr.md
 ---
 
 # Leaf versions and the 520-byte limit
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 **Leaf version:** in Taproot and P2MR, each script leaf carries a version byte.
 Version 0xc0 means "Tapscript as in BIP 342". Unknown versions are anyone-can-spend

@@ -80,6 +80,7 @@ Last updated: 2026-12-17. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 - [SHRINCS draft BIP (PR #2407)](proposals/shrincs-bip.md): The cryptographic spec for SHRINCS signatures, submitted as a draft BIP on Dec 10, 2026; defines the scheme, not the consensus rules that would use it.
 - [Urgent minimal fork with P2MR EC leaves (sjors, Dec 12)](proposals/sjors-urgent-p2mr-ec-leaves.md): Sjors Provoost's Dec 12 suggestion - drop tripwires, ship a simple urgent soft fork with p2mr() leaves using secp256k1, P-521 or both, and add SHRINCS later.
 - [Tripwire BIP draft (conduition)](proposals/tripwire-bip.md): A draft BIP that defines only a one-way trigger - a spend of a NUMS-locked output, or long BIP-9 signalling - that other BIPs can make rules depend on.
+- [Waystone (Dec 17, 2026): the revised cryptography upgrade proposal](proposals/waystone.md): sipa's Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.
 
 ## People (who argues what, with links to their own writing)
 

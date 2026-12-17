@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://bips.dev/361/
 related:
+  - ../proposals/waystone.md
   - does-the-tripwire-create-reorg-risk.md
   - can-miners-trip-the-tripwire.md
   - does-the-tripwire-force-everyone-into-the-new-output.md
@@ -20,6 +21,8 @@ related:
 ---
 
 # Could miners trip the tripwire just to earn more fees?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Roughly yes, and your reasoning is right: the payoff only comes from coins already in
 the new output type.** Classic outputs are not touched by the tripwire, so people still

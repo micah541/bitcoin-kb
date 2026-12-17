@@ -8,12 +8,15 @@ confidence: medium
 sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
 related:
+  - waystone.md
   - ../glossary/tripwire.md
   - p2xx-tripwire-miner-lockdown.md
   - ../questions/tripwire-controversy.md
 ---
 
 # Tripwire BIP draft
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Author:** conduition, [bitcoin-dev, 2026-12-05](https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c).
 

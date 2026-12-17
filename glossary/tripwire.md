@@ -10,6 +10,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../proposals/waystone.md
   - nums-point.md
   - ../proposals/tripwire-bip.md
   - ../proposals/p2xx-tripwire-miner-lockdown.md
@@ -17,6 +18,8 @@ related:
 ---
 
 # Tripwire
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Idea:** put a coin on chain locked to a public key nobody can have a private key
 for (a [NUMS point](nums-point.md)). If that coin is ever spent, someone has solved

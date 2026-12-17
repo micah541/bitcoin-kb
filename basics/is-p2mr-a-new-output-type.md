@@ -10,6 +10,7 @@ sources:
   - https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../proposals/waystone.md
   - ../glossary/p2mr.md
   - ../questions/why-p2mr-not-taproot.md
   - how-does-a-script-path-spend-reach-the-root.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Is P2MR a new output type, or still Taproot?
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 **New type, Taproot parts.** Taproot is SegWit version 1 (addresses `bc1p`). P2MR is
 SegWit version 2 (addresses `bc1z`), and its output is just `OP_2 <32-byte Merkle root>`

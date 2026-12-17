@@ -108,6 +108,7 @@ choose between theft and a confiscatory fork
 [WBD show notes](https://podcasts.apple.com/it/podcast/the-race-to-upgrade-bitcoin-before-its-too-late-matt-corallo/id1482455669?i=1000807491013)).
 Explained in [how does the tripwire relate to Satoshi's coins?](../basics/how-does-the-tripwire-relate-to-satoshis-coins.md).
 The WBD transcript was not readable here, so these are paraphrases.
+Three days later sipa's revised proposal, [Waystone](../proposals/waystone.md) (Dec 17), dropped the tripwire.
 
 **Objection:** if a freeze of unmigrated coins is inevitable, as his early-2026 argument
 holds, the tripwire only limits who is frozen alongside Satoshi's and lost coins. It

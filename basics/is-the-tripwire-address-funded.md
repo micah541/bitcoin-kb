@@ -12,6 +12,7 @@ sources:
   - https://mempool.space/api/address/bc1p2zffkaxp5py4fdutfdsrt6t6tcrc5ks09rkfd428hlhf4n5q8tqqwv7ahk/txs
   - https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
 related:
+  - ../proposals/waystone.md
   - who-sends-the-tripwire-transaction.md
   - is-the-tripwire-a-single-transaction.md
   - what-is-the-tripwire.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Is there already money at the tripwire address?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Yes, but only a token amount.** As of 2026-12-12 21:26 UTC, the address holds 5 small
 outputs totalling **1,866 sats** (a few dollars), and none has been spent

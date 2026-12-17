@@ -15,6 +15,7 @@ sources:
   - https://bips.dev/361/
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
 related:
+  - ../proposals/waystone.md
   - how-does-the-tripwire-relate-to-satoshis-coins.md
   - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - what-is-the-tripwire.md
@@ -26,6 +27,8 @@ related:
 ---
 
 # Could Satoshi's coins be drained?
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 **Yes, if someone can crack the keys. But the tripwire doesn't change that either way, and
 no miner bribes are needed.**

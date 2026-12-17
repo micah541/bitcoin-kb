@@ -11,6 +11,7 @@ sources:
   - https://mirror.b10c.me/lists/bitcoindev/CALZpt+HRNFdtWUpg4v2aj9CRMamS7eG9Nem3mdxJq4sZEtOL6w@mail.gmail.com/t/
   - https://gnusha.org/pi/bitcoindev/20130913060758.GC4242@savin/T
 related:
+  - ../proposals/waystone.md
   - is-the-tripwire-address-funded.md
   - what-is-the-tripwire.md
   - is-the-tripwire-a-single-transaction.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Who sends the tripwire transaction?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Short answer:** nobody is assigned to. It comes from whoever breaks the curve, if they
 choose to announce it.

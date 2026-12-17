@@ -20,6 +20,7 @@ sources:
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/4
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../proposals/waystone.md
   - ../sources/2026-12-12-ruffing-move-off-secp256k1.md
   - does-the-tripwire-force-everyone-into-the-new-output.md
   - what-is-the-tripwire.md
@@ -28,6 +29,8 @@ related:
 ---
 
 # If old addresses still work, why do people say secp256k1 is being taken away?
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 **Both statements are true, because they are about different places.** Old secp256k1
 addresses keep working and you can keep sending to them. The "taking away" complaint is

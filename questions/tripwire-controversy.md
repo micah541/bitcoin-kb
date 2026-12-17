@@ -10,6 +10,7 @@ sources:
   - https://hashcover.org
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - ../proposals/waystone.md
   - ../sources/2026-12-12-ruffing-move-off-secp256k1.md
   - ../basics/does-the-tripwire-force-everyone-into-the-new-output.md
   - ../glossary/tripwire.md
@@ -17,6 +18,8 @@ related:
 ---
 
 # The tripwire controversy
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Latest (2026-12-12):** sjors, an earlier defender, now says that if Tim Ruffing's
 analysis holds "we should forget about tripwires," and proposes a plain p2mr() type with

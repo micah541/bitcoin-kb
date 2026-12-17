@@ -8,6 +8,7 @@ sources:
   - https://bips.dev/360/
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../proposals/waystone.md
   - ../basics/is-p2mr-a-new-output-type.md
   - ../basics/how-does-a-script-path-spend-reach-the-root.md
   - ../basics/does-a-p521-leaf-lose-ecc-features.md

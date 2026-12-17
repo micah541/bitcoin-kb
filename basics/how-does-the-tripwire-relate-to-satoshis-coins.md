@@ -12,6 +12,7 @@ sources:
   - https://finance.biggo.com/news/282dbc2e7f4dd89a
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../proposals/waystone.md
   - what-is-the-tripwire.md
   - could-satoshis-coins-be-drained.md
   - does-the-tripwire-force-everyone-into-the-new-output.md
@@ -21,6 +22,8 @@ related:
 ---
 
 # How does the tripwire relate to Satoshi's coins?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and makes SHRINCS backups optional, so the argument on this page applies to the Dec 7 design and to any opt-in tripwire added later, not to Waystone as posted.
 
 **The setup that makes it click:** the tripwire never touches Satoshi's coins. They sit
 in old pay-to-public-key outputs, and the tripwire only switches off the elliptic-curve

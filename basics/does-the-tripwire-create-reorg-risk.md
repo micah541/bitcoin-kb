@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
 related:
+  - ../proposals/waystone.md
   - could-a-fast-quantum-attacker-bribe-a-reorg.md
   - is-the-tripwire-a-single-transaction.md
   - can-miners-trip-the-tripwire.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Does tripping the tripwire create reorg risk?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Yes, and the people designing it agree this is a real problem.** The fixes proposed so
 far only partly solve it.

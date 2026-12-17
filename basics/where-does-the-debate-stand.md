@@ -17,6 +17,7 @@ sources:
   - https://arxiv.org/abs/2612.13694
   - https://shrincs.review
 related:
+  - ../proposals/waystone.md
   - ../sources/2026-12-13-faycal-what-survives-an-ec-break.md
   - ../sources/2026-11-30-anthropic-lattice-papers.md
   - ../questions/tripwire-controversy.md
@@ -28,6 +29,8 @@ related:
 ---
 
 # Where does the debate stand? (as of 2026-12-12)
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 **Short version:** almost everyone now agrees Bitcoin needs a new output type that can be
 spent with a hash-based signature (SHRINCS). The fight is over what else goes in it:

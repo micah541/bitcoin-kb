@@ -14,6 +14,7 @@ sources:
   - https://bips.dev/361/
   - https://arxiv.org/abs/2612.13694
 related:
+  - ../proposals/waystone.md
   - ../people/neha-narula.md
   - does-the-tripwire-create-reorg-risk.md
   - is-secp256k1-being-taken-away.md
@@ -24,6 +25,8 @@ related:
 ---
 
 # Could a fast quantum attacker bribe miners to reorg recent spends?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Yes, in principle, and we found no proposal that analyses this exact attack.** It joins
 two known ideas: a fast "short exposure" quantum attack, and bribing miners to fork.

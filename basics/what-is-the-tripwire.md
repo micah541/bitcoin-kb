@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../proposals/waystone.md
   - how-does-the-tripwire-relate-to-satoshis-coins.md
   - who-sends-the-tripwire-transaction.md
   - is-the-tripwire-a-single-transaction.md
@@ -22,6 +23,8 @@ related:
 ---
 
 # What is the tripwire, in plain terms?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **One sentence:** it is a burglar alarm for elliptic-curve cryptography, wired so that when
 it goes off, Bitcoin stops accepting elliptic-curve signatures on the new kind of address.

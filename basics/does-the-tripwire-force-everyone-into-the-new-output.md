@@ -12,6 +12,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://bips.dev/361/
 related:
+  - ../proposals/waystone.md
   - is-secp256k1-being-taken-away.md
   - what-is-the-tripwire.md
   - could-satoshis-coins-be-drained.md
@@ -21,6 +22,8 @@ related:
 ---
 
 # Does the tripwire force everyone into one kind of output?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **No rule forces you, but the choice is bundled, and that bundle is what people call
 coercive.** Three things get mixed together:

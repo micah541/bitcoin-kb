@@ -8,12 +8,15 @@ confidence: medium
 sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - waystone.md
   - ../glossary/tripwire.md
   - tripwire-bip.md
   - crypto-upgrade-design-2026-12.md
 ---
 
 # P2XX-T / -ML
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Author:** Pieter Wuille, [bitcoin-dev, 2026-06-25](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U). Discussion ran into August 2026.
 

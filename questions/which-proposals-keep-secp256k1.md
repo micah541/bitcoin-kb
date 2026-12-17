@@ -10,11 +10,14 @@ sources:
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
   - https://bips.dev/361/
 related:
+  - ../proposals/waystone.md
   - compare-proposals.md
   - ../glossary/hybrid-signatures.md
 ---
 
 # Which proposals keep secp256k1?
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 | Proposal | Old secp256k1 outputs | secp256k1 inside new output |
 |---|---|---|

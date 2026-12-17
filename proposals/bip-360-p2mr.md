@@ -9,6 +9,7 @@ sources:
   - https://bips.dev/360/
   - https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki
 related:
+  - waystone.md
   - ../glossary/p2mr.md
   - crypto-upgrade-design-2026-12.md
   - p2qrh-quitness-discount.md

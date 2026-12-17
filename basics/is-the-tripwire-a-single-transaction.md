@@ -9,6 +9,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
 related:
+  - ../proposals/waystone.md
   - does-the-tripwire-create-reorg-risk.md
   - can-miners-trip-the-tripwire.md
   - who-sends-the-tripwire-transaction.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Is the tripwire a single transaction?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Yes.** In conduition's draft, Bitcoin flips the switch once "any valid transaction spends
 an output previously sent to the" fixed tripwire address. The block that includes it is

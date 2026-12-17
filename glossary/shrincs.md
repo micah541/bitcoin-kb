@@ -11,6 +11,7 @@ sources:
   - https://github.com/SHRINCS/shrincs-bip
   - https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/
 related:
+  - ../proposals/waystone.md
   - ../proposals/shrincs-bip.md
   - stateful-vs-stateless.md
   - sphincs-plus-slh-dsa.md

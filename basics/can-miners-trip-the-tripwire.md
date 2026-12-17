@@ -10,6 +10,7 @@ sources:
   - https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U
   - https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki
 related:
+  - ../proposals/waystone.md
   - would-miners-trip-it-for-fees.md
   - does-the-tripwire-activate-after-20-years.md
   - is-the-tripwire-a-single-transaction.md
@@ -20,6 +21,8 @@ related:
 ---
 
 # Can miners trip the tripwire on purpose?
+
+> **Update, Dec 17, 2026:** sipa's revised proposal, [Waystone](../proposals/waystone.md), removes the tripwire and the expected disabling of elliptic-curve paths after push-back; an opt-in tripwire could come later as a separate leaf type. This page describes the tripwire as proposed in the Dec 7 design and earlier drafts.
 
 **Yes, in the proposals.** Miners would vote by setting a bit in the blocks they mine,
 the same mechanism used to activate soft forks like SegWit. Once enough blocks signal,

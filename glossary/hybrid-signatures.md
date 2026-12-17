@@ -8,10 +8,13 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../proposals/waystone.md
   - ../questions/which-proposals-keep-secp256k1.md
 ---
 
 # Hybrid signatures
+
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
 
 A hybrid spend requires valid signatures under several schemes at once, for example
 `SHRINCS AND P-521 AND secp256k1`. A forger has to break all of them, so security is
