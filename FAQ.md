@@ -39,5 +39,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "the output is Q. Then you can sign with what P? ... doesn't that make you have to know pee anyway anyways?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) (see "Doesn't the script path need p anyway?") |
 | "Where do you? What do you generate first Q or P or little P which one?" | [Taproot keys: p, P, t, Q](basics/taproot-keys-p-P-t-Q.md) |
 | "how the trip wire somehow if everybody uses trip wire like the 19 million coins if those all go in the trip wire somehow that obviates the decision about Satoshi coins ... How are those things at all related?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md) |
+| "the whole question is entirely about those coins not about coins that haven't been moved and could've been moved ... how does that change anything am I missing something big here?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md#isnt-the-whole-fight-about-satoshis-coins-anyway) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

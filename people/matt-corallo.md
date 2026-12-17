@@ -5,6 +5,7 @@ summary: 'Long-time Bitcoin developer, now at Spiral (Block). In three early-202
 last_checked: 2026-12-17
 confidence: medium
 sources:
+  - https://finance.biggo.com/news/282dbc2e7f4dd89a
   - https://www.tftc.io/rabbit-hole-recap-432-bitcoin-tripwire-signature-debate
   - https://podcasts.apple.com/it/podcast/the-race-to-upgrade-bitcoin-before-its-too-late-matt-corallo/id1482455669?i=1000807491013
   - https://stephanlivera.com/episode/719/
@@ -107,3 +108,10 @@ choose between theft and a confiscatory fork
 [WBD show notes](https://podcasts.apple.com/it/podcast/the-race-to-upgrade-bitcoin-before-its-too-late-matt-corallo/id1482455669?i=1000807491013)).
 Explained in [how does the tripwire relate to Satoshi's coins?](../basics/how-does-the-tripwire-relate-to-satoshis-coins.md).
 The WBD transcript was not readable here, so these are paraphrases.
+
+**Objection:** if a freeze of unmigrated coins is inevitable, as his early-2026 argument
+holds, the tripwire only limits who is frozen alongside Satoshi's and lost coins. It
+does not settle whether to freeze those specific coins, which is the contested
+question in its own right; large holders are already split on it
+([BigGo, Dec 9](https://finance.biggo.com/news/282dbc2e7f4dd89a)). So it may understate
+how large that fight would be.

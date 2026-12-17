@@ -66,3 +66,30 @@ would end up burning unmigrated coins ([our page](../people/matt-corallo.md)), s
 outcome he expects now is unclear. Either way it depends on adoption: TFTC notes the
 argument needs enough coins to migrate, and it creates no backup for anyone who
 didn't.
+
+## Isn't the whole fight about Satoshi's coins anyway?
+
+(Asked as "the whole question is entirely about those coins not about coins that
+haven't been moved and could've been moved ... how does that change anything am I
+missing something big here?")
+
+**The likely reading:** Corallo doesn't claim the tripwire saves Satoshi's coins or
+settles their fate. Earlier in 2026 he said the community will "almost without
+question" burn coins that never migrated, because the market will back the chain that
+doesn't let a thief dump stolen supply ([our page](../people/matt-corallo.md)). On
+that view a freeze of unmigrated coins is coming either way, and the tripwire only
+changes **who gets frozen along with Satoshi's and lost coins**. If nearly everyone
+active has migrated, almost no one with a key in hand loses anything, so the freeze
+lands only on coins nobody is moving. TFTC's paraphrase of his Dec 11 comments speaks
+of reducing "the chance that Bitcoin freezes or seizes coins associated with Satoshi",
+which sits awkwardly with this; his exact words on What Bitcoin Did are not checked.
+
+**The objection:** shrinking the collateral damage doesn't shrink the fight. Whether to
+freeze Satoshi's roughly one million coins and other dormant early coins is itself the
+contested question, on principle (property, "code is law") and not only because active
+holders could be caught in it. Large holders are already split on it: Rob Hamilton and
+most large holders oppose freezing, while Jameson Lopp and Michael Saylor have signaled
+support, according to a Dec 9 write-up of Hamilton's Bankless interview
+([BigGo](https://finance.biggo.com/news/282dbc2e7f4dd89a)). On that view the tripwire
+removes the panic from the decision but leaves its hardest part, and the debate over
+those specific coins stays as large as before.
