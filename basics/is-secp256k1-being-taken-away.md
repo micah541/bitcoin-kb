@@ -30,7 +30,7 @@ related:
 
 # If old addresses still work, why do people say secp256k1 is being taken away?
 
-> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design. Waystone also allows secp256k1 keys only inside hybrids; sipa confirmed this in [post 10](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/10), and the lack of a standalone secp256k1 option is the main objection in the first replies.
 
 **Both statements are true, because they are about different places.** Old secp256k1
 addresses keep working and you can keep sending to them. The "taking away" complaint is

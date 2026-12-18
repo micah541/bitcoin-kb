@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies not yet read (none visible at first check)'
-last_checked: 2026-12-17
+status: 'proposal posted 2026-12-17; replies read through post 12 (Dec 18)'
+last_checked: 2026-12-18
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -86,6 +86,24 @@ Whether the same ten people sign it is not stated.
   this to be the last step.
 
 No timeline or activation plan is given in the post.
+
+## First replies (posts 2 to 12, Dec 17 to 18)
+
+Eleven replies in the first two hours, mostly supportive ([thread](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789)).
+
+- **Dropping the tripwire is welcomed:** benthecarman (post 2), Kev (post 5),
+  darioAnongba (post 8). Specter1 (post 3) still prefers a tripwire but accepts dropping
+  it, and expects large holders to push big wallets into offering a SHRINCS fallback.
+- **No standalone secp256k1 is the main objection:** zkchesterton (post 6, "annoyingly
+  close to perfect"), darioAnongba (post 8, "Please stop trying to enforce it at
+  consensus") and CatotheElder (post 9, who also doubts P-521 has been cleared).
+- **sipa's clarification (post 10):** "Secp256k1 keys can only be used when hybridized
+  with one of the other 3 options." A Taproot-style design would have needed a
+  standalone secp256k1 key, which sipa says made the earlier wording confusing.
+- **Signature size:** moonsettler (post 4) still calls the 5,777-byte stateless
+  SHRINCS signature "a questionable design choice".
+- **Simpler key types:** reardencode (post 12) asks to drop the hybrids and keep three
+  key types, to make wallets easier to reason about.
 
 ## What it means for open questions (our reading)
 

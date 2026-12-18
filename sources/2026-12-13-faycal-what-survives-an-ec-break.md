@@ -2,8 +2,8 @@
 title: 'Faycal, "What survives an elliptic curve break: ownership, recovery and migration of existing coins" (Delving 3637, Dec 13, 2026)'
 type: source
 summary: 'A three-part Delving post. Part 1 sorts holders by what private evidence would survive if anyone could compute a private key from a public key, and proposes proofs of knowledge for those with surviving secrets plus a per-coin rate limit for coins with no evidence, under one rule: time alone must never transfer ownership. Part 2 surveys about 72 forum topics, compares mechanisms by holder group, and tests an offline "signed pairs" method. Part 3 is a chain census at block 978,959: 35.7% of unspent value (7,189,753 BTC) has its key or script public, and 86.9% of reuse-exposed value arrived after the key or script was already public. Group D (exposed key, nothing else) stays open. Replies from jonathanbulkeley, shridlock and JamesT (QSAVE).'
-last_checked: 2026-12-17
-status: 'active thread; read through post 28 (jonathanbulkeley, Dec 16); last checked 2026-12-17'
+last_checked: 2026-12-18
+status: 'active thread; read through post 28, plus posts 31 and 33 (jonathanbulkeley, Dec 17); last checked 2026-12-18'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637
@@ -187,6 +187,21 @@ Faycal's own node, snapshot Dec 6, 2026; totals match public tables to the satos
   verified") and plans to verify each carrier's signature and require SIGHASH_ALL,
   noting relabelling the destination as change still works with SIGHASH_ALL, so the fix
   is planned, not confirmed.
+
+## Replies, posts 31 and 33 (Dec 17)
+
+Posts 29, 30 and 32 are not yet read.
+
+- **Post 31 (jonathanbulkeley):** answers noego's ideas for P2PK keys after an EC break.
+  A thief and the owner hold the same key, so "a rule has to tell them apart or slow
+  them both down." A tranche vault is close to Faycal's and bruce-104's rate-limited
+  release work, and it helps only if owners get a window to reclaim each tranche before
+  it unlocks. A Patoshi-style signature rate limit doesn't separate thief from owner and
+  would put an off-chain guess into consensus. A storage fee charges every P2PK holder
+  from day one. Coins that never migrate are called the next "elephant in the room."
+- **Post 33 (jonathanbulkeley):** agrees the aim is to deter for-profit attackers, but
+  an owner waking up only helps "if it happens before the break." Asks noego what
+  happens if the break comes during the window, and to untouched coins when it closes.
 
 ## Why it matters for the debate
 
