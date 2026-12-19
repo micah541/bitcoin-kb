@@ -10,6 +10,7 @@ sources:
   - https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
   - https://www.johndcook.com/blog/2026/12/05/dlp-attack/
 related:
+  - ../basics/does-chrome-dropping-p256-say-anything-about-secp256k1.md
   - ../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
   - ../glossary/p-521.md
   - ../glossary/ecdlp-and-security-bits.md

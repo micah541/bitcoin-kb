@@ -8,6 +8,7 @@ sources:
   - https://www.secg.org/sec2-v2.pdf
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 related:
+  - ../basics/does-chrome-dropping-p256-say-anything-about-secp256k1.md
   - ../basics/could-the-curves-be-rigged.md
   - koblitz-curve-endomorphism.md
   - ecdlp-and-security-bits.md

@@ -41,5 +41,6 @@ Each page links to the detailed pages. Newest at the bottom.
 | "how the trip wire somehow if everybody uses trip wire like the 19 million coins if those all go in the trip wire somehow that obviates the decision about Satoshi coins ... How are those things at all related?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md) |
 | "the whole question is entirely about those coins not about coins that haven't been moved and could've been moved ... how does that change anything am I missing something big here?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md#isnt-the-whole-fight-about-satoshis-coins-anyway) |
 | "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" | [Waystone](proposals/waystone.md) |
+| "the fact that they didn't mention the SCCP25K1 curve is that because they don't use it or mention it because maybe it shouldn't be hinted it's fine" | [Chrome dropping P-256: does it say anything about secp256k1?](basics/does-chrome-dropping-p256-say-anything-about-secp256k1.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).
