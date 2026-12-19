@@ -2,8 +2,8 @@
 title: '"Why Bitcoin needs to move off secp256k1 quickly" (Delving, Dec 12, 2026)'
 type: source
 summary: 'Tim Ruffing''s call to make leaving secp256k1 the top priority, and replies through Dec 15 (SHRINCS-only, P-521+SHRINCS+tripwire, hashcover, sjors''s urgent fork, coercion objections, sipa on structure, timeline and hashing disputes).'
-last_checked: 2026-12-17
-status: 'active thread; read through post 77 (AdamISZ, Dec 16); last checked 2026-12-17'
+last_checked: 2026-12-19
+status: 'active thread; read through post 77 (AdamISZ, Dec 16), plus posts 82 and 84 (Danblitz); last checked 2026-12-19'
 confidence: high
 sources:
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588?page=4
@@ -100,6 +100,11 @@ specific design. States it was written with Claude Opus 5.5.
   before day 14 only 3.5 to 4.0% of value moves by day 7 (75).
 - **Recovery testing:** bruce-104 asks how to test that a wallet restored from backup
   can actually make a SHRINCS fallback spend, not just find its coins (59).
+
+**Dec 17 to 18 (posts 82 and 84; 78 to 81 and 83 not read):** Danblitz backs the
+tripwire, calls its critics a loud minority and says standalone-secp256k1 arguments are
+unconvincing ([84](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/84)).
+Commentary only; the design debate moved to the [Waystone](../proposals/waystone.md) thread.
 
 Unverified claims in the thread are not repeated here as fact (for example, a claim
 that AI has solved major open math problems).

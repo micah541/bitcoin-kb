@@ -2,15 +2,18 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 12 (Dec 18)'
-last_checked: 2026-12-18
+status: 'proposal posted 2026-12-17; replies read through post 80 (Dec 18)'
+last_checked: 2026-12-19
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/235
   - https://github.com/bitcoin/bips/pull/2407
   - https://www.anthropic.com/research/ecdsa-curve-origins
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=3
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=4
 related:
+  - ../sources/2026-12-18-shrincs-key-review-threads.md
   - crypto-upgrade-design-2026-12.md
   - bip-360-p2mr.md
   - shrincs-bip.md
@@ -104,6 +107,53 @@ Eleven replies in the first two hours, mostly supportive ([thread](https://delvi
   SHRINCS signature "a questionable design choice".
 - **Simpler key types:** reardencode (post 12) asks to drop the hybrids and keep three
   key types, to make wallets easier to reason about.
+
+## The Dec 18 debate (posts 13 to 80)
+
+The thread grew to 80 posts in a day. Most of it is about one question: should bc1z
+allow a standalone secp256k1 leaf, or only hybrids? Posts are read via the thread's
+[page 2](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=2), [page 3](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=3) and [page 4](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=4).
+
+- **sipa's stated aim (post 66):** "It is not about any individual user's coins." The
+  goal is "preventing an erosion of the confidence in Bitcoin's security as a whole."
+  The feared case is many coins moving to the new type but still relying on standalone
+  secp256k1 when it breaks: "A migration to a new output type where many keep using
+  standalone secp256k1 does not address this."
+- **For a standalone secp256k1 leaf:** gmaxwell (post 59) says "Unrevealed scripts
+  cannot just be 'guessed'" without private information such as an xpub, so an unspent,
+  unrevealed secp256k1 leaf is not an open attack path, and an owner can move coins
+  through a safe leaf once worried. gmaxwell (posts 63, 67, 69) also argues it hedges
+  against a fork that freezes coins: holders keep a SHRINCS path a freezing fork "wouldn't
+  credibly" disable, and secp256k1-only leaves suit fee-sensitive uses like payment
+  channels. joostjager (37), AdamISZ (35, 73, 74), Jonny1000 (62, 64), moonsettler (18,
+  21, 24: choose the algorithm at spend time) and neha (75, 76: a hybrid gives the same
+  security as bare secp256k1 at higher fees) argue the same side. optout (56) argued
+  against, then accepted gmaxwell's point (61).
+- **Against, or keep it elsewhere:** friendsofbitcoin (14, 20) says bc1z should signal
+  protection against a weakened secp256k1; vukolic (15) suggests a separate bc1k type for
+  standalone secp256k1; shafemtol (26) and jla (29) back leaving it out; Specter1 (65, 71)
+  doesn't want the protocol to offer it to the general public, citing Faycal's key-reuse
+  figures; edil.medeiros (77) wants a consensus baseline.
+- **A loophole noted:** sorpaas (30) points out that a P-521 key with private key 1 in a
+  hybrid makes the hybrid effectively a standalone secp256k1 key.
+- **Is P-521 safe?** CatotheElder (50) says the burden of proof is on P-521's backers and
+  urges a pause; dplusplus1024 (17) says "30 years of scrutiny have revealed no way to
+  'backdoor' a (prime-order) elliptic curve."
+- **Measurements:** bruce-104 (44) restored one Waystone output (P-521 leaf plus
+  stateless SHRINCS fallback) on regtest with two independent wallets, which produced
+  byte-identical transactions without the P-521 key; the node accepted the 1,562-vB
+  spend. LearnBitcoin.com (48) re-weighed a one-in-ten sample of 2026 blocks as if every
+  input spent from a P2MR leaf. Ordinary payments would use about 50% of the block weight
+  limit with P-521, 57% with the P-521+secp256k1 hybrid, 78% with 548-byte stateful
+  SHRINCS and 448% with 5,777-byte stateless SHRINCS (38% as they were). Both posts are
+  the posters' own results, unchecked here.
+- **Other points:** ACken2 (13) regrets losing the mandatory SHRINCS backup and the
+  tripwire; show1225 (45) asks to deploy both designs and let users choose; josh (70)
+  asks about public-key recovery for P-521 spends, and gmaxwell (72) says recovery-based
+  signatures are under a possibly invalid former Certicom patent (130 bytes vs 198);
+  oren-z0 (32, 36, 80) asks how many derivation paths a restore must search and proposes
+  two compromises with [Hashcover](hashcover.md); shafemtol (33) says unbalanced FXMSS
+  trees are the only sensible SHRINCS standard.
 
 ## What it means for open questions (our reading)
 
