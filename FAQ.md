@@ -42,5 +42,11 @@ Each page links to the detailed pages. Newest at the bottom.
 | "the whole question is entirely about those coins not about coins that haven't been moved and could've been moved ... how does that change anything am I missing something big here?" | [How does the tripwire relate to Satoshi's coins?](basics/how-does-the-tripwire-relate-to-satoshis-coins.md#isnt-the-whole-fight-about-satoshis-coins-anyway) |
 | "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" | [Waystone](proposals/waystone.md) |
 | "the fact that they didn't mention the SCCP25K1 curve is that because they don't use it or mention it because maybe it shouldn't be hinted it's fine" | [Chrome dropping P-256: does it say anything about secp256k1?](basics/does-chrome-dropping-p256-say-anything-about-secp256k1.md) |
+| "Ok hashcover vs waystone give me summary" | [Hashcover vs Waystone](basics/hashcover-vs-waystone.md) |
+| "When you say hashciver adds MR and shrinks do you mean separately" | [Hashcover vs Waystone](basics/hashcover-vs-waystone.md#does-hashcover-add-p2mr-and-shrincs-separately) |
+| "This is using an unused opcode right" | [Hashcover vs Waystone](basics/hashcover-vs-waystone.md#does-it-use-an-unused-opcode) |
+| "Would hashciver have a way to check if a q signature is involved? Is it that every single transaction has to be signed" | [Hashcover vs Waystone](basics/hashcover-vs-waystone.md#does-every-transaction-need-a-post-quantum-signature) |
+| "Which types allow for more complicated operations" | [Which key types allow complex operations?](basics/does-a-p521-leaf-lose-ecc-features.md#which-key-types-allow-the-more-complex-operations) |
+| "I heard there's this thing called index calculus in which you could basically solve an elliptic curve all at once" | [What is index calculus?](basics/what-is-index-calculus.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

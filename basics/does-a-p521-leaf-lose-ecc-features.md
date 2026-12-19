@@ -48,6 +48,20 @@ contain a SHRINCS leaf, and the tripwire can switch the ECC leaves off.
 - **BIP32 derivation for the P-521 key:** the design post counts "homomorphic key
   derivation (BIP32 xpubs and related schemes)" among the reasons to keep a curve.
 
+## Which key types allow the more complex operations?
+
+Asked as "Which types allow for more complicated operations". Under
+[Waystone](../proposals/waystone.md) (our reading):
+
+- **secp256k1 and P-521 Schnorr:** key aggregation (MuSig), threshold signing (FROST),
+  adaptor signatures and xpub-style derivation all work with Schnorr on any curve. For
+  P-521 the protocols would still need versions written and reviewed.
+- **SHRINCS:** none of these. No key aggregation, no adaptor signatures, no public
+  derivation, and in stateful mode the wallet must track what it has signed.
+- **All types:** plain script operations still work, such as multisig with
+  OP_CHECKSIGADD, timelocks and hashlocks. A 2-of-3 with SHRINCS keys works, with much
+  bigger witnesses.
+
 ## What is lost because there is no key path
 
 - In Taproot, a cooperative spend (all parties sign) looks like any single-key payment,

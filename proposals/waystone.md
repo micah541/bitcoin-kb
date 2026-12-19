@@ -13,6 +13,7 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=3
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=4
 related:
+  - ../basics/hashcover-vs-waystone.md
   - ../sources/2026-12-18-shrincs-key-review-threads.md
   - crypto-upgrade-design-2026-12.md
   - bip-360-p2mr.md

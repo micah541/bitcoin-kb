@@ -10,6 +10,7 @@ sources:
   - https://github.com/bitcoin-hashcover
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 related:
+  - ../basics/hashcover-vs-waystone.md
   - crypto-upgrade-design-2026-12.md
   - shrincs-bip.md
   - bip-360-p2mr.md

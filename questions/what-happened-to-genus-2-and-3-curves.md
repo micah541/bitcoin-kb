@@ -22,6 +22,7 @@ sources:
   - https://eprint.iacr.org/2026/3145
   - https://postquantum.com/security-pqc/subexponential-ecdlp-attacks/
 related:
+  - ../basics/what-is-index-calculus.md
   - ../glossary/ecdlp-and-security-bits.md
   - ../glossary/koblitz-curve-endomorphism.md
   - what-was-the-reported-ec-attack.md
