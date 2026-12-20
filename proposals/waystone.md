@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 80 (Dec 18)'
-last_checked: 2026-12-19
+status: 'proposal posted 2026-12-17; replies read through post 115 (Dec 19), posts 81 to 83 not read'
+last_checked: 2026-12-20
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -12,7 +12,10 @@ sources:
   - https://www.anthropic.com/research/ecdsa-curve-origins
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=3
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=4
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
 related:
+  - hashstone.md
   - ../basics/hashcover-vs-waystone.md
   - ../sources/2026-12-18-shrincs-key-review-threads.md
   - crypto-upgrade-design-2026-12.md
@@ -155,6 +158,42 @@ allow a standalone secp256k1 leaf, or only hybrids? Posts are read via the threa
   oren-z0 (32, 36, 80) asks how many derivation paths a restore must search and proposes
   two compromises with [Hashcover](hashcover.md); shafemtol (33) says unbalanced FXMSS
   trees are the only sensible SHRINCS standard.
+
+## Dec 19 (posts 84 to 115)
+
+Read via [page 5](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5) and [page 6](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6); posts 81 to 83 not read.
+
+- **sipa on what Waystone is (post 113):** "Waystone doesn't include a standalone
+  secp256k1 option simply because it is a proposal to migrate to secp521r1," and
+  "Waystone isn't a PQC migration to begin with." sipa also doesn't expect the
+  ecosystem to agree to outlaw sends to old addresses.
+- **sipa on privacy (post 115):** Taproot aimed to make spends look alike, but "There is
+  literally no way to maintain that goal while moving to new and separate
+  cryptosystems," so Waystone gives it up: a spend shows which scheme it used.
+- **sipa on sizes (posts 88, 107):** the P-521 key plus (R, s) signature is 197 bytes;
+  an (e, s) form would be 164 and public-key recovery 163, but both verify slower and
+  can't be batch-verified, for at most about 10% more weight. A P-521+SHRINCS hybrid
+  spend comes to "6029 or 6030 WU altogether," most of it the 5,777-byte SHRINCS
+  signature. On how P-521's generator was chosen (suhailsaqan, 98): "The choice of the
+  generator is not relevant for security."
+- **Opt-in tripwire:** ThomasV (104) wants one in this soft fork, as a per-leaf opcode
+  such as OP_TRIPWIRE_<curve>.
+- **Standalone secp256k1, continued:** sjors (84) says nobody should spend from
+  secp256k1-only leaves while the uncertainty lasts; Specter1 (86) asks to leave it out
+  for now; gmaxwell (90) says "It shouldn't be the network's business," and
+  darioAnongba (91) agrees. mtnk2005 (105, 108, 110) argues standalone secp256k1 would
+  make phase A of [BIP 361](bip-361-legacy-sunset.md), which blocks sends to vulnerable
+  addresses, unworkable, because a sender can't see what a bc1z address contains;
+  moonsettler (106, 109, 111) and conicalflask (112) dispute it. ekzyis (114) wants
+  observers unable to tell whether an output is vulnerable.
+- **Fees:** oren-z0 (85) says the fee gap pushes wallets toward P-521-only and suggests
+  requiring both curves.
+- **A related proposal, [Hashstone](hashstone.md) (Dec 19):** the same building blocks
+  but with standalone secp256k1 allowed and no hybrid keys.
+- **Hardware security modules:** arbedout's survey of 13 HSM vendors
+  ([Delving 3833](https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833))
+  finds 2 with native BIP 340 Schnorr, none with P-521 Schnorr, 6 with SLH-DSA and none
+  with stateless SHRINCS; the poster's own table, unchecked.
 
 ## What it means for open questions (our reading)
 

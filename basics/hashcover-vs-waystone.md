@@ -11,6 +11,7 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
   - https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki
 related:
+  - ../proposals/hashstone.md
   - ../proposals/hashcover.md
   - ../proposals/waystone.md
   - is-p2mr-a-new-output-type.md
@@ -19,6 +20,8 @@ related:
 ---
 
 # Hashcover vs Waystone
+
+> **Update, Dec 19, 2026:** a third proposal, [Hashstone](../proposals/hashstone.md), adds P-521 Schnorr to Hashcover and allows standalone secp256k1 leaves, with no hybrid keys. It sits between the two.
 
 Hashcover is the smaller fork: P2MR plus SHRINCS and nothing else. Waystone adds the
 same two pieces plus P-521 and hybrid keys.

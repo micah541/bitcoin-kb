@@ -203,6 +203,16 @@ Posts 29, 30 and 32 are not yet read.
   an owner waking up only helps "if it happens before the break." Asks noego what
   happens if the break comes during the window, and to untouched coins when it closes.
 
+## Related thread: "Unmigrated coins: getting the data on the table" (Dec 19)
+
+jonathanbulkeley opened [Delving 3834](https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834)
+to collect data on coins that never migrate. By the post's figures, exposed supply was
+7.24M BTC on Nov 30 and about 6.35M by Dec 13, after exchanges moved coins to fresh
+addresses; about 2.28M BTC in exposed holdings of at least 1 BTC looks dormant, roughly
+1.1M of it attributed to Satoshi. The poster's view: "a freeze isn't an option for
+Bitcoin." Danblitz (post 2) predicts a hard fork that miners and ETFs would follow.
+Figures are the poster's own, unchecked.
+
 ## Why it matters for the debate
 
 This is the most detailed public map so far of the "old coins" problem: who can be

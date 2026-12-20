@@ -12,12 +12,13 @@ sources:
   - https://bips.dev/361/
 related:
   - ../proposals/waystone.md
+  - ../proposals/hashstone.md
   - which-proposals-keep-secp256k1.md
 ---
 
 # Comparing the proposals
 
-> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design.
+> **Update, Dec 17, 2026:** in sipa's revised proposal, [Waystone](../proposals/waystone.md), the tripwire is removed and SHRINCS backup leaves are recommended rather than required, so the parts of this page that rely on either describe the Dec 7 design. On Dec 19 jamesob posted a third option, [Hashstone](../proposals/hashstone.md): Hashcover plus P-521, with standalone secp256k1 allowed.
 
 | Proposal | Output | Signatures | Quantum safe path | Tripwire | Status (2026-12-12) |
 |---|---|---|---|---|---|

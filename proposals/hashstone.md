@@ -1,0 +1,65 @@
+---
+title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
+type: proposal
+summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
+status: 'proposal posted 2026-12-19; replies read through post 16'
+last_checked: 2026-12-20
+confidence: medium
+sources:
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
+  - https://hashstone.org
+related:
+  - hashcover.md
+  - waystone.md
+  - bip-360-p2mr.md
+  - shrincs-bip.md
+  - ../basics/hashcover-vs-waystone.md
+---
+
+# Hashstone
+
+A third proposal, posted by jamesob on Delving on Dec 19, 2026
+([thread](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835); site [hashstone.org](https://hashstone.org)). It sits between
+[Hashcover](hashcover.md) and [Waystone](waystone.md).
+
+## What it changes
+
+Three things, and "no other major changes":
+
+1. **P2MR** as in [BIP 360](bip-360-p2mr.md).
+2. **SHRINCS** verification, with its own opcode so its large witness items stay in one
+   place.
+3. **P-521 Schnorr** in segwit v2 scripts (66-byte keys, 131-byte signatures), added to
+   CHECKSIG and related opcodes. The post says CHECKSIG is "overloaded" by signature
+   size; AdamISZ (post 8) asks whether BIP 342 makes it key size instead.
+
+"Hashstone allows standalone secp256k1 usage in P2MR," so wallets and L2s can keep
+libsecp256k1 and pair a secp256k1-only leaf with a P-521 or SHRINCS fallback leaf. No
+hybrid key types and no tripwire. BIP drafts are being finalized, with binaries planned
+for Bitcoin Core, rbitcoin and libbitcoin.
+
+## How it differs from Waystone
+
+The same three building blocks, but Waystone allows secp256k1 only inside a hybrid key,
+so that a bc1z coin is safe if secp256k1 weakens. Hashstone leaves that choice to the
+wallet. sipa says Waystone leaves out standalone secp256k1 "simply because it is a
+proposal to migrate to secp521r1" ([Waystone post 113](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/113)).
+
+## Replies (posts 2 to 16, Dec 19)
+
+- **Support:** FrancisPouliot (3, "as is"), darioAnongba (4, "Hashstone solves both
+  problems in one shot"), conicalflask (9, asks the BIP to require safe wallet defaults),
+  AdamISZ (12, "maximum optionality").
+- **Specter1 (2):** suggests leaving standalone secp256k1 out of P2MR for a year and
+  adding it later by soft fork if no weakness appears, since adding it later is easier
+  than removing it.
+- **Matt Corallo (5, 7, 10, 13, 15):** objects to the stated goal: "I'm incredibly
+  concerned about the apparent willingness to sell snake oil." A secp256k1-only leaf is
+  safe only while its public key stays secret, which xpubs, multisig, L2s and address
+  reuse undermine; multisig and hardware-wallet security assume an attacker must break
+  the threshold or the device, not that keys are secret. Also: "There is no reason to
+  think that these breakthroughs apply to 521-bit EC," and the proposal doesn't change
+  whether a fork could disable secp256k1 paths.
+- **conicalflask (11, 14, 16):** replies that BIP 32 works without exporting an xpub,
+  watch-only needs only a list of addresses, and people worried about secp256k1 simply
+  shouldn't use it; calls Corallo's framing "absurdly dishonest."

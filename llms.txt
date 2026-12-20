@@ -2,7 +2,7 @@
 
 > Short, dated, sourced markdown pages on Bitcoin's 2026 debate about moving off secp256k1: P-521, SHRINCS, SLH-DSA/SPHINCS+, P2MR (BIP 360), tripwires, witness space. Read this index, then open only the pages you need. Every page has `last_checked` and `sources` in its front matter; treat claims older than a few weeks as possibly stale and prefer the linked primary sources.
 
-Last updated: 2026-12-19. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
+Last updated: 2026-12-20. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
 
 ## Basics (plain-language answers to beginner questions; start here if new)
 
@@ -78,6 +78,7 @@ Last updated: 2026-12-19. Unresolved items: OPEN-QUESTIONS.md. Update sources: W
 - ["Design for a Bitcoin cryptography upgrade" (P2MR + SHRINCS + P-521 + tripwire)](proposals/crypto-upgrade-design-2026-12.md): The Dec 7, 2026 design from ten Core-adjacent developers - a P2MR output with SHRINCS leaves, optional P-521 (and secp256k1) hybrids, and a P-521 tripwire.
 - [SegWit v3 512-bit curve, "Finney-512" (shocknet_justin)](proposals/finney-512-segwit-v3.md): A draft BIP for a SegWit v3 output using a 512-bit secp512k1-style curve with 64-byte keys and 128-byte Schnorr signatures; the curve itself is unreviewed.
 - [Hashcover (P2MR + SHRINCS only)](proposals/hashcover.md): A minimal soft fork - P2MR plus a SHRINCS verification opcode, opt-in, with no P-521 and no tripwire - pitched as the smallest change that protects against an EC break.
+- [Hashstone (Dec 19, 2026): Hashcover plus P-521](proposals/hashstone.md): jamesob's Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.
 - [P2QRH and the "quitness" extra witness discount (Hunter Beast, 2024)](proposals/p2qrh-quitness-discount.md): The 2024 predecessor of BIP 360, which proposed a separate witness area giving valid post-quantum signatures an additional 4x discount; the clearest past witness-expansion proposal.
 - [P2XX-T / -ML, "giving teeth to expected EC disabling" (Wuille)](proposals/p2xx-tripwire-miner-lockdown.md): Pieter Wuille's June 2026 framework - a new output type whose EC paths are disabled by a NUMS tripwire (-T) and/or miner signalling (-ML) - the origin of the tripwire idea.
 - [SHRINCS draft BIP (PR #2407)](proposals/shrincs-bip.md): The cryptographic spec for SHRINCS signatures, submitted as a draft BIP on Dec 10, 2026; defines the scheme, not the consensus rules that would use it.
