@@ -15,6 +15,7 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
 related:
+  - ../basics/how-do-waystone-key-types-combine.md
   - hashstone.md
   - ../basics/hashcover-vs-waystone.md
   - ../sources/2026-12-18-shrincs-key-review-threads.md

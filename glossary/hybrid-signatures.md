@@ -8,6 +8,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/5
 related:
+  - ../basics/how-do-waystone-key-types-combine.md
   - ../proposals/waystone.md
   - ../questions/which-proposals-keep-secp256k1.md
 ---

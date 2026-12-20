@@ -12,6 +12,7 @@ sources:
   - https://safecurves.cr.yp.to/
   - https://eprint.iacr.org/2016/961
 related:
+  - ../sources/2026-12-19-bitcoinmath-pr10-50-shields.md
   - ../sources/2015-koblitz-menezes-riddle-wrapped-in-an-enigma.md
   - ../glossary/secp256k1.md
   - ../glossary/p-521.md
