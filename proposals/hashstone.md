@@ -2,13 +2,15 @@
 title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
 type: proposal
 summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
-status: 'proposal posted 2026-12-19; replies read through post 16'
-last_checked: 2026-12-20
+status: 'proposal posted 2026-12-19; replies read through post 34 (Dec 20)'
+last_checked: 2026-12-21
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
   - https://hashstone.org
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=2
 related:
+  - ../sources/2026-12-20-new-pq-threads.md
   - hashcover.md
   - waystone.md
   - bip-360-p2mr.md
@@ -63,3 +65,22 @@ proposal to migrate to secp521r1" ([Waystone post 113](https://delvingbitcoin.or
 - **conicalflask (11, 14, 16):** replies that BIP 32 works without exporting an xpub,
   watch-only needs only a list of addresses, and people worried about secp256k1 simply
   shouldn't use it; calls Corallo's framing "absurdly dishonest."
+
+## Replies, posts 17 to 34 (Dec 19 to 20)
+
+- **Floor versus ceiling:** jonasschnelli (17, 28, 34) prefers leaving standalone
+  secp256k1 out of bc1z for now, so that bc1z sets "a clear minimum baseline"; AdamISZ
+  (18, 29) answers that Hashstone is "a superset of functionality over Waystone," so the
+  same strength is available, and that calming markets "can't be the direct goal."
+  cykros (20) says adding secp256k1 later by soft fork "is anything but
+  straightforward."
+- **Public-key secrecy:** Matt Corallo (26, 33) says spend-time "optionality" works
+  "*only*" if leaf public keys stay secret, and a hash lock over a revealed key protects
+  nothing. moonsettler (23, 30: "Hash locks are quantum hard") and ckuemmerle (31, 32:
+  leaves can use hashed keys; call them "verification keys") disagree; ekzyis (24) says
+  extended public keys "aren't meant to be public."
+- **Other designs:** bkeroack (25) proposes four leaf types (secp256k1, Decaf448, a
+  transparently derived 521-bit curve, SHRINCS) with each curve charged its measured
+  verification cost; oren-z0 (27) asks for a native P-521+secp256k1 hybrid.
+- **Hardware support:** jonasschnelli (34) notes the HSM survey's 11 of 13 vendors
+  support P-521 ECDSA, not Schnorr.

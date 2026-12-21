@@ -11,6 +11,7 @@ sources:
   - https://bips.dev/360/
   - https://bips.dev/361/
 related:
+  - ../sources/2026-12-20-new-pq-threads.md
   - ../proposals/waystone.md
   - ../proposals/hashstone.md
   - which-proposals-keep-secp256k1.md

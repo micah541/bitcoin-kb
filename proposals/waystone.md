@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 115 (Dec 19), posts 81 to 83 not read'
-last_checked: 2026-12-20
+status: 'proposal posted 2026-12-17; replies read through post 124 (Dec 20), posts 81 to 83 not read'
+last_checked: 2026-12-21
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -15,6 +15,7 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
 related:
+  - ../sources/2026-12-20-new-pq-threads.md
   - ../basics/how-do-waystone-key-types-combine.md
   - hashstone.md
   - ../basics/hashcover-vs-waystone.md
@@ -195,6 +196,30 @@ Read via [page 5](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upg
   ([Delving 3833](https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833))
   finds 2 with native BIP 340 Schnorr, none with P-521 Schnorr, 6 with SLH-DSA and none
   with stateless SHRINCS; the poster's own table, unchecked.
+
+## Dec 20 (posts 116 to 124)
+
+Read via [page 6](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6).
+
+- **Opt-in key disabling:** ThomasV (119) suggests reserving one bit of the key-type
+  prefix byte so a key can opt in to a later disabling (a tripwire), at no extra bytes;
+  wallets "should set it only when the tree has a SHRINCS leaf." esneider (120), as a
+  wallet provider, backs an opt-in tripwire in this soft fork. sipa (121): "I don't
+  think that's realistic," since people could set the bit for other reasons and a later
+  disabling would then confiscate; instead "any unknown prefix makes the pubkey
+  anyonecanspend," leaving room for later meanings. "My preference would still be a
+  separate leaf type instead," so users needn't reveal post-quantum keys early.
+- **Why sipa wants secp256k1 visible (123):** "I believe the Bitcoin ecosystem needs to
+  move off secp256k1, as a whole, to the extent possible," and options that use plain
+  secp256k1 "while hiding that fact have a high probability of not achieving that."
+  Watching migration also shows whether a freeze would achieve anything.
+- **Against:** ekzyis (122) backs [Hashstone](hashstone.md) and calls using bc1z to mark
+  vulnerable coins "antithetical to bitcoin"; conicalflask (124) says spends reveal the
+  scheme anyway, as exchange withdrawals already do.
+- **Other:** Faycal (116) asks what adoption the exclusion assumes for wallets that
+  can't use a standalone secp256k1 leaf; shafemtol (117) points to
+  [Stonehedge](../sources/2026-12-20-new-pq-threads.md#stonehedge-delving-3838), standalone secp256k1 with an optional
+  tripwire.
 
 ## What it means for open questions (our reading)
 
