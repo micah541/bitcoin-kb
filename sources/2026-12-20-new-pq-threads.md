@@ -2,8 +2,8 @@
 title: 'Five new Delving threads of Dec 20, 2026: Stonehedge, hybrid-only P2MR, hash-lock drafts, private policy proofs, balances without public keys'
 type: source
 summary: 'Stonehedge (shafemtol) adds standalone secp256k1 to Waystone behind a tripwire with a hidden override key. Michael18 proposes allowing only hybrid or SHRINCS keys in P2MR. Holedozer1229 posts two BIP drafts (opcode-free hash locks, trifold hash-based one-time signatures) with a disclosed flaw. vnprc demos zero-knowledge proofs that every P2MR withdrawal path needs a quantum-resistant signature. shinobi drafts a watch-only export of address batches instead of xpubs.'
-last_checked: 2026-12-21
-status: 'opening posts read Dec 21; Stonehedge replies read, the others showed none'
+last_checked: 2026-12-22
+status: 'opening posts read Dec 21; Stonehedge replies read; hybrid-only thread read through post 7 (Dec 22)'
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838
@@ -43,6 +43,13 @@ P-521. "The primary motivation for a new output type is to reduce systemic relia
 properties of SHA-256." In the
 [semilattice picture](../basics/how-do-waystone-key-types-combine.md) that allows 5 of
 the 7 subsets.
+
+Replies ([thread](https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867)): AdamISZ (2) generalizes to choosing any upward-closed set
+of scheme combinations and counts them with Dedekind numbers (18 for three schemes, about
+10^41 for nine), and (4) argues risky schemes "can be excluded by not using them, instead
+of by a consensus rule." Michael18 (3, 5, 7) says the worry is incentives, not a claim
+that secp256k1 is broken, and prefers Hashstone over Waystone because Waystone still
+allows bare P-521. Danblitz (6) backs P-521.
 
 ## Opcode-free hash locks and trifold signatures (Delving 3863)
 

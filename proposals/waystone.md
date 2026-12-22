@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 124 (Dec 20), posts 81 to 83 not read'
-last_checked: 2026-12-21
+status: 'proposal posted 2026-12-17; replies read through post 124 (Dec 20) plus post 136; posts 81 to 83 and 125 to 135 not read'
+last_checked: 2026-12-22
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -220,6 +220,10 @@ Read via [page 6](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upg
   can't use a standalone secp256k1 leaf; shafemtol (117) points to
   [Stonehedge](../sources/2026-12-20-new-pq-threads.md#stonehedge-delving-3838), standalone secp256k1 with an optional
   tripwire.
+- **Post 136 (erickcestari, Dec 21):** answers sipa that an opt-in bit can work if its
+  meaning is fixed now and kept narrow: "A future soft fork may only make spends that use
+  a key with bit X set invalid," with wallets setting it only where another spend path
+  exists ([136](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/136)).
 
 ## What it means for open questions (our reading)
 

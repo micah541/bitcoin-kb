@@ -2,13 +2,15 @@
 title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
 type: proposal
 summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
-status: 'proposal posted 2026-12-19; replies read through post 34 (Dec 20)'
-last_checked: 2026-12-21
+status: 'proposal posted 2026-12-19; replies read through post 112 (Dec 22), posts 35 to 40 and 59 not read; posts 41 to 112 skimmed by page'
+last_checked: 2026-12-22
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
   - https://hashstone.org
-  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=2
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=4
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3
 related:
   - ../sources/2026-12-20-new-pq-threads.md
   - hashcover.md
@@ -84,3 +86,30 @@ proposal to migrate to secp521r1" ([Waystone post 113](https://delvingbitcoin.or
   verification cost; oren-z0 (27) asks for a native P-521+secp256k1 hybrid.
 - **Hardware support:** jonasschnelli (34) notes the HSM survey's 11 of 13 vendors
   support P-521 ECDSA, not Schnorr.
+
+## Posts 41 to 112 (Dec 20 to 22, skimmed)
+
+The thread grew to 112 posts, nearly all on one question: should a standalone
+secp256k1 leaf be allowed in P2MR? Read by page ([3](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3), [4](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=4),
+[5](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=5), [6](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=6)); individual posts are summarized only where noted.
+
+- **Cheap default worry:** Specter1 (46, 62, 68, 95, 99, 101) argues the cheapest leaf in
+  the new type becomes the default for ordinary users, and that individual risk becomes
+  systemic at scale; post 95 notes that "Taproot accounts for less than 1% of the BTC
+  held in the UTXO set" as an example of slow default change. Matt Corallo (103):
+  "lots of irrational actors will use 256k1-only outputs."
+- **User choice:** gmaxwell (57, 64, 72, 90): making wallets safe for beginners "is the
+  task of wallets for those audiences," and "No amount of risk that a user understood and
+  voluntarily chose is a systematic risk"; also tells both camps to stop overselling.
+  moonsettler, conicalflask, shinobi, darioAnongba, xstoicunicornx, nick, cmd (who also
+  wants opt-in tripwires) and andrewtoth ("maximum optionality") argue the same side;
+  benthecarman (47) switched to Hashstone as "objectively better."
+- **Against Hashstone:** AlanSchaefer (42, 44, 53) opposes it and says Waystone's
+  concessions shouldn't be used as leverage; erickcestari (52) asks for an opt-in
+  tripwire in Hashstone.
+- **Can it be undone?** shafemtol (111) and sipa (112): adding a key type later is
+  "technically trivial" but "needs another consensus change of course," while removing
+  one once used is "impossible though (without confiscation)."
+- **Data:** CornHarvest (108) posts address-type balance changes from Dec 3 to Dec 22
+  showing coins with reused (exposed) keys "are being actively moved"; the poster's
+  figures, unchecked.

@@ -2,7 +2,7 @@
 
 > Short, dated, sourced markdown pages on Bitcoin's 2026 debate about moving off secp256k1: P-521, SHRINCS, SLH-DSA/SPHINCS+, P2MR (BIP 360), tripwires, witness space. Read this index, then open only the pages you need. Every page has `last_checked` and `sources` in its front matter; treat claims older than a few weeks as possibly stale and prefer the linked primary sources.
 
-Last updated: 2026-12-21. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
+Last updated: 2026-12-22. Unresolved items: OPEN-QUESTIONS.md. Update sources: WATCHLIST.md.
 
 ## Basics (plain-language answers to beginner questions; start here if new)
 
