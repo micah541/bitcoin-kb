@@ -2,16 +2,18 @@
 title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
 type: proposal
 summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
-status: 'proposal posted 2026-12-19; replies read through post 112 (Dec 22), posts 35 to 40 and 59 not read; posts 41 to 112 skimmed by page'
-last_checked: 2026-12-22
+status: 'draft BIPs and code posted 2026-12-22 (post 240), deployment TBD; replies read through post 112 plus post 240'
+last_checked: 2026-12-23
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
   - https://hashstone.org
+  - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/240
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=4
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3
 related:
+  - ../sources/2026-12-22-new-pq-threads.md
   - ../sources/2026-12-20-new-pq-threads.md
   - hashcover.md
   - waystone.md
@@ -113,3 +115,21 @@ secp256k1 leaf be allowed in P2MR? Read by page ([3](https://delvingbitcoin.org/
 - **Data:** CornHarvest (108) posts address-type balance changes from Dec 3 to Dec 22
   showing coins with reused (exposed) keys "are being actively moved"; the poster's
   figures, unchecked.
+
+## Draft BIPs and code (post 240, Dec 22)
+
+jamesob posted draft BIPs and a Core-compatible implementation
+([post 240](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/240)); posts 113 to 239 are not yet read.
+
+- **One new leaf version, 0xc2:** "BIP342 tapscript with three changes." CHECKSIG,
+  CHECKSIGVERIFY and CHECKSIGADD pick the scheme by public-key length: 32 bytes for
+  secp256k1 (BIP 340), 48 for SHRINCS (BIP 363), 66 for P-521 Schnorr. No new opcode,
+  so the earlier plan of a dedicated SHRINCS opcode is gone. Leaf version 0xc0 is
+  unchanged.
+- **Bigger stack items in 0xc2 only:** up to 6,000 bytes, to fit 5,777-byte SHRINCS
+  signatures, with DoS benchmarks for repeated hashing of large items.
+- **Signature-check budget:** 50 for secp256k1, 201 for P-521, 160 for stateful and 750
+  for stateless SHRINCS.
+- **Code:** draft BIPs and implementation in the bitcoin-hashstone GitHub organization,
+  with sister implementations in rbitcoin (and libbitcoin pending).
+- **Deployment:** "TBD"; everything "subject to ongoing review and testing."

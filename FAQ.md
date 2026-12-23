@@ -53,5 +53,8 @@ Each page links to the detailed pages. Newest at the bottom.
 | "https://github.com/futurepaul/bitcoinmath/pull/10 Can you look at this and tell me exactly they prove" | [bitcoinmath PR 10: the 50 shields](sources/2026-12-19-bitcoinmath-pr10-50-shields.md#what-is-actually-proved-by-kind) |
 | "How is known attack phrases in lean" | [bitcoinmath PR 10](sources/2026-12-19-bitcoinmath-pr10-50-shields.md#how-is-an-attack-phrased-in-the-lean) |
 | "They claimed Formally proved in Lean 4 that NIST P-521 has no known cryptographic backdoors ..." | [bitcoinmath PR 10](sources/2026-12-19-bitcoinmath-pr10-50-shields.md#the-no-known-backdoors-claim) |
+| "MARA just posted that anthropic provided a quote formal security proof\" for shrinks is this a precise statement?" | [Anthropic crypto-notes: the SHRINCS proof](sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md#is-a-formal-security-proof-for-shrincs-accurate) |
+| "Is it possible to say it's no weaker than sphinx?" | [Anthropic crypto-notes](sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md#is-shrincs-no-weaker-than-sphincs) |
+| "Is it possible to design an ASIC that does elliptic curve computations?" | [Could an ASIC break secp256k1?](basics/could-an-asic-break-secp256k1.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

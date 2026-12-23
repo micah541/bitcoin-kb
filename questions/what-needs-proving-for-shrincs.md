@@ -15,6 +15,7 @@ sources:
   - https://hackmd.io/@goatresearch/HkOe6kduGl
   - https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/
 related:
+  - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - ../sources/2026-12-shrincs-review.md
   - ../proposals/shrincs-bip.md
   - ../glossary/shrincs.md
@@ -24,6 +25,8 @@ related:
 ---
 
 # What needs to be proved for SHRINCS security?
+
+> **Update, Dec 22, 2026:** Anthropic's crypto-notes include a Lean-checked random-oracle and quantum-random-oracle proof of multi-key strong unforgeability for SHRINCS (about 2^127 classical and 2^61.7 quantum queries over 2^27 keys), with deterministic signing and no one-time-key reuse assumed, and nothing proved about SHA-256 itself; see [our page](../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md). This partly fills the forgery-reduction layer below.
 
 **Short answer:** "SHRINCS is secure" splits into six separate claims. Most of the
 engineering layers now have Lean proofs claimed by their authors. The core cryptographic

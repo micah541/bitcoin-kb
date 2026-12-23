@@ -2,8 +2,8 @@
 title: '"Why Bitcoin needs to move off secp256k1 quickly" (Delving, Dec 12, 2026)'
 type: source
 summary: 'Tim Ruffing''s call to make leaving secp256k1 the top priority, and replies through Dec 15 (SHRINCS-only, P-521+SHRINCS+tripwire, hashcover, sjors''s urgent fork, coercion objections, sipa on structure, timeline and hashing disputes).'
-last_checked: 2026-12-20
-status: 'active thread; read through post 77 (AdamISZ, Dec 16), plus posts 82, 84 and 85; last checked 2026-12-20'
+last_checked: 2026-12-23
+status: 'active thread; read through post 77 (AdamISZ, Dec 16), plus posts 82, 84, 85 and 86; last checked 2026-12-23'
 confidence: high
 sources:
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588?page=4
@@ -111,6 +111,9 @@ doubts the "quickly": "nothing in the public statements I've read so far suggest
 that this is the case." sjors reads the NSA advisory as about long-term risks and says
 the $100M to $1B cost figure attributed to Anthropic needs independent reproduction
 ([85](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/85)).
+ChiliChilton (86, Dec 22) grants that the cost figure doesn't prove a forgery is near,
+but says the case rests on lead time: "If we wait until a reproducible attack is public,
+lead time collapses to zero" ([86](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/86)).
 
 Unverified claims in the thread are not repeated here as fact (for example, a claim
 that AI has solved major open math problems).

@@ -9,6 +9,7 @@ sources:
   - https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
   - https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 related:
+  - ../basics/could-an-asic-break-secp256k1.md
   - ../basics/what-is-index-calculus.md
   - secp256k1.md
   - p-521.md

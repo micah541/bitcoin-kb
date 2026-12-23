@@ -9,6 +9,7 @@ sources:
   - https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
   - https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446
 related:
+  - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - hash-based-signatures.md
   - stateful-vs-stateless.md
   - shrincs.md

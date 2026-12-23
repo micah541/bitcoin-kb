@@ -11,6 +11,7 @@ sources:
   - https://github.com/SHRINCS/shrincs-bip
   - https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/
 related:
+  - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - ../sources/2026-12-18-shrincs-key-review-threads.md
   - ../proposals/waystone.md
   - ../proposals/shrincs-bip.md

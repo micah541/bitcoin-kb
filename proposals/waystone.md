@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 124 (Dec 20) plus post 136; posts 81 to 83 and 125 to 135 not read'
-last_checked: 2026-12-22
+status: 'proposal posted 2026-12-17; replies read through post 124, plus 136 and 145 to 161; posts 81 to 83, 125 to 135 and 137 to 144 not read'
+last_checked: 2026-12-23
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -14,7 +14,10 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=4
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=8
 related:
+  - ../sources/2026-12-22-new-pq-threads.md
+  - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - ../sources/2026-12-20-new-pq-threads.md
   - ../basics/how-do-waystone-key-types-combine.md
   - hashstone.md
@@ -224,6 +227,26 @@ Read via [page 6](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upg
   meaning is fixed now and kept narrow: "A future soft fork may only make spends that use
   a key with bit X set invalid," with wallets setting it only where another spend path
   exists ([136](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/136)).
+
+## Dec 21 to 22 (posts 145 to 161)
+
+Read via [page 8](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=8).
+
+- **Who restricts whom:** shinobi (150) calls the proposal "a prescriptive set of
+  preferences"; AntoineP (151): "This proposal is for Bitcoin users to impose
+  restrictions on themselves." ajtowns (146) says reasonable disagreement should be left
+  to users, not consensus; Franky (156): "Forbidding is a choice, not a system
+  constraint."
+- **Wallet policy profiles (dplusplus1024, 157):** six numbered profiles that wallets
+  could advertise, from "any combination" (500) and "no bare secp256k1" (501) to "public
+  keys treated as secrets" (502) and "post-quantum only" (504), offered as a compromise;
+  the poster still prefers the original Waystone with a leaf-level tripwire.
+- **The Anthropic note:** jonasschnelli (158) links Anthropic's design note;
+  erickcestari (160) and LearnBitcoin.com (161) point out it reviews the Dec 7 design,
+  not Waystone ([our page](../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md)).
+- **Other:** moonsettler (148) notes most coins sit with custodians who aren't
+  fee-sensitive; mda (154) would keep larger amounts in secp256k1 with a SHRINCS rescue
+  leaf and smaller in P-521; Franky (149) doubts urgency.
 
 ## What it means for open questions (our reading)
 
