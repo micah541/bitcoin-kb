@@ -56,5 +56,10 @@ Each page links to the detailed pages. Newest at the bottom.
 | "MARA just posted that anthropic provided a quote formal security proof\" for shrinks is this a precise statement?" | [Anthropic crypto-notes: the SHRINCS proof](sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md#is-a-formal-security-proof-for-shrincs-accurate) |
 | "Is it possible to say it's no weaker than sphinx?" | [Anthropic crypto-notes](sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md#is-shrincs-no-weaker-than-sphincs) |
 | "Is it possible to design an ASIC that does elliptic curve computations?" | [Could an ASIC break secp256k1?](basics/could-an-asic-break-secp256k1.md) |
+| "having the bear raw dog SECP256K1 option is only bad if one people use it and two – it is compromised and three – they either have used bad public key hygiene and exposed it or have failed to correctly include a PQC option right?" | [Is a standalone secp256k1 leaf controversial?](basics/why-is-a-standalone-secp256k1-leaf-controversial.md) |
+| "I don't understand why we think everybody would fall into that category" | [Standalone secp256k1 leaf](basics/why-is-a-standalone-secp256k1-leaf-controversial.md#what-waystones-side-adds) |
+| "Do wallets expose public keys privately when searching for balances" | [Do wallets leak public keys when checking balances?](basics/do-wallets-leak-public-keys-when-checking-balances.md) |
+| "you wouldn't just need to know you'd have to know exactly the construction of the transaction to even know how to find it right" | [Balances under P2MR](basics/do-wallets-leak-public-keys-when-checking-balances.md#under-p2mr) |
+| "is there a way in scripting or you could basically sign with just a hash which combines a transaction and a hash of just some secret key" | [Signing with just a hash and a secret](basics/can-you-sign-with-just-a-hash-and-a-secret.md) |
 
 Earlier detailed questions (not beginner level) are in [questions/](llms.txt).

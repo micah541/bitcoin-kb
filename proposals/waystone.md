@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 124, plus 136 and 145 to 161; posts 81 to 83, 125 to 135 and 137 to 144 not read'
-last_checked: 2026-12-23
+status: 'proposal posted 2026-12-17; replies read through post 124, plus 136, 145 to 161, 163, 166 and 167; others not read'
+last_checked: 2026-12-24
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -16,6 +16,8 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=8
 related:
+  - ../sources/2026-12-23-new-pq-threads.md
+  - ../basics/why-is-a-standalone-secp256k1-leaf-controversial.md
   - ../sources/2026-12-22-new-pq-threads.md
   - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - ../sources/2026-12-20-new-pq-threads.md
@@ -247,6 +249,11 @@ Read via [page 8](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upg
 - **Other:** moonsettler (148) notes most coins sit with custodians who aren't
   fee-sensitive; mda (154) would keep larger amounts in secp256k1 with a SHRINCS rescue
   leaf and smaller in P-521; Franky (149) doubts urgency.
+- **Dec 23 (posts 163, 166, 167):** benthecarman says users can already restrict
+  themselves without a consensus change, so the rule "is purely for restricting it on
+  other bitcoin users"; conicalflask (166) prefers Hashstone plus non-binding advisory
+  BIPs nudging wallets toward Waystone's spend paths; AntoineP (163) replies to ajtowns
+  on governance. Posts 162, 164 and 165 not read.
 
 ## What it means for open questions (our reading)
 

@@ -2,8 +2,8 @@
 title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
 type: proposal
 summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
-status: 'draft BIPs and code posted 2026-12-22 (post 240), deployment TBD; replies read through post 112 plus post 240'
-last_checked: 2026-12-23
+status: 'draft BIPs and code posted 2026-12-22 (post 240), deployment TBD; replies read through post 112 plus posts 240 and 241'
+last_checked: 2026-12-24
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
@@ -13,6 +13,8 @@ sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=4
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=3
 related:
+  - ../sources/2026-12-23-new-pq-threads.md
+  - ../basics/why-is-a-standalone-secp256k1-leaf-controversial.md
   - ../sources/2026-12-22-new-pq-threads.md
   - ../sources/2026-12-20-new-pq-threads.md
   - hashcover.md
@@ -133,3 +135,9 @@ jamesob posted draft BIPs and a Core-compatible implementation
 - **Code:** draft BIPs and implementation in the bitcoin-hashstone GitHub organization,
   with sister implementations in rbitcoin (and libbitcoin pending).
 - **Deployment:** "TBD"; everything "subject to ongoing review and testing."
+
+**Post 241 (erickcestari, Dec 23):** hybrids built by putting two CHECKSIGs in one script
+leave the weaker signature replaceable once that scheme breaks, which changes the wtxid;
+"tapscript removed third-party malleability, so it'd be a step back." Proposes a hybrid
+key type where the stronger signature also signs a hash of the weaker one
+([241](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/241)). Posts 242 and 243 not yet read.
