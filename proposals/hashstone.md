@@ -2,8 +2,8 @@
 title: 'Hashstone (Dec 19, 2026): Hashcover plus P-521'
 type: proposal
 summary: 'jamesob''s Dec 19, 2026 proposal: Hashcover (P2MR plus SHRINCS) with P-521 Schnorr added to CHECKSIG. Unlike Waystone it allows a standalone secp256k1 leaf in P2MR and has no hybrid key types; no tripwire. Matt Corallo calls the reliance on keeping public keys secret "snake oil"; several others give concept ACKs; Specter1 asks to leave standalone secp256k1 out for a year.'
-status: 'draft BIPs and code posted 2026-12-22 (post 240), deployment TBD; replies read through post 112 plus posts 240 and 241'
-last_checked: 2026-12-24
+status: 'draft BIPs and code posted 2026-12-22 (post 240), deployment TBD; replies read through post 112 plus posts 240 to 249'
+last_checked: 2026-12-25
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835
@@ -140,4 +140,23 @@ jamesob posted draft BIPs and a Core-compatible implementation
 leave the weaker signature replaceable once that scheme breaks, which changes the wtxid;
 "tapscript removed third-party malleability, so it'd be a step back." Proposes a hybrid
 key type where the stronger signature also signs a hash of the weaker one
-([241](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/241)). Posts 242 and 243 not yet read.
+([241](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/241)).
+
+## Posts 242 to 249 (Dec 23 to 24)
+
+Read via [page 13](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13).
+
+- **Hybrids and malleability:** bruno (243) backs a hybrid key type: script-built
+  ECC+SHRINCS hybrids avoid txid malleability but, if the ECC scheme breaks, reopen
+  "third-party *witness* malleability." 0300dbdd1b (242) prefers prefixes to
+  key-length dispatch but gives the 0xc2 design a concept ACK.
+- **Other ideas:** ToddB (244) suggests letting a standalone secp256k1 key spend from
+  P2MR only once; paz (245) says moving coins off exposed keys is the bigger win, so
+  allow it; zkchesterton (247) calls Waystone contradictory for treating reused P-521
+  keys as safe while wanting a SHRINCS branch.
+- **Would a published attack change anything?** pinheadmz (246) asks. gmaxwell (249):
+  "Asymptotic results are irrelevant except in so far as they suggest something about
+  future concrete costs," citing Bernstein and Lange's 2013 nonuniform cube-root attack,
+  whose machine "would involve 2^170 operations, an infeasible amount of computation."
+  Restricting the cryptosystem in fee-sensitive uses would act like a block size cut:
+  "Funds lost to fees are real while funds lost to infeasible attacks are not."

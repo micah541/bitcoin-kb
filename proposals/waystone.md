@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 124, plus 136, 145 to 161, 163, 166 and 167; others not read'
-last_checked: 2026-12-24
+status: 'proposal posted 2026-12-17; replies read through post 124, plus 136, 145 to 161, 163, 166, 167 and 186 to 230; others not read'
+last_checked: 2026-12-25
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -15,6 +15,9 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=5
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=6
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=8
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=10
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=11
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12
 related:
   - ../sources/2026-12-23-new-pq-threads.md
   - ../basics/why-is-a-standalone-secp256k1-leaf-controversial.md
@@ -254,6 +257,30 @@ Read via [page 8](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upg
   other bitcoin users"; conicalflask (166) prefers Hashstone plus non-binding advisory
   BIPs nudging wallets toward Waystone's spend paths; AntoineP (163) replies to ajtowns
   on governance. Posts 162, 164 and 165 not read.
+
+## Dec 24 (posts 186 to 230)
+
+Read via [page 10](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=10), [page 11](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=11) and [page 12](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12);
+posts 168 to 185 not read.
+
+- **Adam Back (adam3us):** deprecating weaker cryptography is "an established principle
+  dating back decades," citing NIST SP 800-131A's grades (acceptable, deprecated, legacy,
+  disallowed) (186). "Deprecated does not imply disabled, or unavailable"; under that
+  standard "the user must accept some security risk," and a tripwire is a separate
+  question (204). Since SHRINCS has no public key derivation yet, "most people should be
+  using 521r1" (198).
+- **gmaxwell (216, 229):** other people's usage is generally not anyone's business;
+  compares the push to BIP-110 but prefers Waystone's authors' position to it. Lightning,
+  timelocks and hot wallets already trade some security for cost, and education beats new
+  consensus rules; gmaxwell would use a secp256k1 leaf for low-value outputs, like
+  pocket cash versus a safe.
+- **The rest of the debate:** Specter1 (188, 191, 196, 202, 205, 218) argues a break
+  would be a systemic confidence risk and doubts wallets can be policed in time;
+  shinobi (189, 190, 193, 199) prefers wallet-level handling and says a SHRINCS backup
+  removes the need for mass migration; zkchesterton (192, 195) cites a 60 to 120% longer
+  migration under Waystone; Danblitz (212, 214, 223, 225) calls the downside
+  catastrophic; xstoicunicornx (210, 211, 213, 221, 224, 226) and Franky (220, 227)
+  compare Waystone's restriction to BIP-110.
 
 ## What it means for open questions (our reading)
 

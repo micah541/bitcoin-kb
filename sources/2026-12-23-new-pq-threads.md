@@ -1,8 +1,8 @@
 ---
-title: 'Delving threads of Dec 23, 2026: OP_UTXOEXISTS tripwire, satp521d1, Waystone in the Fog of War, Freestone signet tests'
+title: 'Delving threads of Dec 23, 2026: OP_UTXOEXISTS tripwire, satp521d1, Waystone in the Fog of War, Freestone signet tests, what an ECC break involves'
 type: source
 summary: 'JeremyRubin proposes an opt-in tripwire built from a canary coin and an OP_UTXOEXISTS check; bkeroack proposes satp521d1, a P-521 replacement with transparently derived parameters, plus Decaf448 as a middle step; 7d5x9 lays out Waystone''s premises and about 30 replies argue over secp256k1''s margin; MiguelMedeiros reports 80 signet spends across 31 Freestone leaf combinations.'
-last_checked: 2026-12-24
+last_checked: 2026-12-25
 status: 'opening posts read Dec 24; Fog of War replies skimmed; SatsScholar thread (3994) and single new posts in 3575 and 3809 not read; a reported Raspberry Pi 5 benchmark post in 3446 not found'
 confidence: medium
 sources:
@@ -10,6 +10,7 @@ sources:
   - https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997
   - https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980
   - https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953
+  - https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975
 related:
   - ../proposals/hashstone.md
   - ../proposals/waystone.md
@@ -47,3 +48,12 @@ Each design and figure is the poster's own, unchecked here.
   all confirmed," and all eight altered spends were rejected. The tripwire itself wasn't
   tested ("nothing here shows a leaf being closed"), and if both triggers fired, three of
   the sets would have no spendable leaf, which consensus can't detect from the address.
+- **[What does an ECC break involve in engineering terms?](https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975)
+  (ajtowns):** treats 2^128 operations as "good enough" and below about 2^96.5 (roughly
+  the sha256d hashes Bitcoin has done) as "completely useless." A classical break to 2^85
+  might take about a year on a million 256-core, 5 GHz machines, with storage a possible
+  limit; for quantum it cites about 1,450 logical qubits and 40M Toffoli gates for
+  secp256k1, roughly 700k physical qubits. Conclusion: 256-bit ECC is "far below the
+  security threshold we would want," while 384- and 521-bit curves stay fine classically.
+  Replies: noego doubts P-256 itself was broken and suggests the reported "weaker" curves
+  may be pairing-friendly or binary-field ones.
