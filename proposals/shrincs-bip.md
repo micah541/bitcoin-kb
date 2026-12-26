@@ -11,6 +11,7 @@ sources:
   - https://cryptobriefing.com/shrincs-sha256-signature-bitcoin-improvement-proposal/
   - https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin/
 related:
+  - ../sources/2026-12-bitcoin-dev-stateful-debate.md
   - ../sources/2026-12-22-anthropic-crypto-notes-bitcoin-upgrade.md
   - ../sources/2026-12-18-shrincs-key-review-threads.md
   - waystone.md

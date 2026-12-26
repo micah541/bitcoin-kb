@@ -2,8 +2,8 @@
 title: 'Waystone (Dec 17, 2026): the revised cryptography upgrade proposal'
 type: proposal
 summary: 'sipa''s Dec 17, 2026 revision of the Dec 7 design, renamed Waystone. One P2MR leaf type with BIP 342 semantics, where each public key carries a prefix byte choosing P-521 Schnorr, SHRINCS, a P-521+SHRINCS hybrid, or any of these with an added secp256k1 key; no standalone secp256k1, so bc1z means "safe against a weakened secp256k1". The tripwire and the expected disabling of elliptic-curve paths are removed after push-back, and SHRINCS backup branches go from required to recommended. P-521 signatures are Schnorr, not ECDSA.'
-status: 'proposal posted 2026-12-17; replies read through post 124, plus 136, 145 to 161, 163, 166, 167 and 186 to 230; others not read'
-last_checked: 2026-12-25
+status: 'proposal posted 2026-12-17; replies read through post 124, plus 136, 145 to 161, 163, 166, 167, 186 to 237 and 240 to 250; others not read'
+last_checked: 2026-12-26
 confidence: medium
 sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
@@ -18,7 +18,9 @@ sources:
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=10
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=11
   - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12
+  - https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13
 related:
+  - ../sources/2026-12-bitcoin-dev-stateful-debate.md
   - ../sources/2026-12-23-new-pq-threads.md
   - ../basics/why-is-a-standalone-secp256k1-leaf-controversial.md
   - ../sources/2026-12-22-new-pq-threads.md
@@ -281,6 +283,31 @@ posts 168 to 185 not read.
   migration under Waystone; Danblitz (212, 214, 223, 225) calls the downside
   catastrophic; xstoicunicornx (210, 211, 213, 221, 224, 226) and Franky (220, 227)
   compare Waystone's restriction to BIP-110.
+
+## Dec 25 to 26 (posts 231 to 250)
+
+Read via [page 12](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12) and [page 13](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13); posts 238 and 239 not read.
+
+- **harding (244):** compares sipa's case (limit user choice to protect public confidence)
+  with gmaxwell's 2017 argument that Confidential Transactions need "unconditional
+  soundness where you know for absolute certainty" there is no hidden inflation; both
+  trade some user freedom for systemic confidence.
+- **gmaxwell's reply (245):** the cases differ because "inflation is a theft from
+  everyone," while a theft from a weak key "is theft from the person who got robbed";
+  secp256k1 risk already exists for today's coins, and the same logic would restrict
+  scripting and Lightning. On non-NIST curves (246): Microsoft's w-521-mers is an option
+  but less reviewed, and real benefit would need many curves, which dilutes review and
+  privacy; effort is better spent making stateful SHRINCS usable and hybridizing it with
+  one large curve.
+- **Wallet design:** hugomofn (235, 243, 249) describes Nunchuk's revised mockup with
+  "Single, Double, and Triple Protection" tiers and a recommended hybrid, and argues
+  defaults drive behavior ("Less than 1% of BTC sits in Taproot today"); Specter1 (240,
+  247) objects to a "lower fee" label and wants any secp256k1 branch buried in advanced
+  settings; mda (236) suggests blocking payments to standalone secp256k1 but never
+  spends from it; Adam Back (232) says wallets can't robustly avoid address reuse in
+  general.
+- **Other:** Franky (231): "Your transaction fee is a security fee"; hugomofn (237, 248)
+  asks about non-NIST curves since attack hardware for a standard curve could be reused.
 
 ## What it means for open questions (our reading)
 

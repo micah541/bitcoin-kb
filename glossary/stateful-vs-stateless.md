@@ -10,6 +10,7 @@ sources:
   - https://mirror.b10c.me/lists/bitcoindev/ec83d322-c7e7-4d12-a1ac-2768db4515a3@murch.one/
   - https://delvingbitcoin.org/t/p2wots-post-quantum-utxo-winternitz-signatures/2530
 related:
+  - ../sources/2026-12-bitcoin-dev-stateful-debate.md
   - ../sources/2026-12-09-faycal-smaller-stateless-shrincs.md
   - hash-based-signatures.md
   - shrincs.md
